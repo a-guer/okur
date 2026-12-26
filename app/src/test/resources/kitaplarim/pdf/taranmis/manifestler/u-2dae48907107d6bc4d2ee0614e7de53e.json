@@ -1,0 +1,28 @@
+{
+  "bookId": "u-2dae48907107d6bc4d2ee0614e7de53e",
+  "donusturucuSurumu": "pdf-1",
+  "bicimSurumu": 3,
+  "paketOzeti": "149bf989b85fabcfb2a2d169a2c64e8887fa6a692af8ecebf424487b2b2675c1",
+  "dosyalar": [
+    {
+      "yol": "assets/b1b0a83f98b8416a8eeb88a18749edc8ef8a2a24920f9321492e82ae01b65861.webp",
+      "sha256": "b1b0a83f98b8416a8eeb88a18749edc8ef8a2a24920f9321492e82ae01b65861",
+      "boyut": 334
+    },
+    {
+      "yol": "book.json",
+      "sha256": "8bce3611e0cd8bf473d71d4e69eedab025e3edd2146aa12c4dfd993daebbedb9",
+      "boyut": 769
+    },
+    {
+      "yol": "chunks/1-1.json",
+      "sha256": "134708350fad8fb3ed990b5f981a1321441452d908ed988780da3075e7b1bf98",
+      "boyut": 943
+    },
+    {
+      "yol": "cover.webp",
+      "sha256": "c6776808376c1d8d5d14b5d9cd629671f89402a43546c8ed36a4d669f0392fac",
+      "boyut": 416
+    }
+  ]
+}

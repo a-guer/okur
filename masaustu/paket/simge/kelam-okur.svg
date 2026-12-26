@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Okur</title>
+  <defs>
+    <radialGradient id="l1" gradientUnits="userSpaceOnUse" cx="198.9" cy="248.3" r="376.6"><stop offset="0" stop-color="#FFBA96" stop-opacity="0.6"/><stop offset="1" stop-color="#FFBA96" stop-opacity="0"/></radialGradient>
+    <radialGradient id="l2" gradientUnits="userSpaceOnUse" cx="825.1" cy="314.2" r="397.9"><stop offset="0" stop-color="#8CAAFF" stop-opacity="0.6"/><stop offset="1" stop-color="#8CAAFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="l3" gradientUnits="userSpaceOnUse" cx="512.0" cy="924.0" r="414.6"><stop offset="0" stop-color="#96D7C3" stop-opacity="0.55"/><stop offset="1" stop-color="#96D7C3" stop-opacity="0"/></radialGradient>
+    <clipPath id="govde"><rect x="100.0" y="100.0" width="824.0" height="824.0" rx="185.0"/></clipPath>
+    <clipPath id="kart"><rect x="278.0" y="278.0" width="468.0" height="468.0" rx="96.0"/></clipPath>
+    <filter id="govdeGolgesi" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#14202B" flood-opacity=".22"/>
+    </filter>
+    <!-- box-shadow: 0 12px 32px rgba(20,32,43,.12) — kartın altında görünmez, yalnız dışında -->
+    <filter id="kartGolgesi" x="-25%" y="-25%" width="150%" height="160%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <mask id="kartDisi" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#FFFFFF"/>
+      <rect x="278.0" y="278.0" width="468.0" height="468.0" rx="96.0" fill="#000000"/>
+    </mask>
+    <!-- backdrop-filter: blur(22px) saturate(150%) -->
+    <filter id="buzlu" x="0" y="0" width="100%" height="100%">
+      <feGaussianBlur stdDeviation="40"/>
+      <feColorMatrix type="saturate" values="1.5"/>
+    </filter>
+    <g id="zemin">
+      <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="#D9E1EA"/>
+      <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#l1)"/>
+      <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#l2)"/>
+      <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#l3)"/>
+    </g>
+  </defs>
+  <g filter="url(#govdeGolgesi)">
+    <rect x="100.0" y="100.0" width="824.0" height="824.0" rx="185.0" fill="#D9E1EA"/>
+  </g>
+  <g clip-path="url(#govde)">
+    <use xlink:href="#zemin"/>
+    <g mask="url(#kartDisi)">
+      <rect x="278.0" y="300.0" width="468.0" height="468.0" rx="96.0" fill="#14202B" fill-opacity=".2"
+            filter="url(#kartGolgesi)"/>
+    </g>
+    <g clip-path="url(#kart)"><use xlink:href="#zemin" filter="url(#buzlu)"/></g>
+    <rect x="278.0" y="278.0" width="468.0" height="468.0" rx="96.0" fill="#FFFFFF" fill-opacity=".55"
+          stroke="#FFFFFF" stroke-opacity=".8" stroke-width="5"/>
+    <path fill="#14202B" d="M512 647Q483 647 458.1 636.9Q433.3 626.7 414.7 608.4Q396.1 590 385.7 565.4Q375.2 540.8 375.2 511.8Q375.2 482.9 385.6 458.2Q395.9 433.6 414.4 415.4Q433 397.2 457.9 387.1Q482.8 377 512 377Q541.2 377 566.1 387.1Q591 397.3 609.6 415.5Q628.1 433.7 638.4 458.3Q648.8 482.9 648.8 511.8Q648.8 540.8 638.3 565.4Q627.9 590 609.3 608.4Q590.7 626.7 565.9 636.9Q541 647 512 647ZM512 603.6Q531.1 603.6 547.3 596.7Q563.4 589.9 575.6 577.5Q587.7 565.2 594.3 548.4Q600.9 531.7 600.9 511.8Q600.9 492.1 594.3 475.4Q587.7 458.8 575.6 446.3Q563.4 433.9 547.3 427.2Q531.1 420.4 512 420.4Q492.9 420.4 476.7 427.2Q460.6 433.9 448.4 446.3Q436.3 458.8 429.7 475.4Q423.1 492.1 423.1 511.8Q423.1 531.7 429.7 548.4Q436.3 565.2 448.4 577.5Q460.6 589.9 476.8 596.7Q493 603.6 512 603.6Z"/>
+  </g>
+</svg>

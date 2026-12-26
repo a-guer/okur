@@ -1,0 +1,97 @@
+{
+  "birimler": "boyut bayt, süre milisaniye (*_SURESI_MS), sayı adet",
+  "uretim": {
+    "satir": "adet tane \"a\\n\" (\\n sayısı = adet; sınır: \\n sayısı > MD_SATIR_MAX)",
+    "bayt": "\"ş\" + (adet - 2) tane \"a\" (UTF-8 bayt = adet; sınır: bayt > MD_KAYNAK_MAX)",
+    "boru": "adet tane \"|\" (sınır: | sayısı > MD_BORU_MAX)",
+    "dipnot": "adet tane \"[^1]\" ([^ + ^[ sayısı = adet; sınır: > MD_DIPNOT_MAX)"
+  },
+  "degerler": {
+    "YONLENDIRME_AZAMI": 5,
+    "SAYFA_AZAMI": 5242880,
+    "RESIM_SAYI_AZAMI": 100,
+    "RESIM_AZAMI": 10485760,
+    "RESIM_TOPLAM_AZAMI": 62914560,
+    "ESZAMANLI_RESIM": 4,
+    "BAGLANTI_SURESI_MS": 10000,
+    "SAYFA_SURESI_MS": 30000,
+    "RESIM_SURESI_MS": 20000,
+    "INDIRME_SURESI_MS": 120000,
+    "ONIZLEME_SURESI_MS": 90000,
+    "PAKET_AZAMI": 73400320,
+    "PIKSEL_AZAMI": 40000000,
+    "KENAR_AZAMI": 16384,
+    "SUS_KENAR": 8,
+    "MD_KAYNAK_MAX": 524288,
+    "MD_SATIR_MAX": 65536,
+    "MD_BORU_MAX": 100000,
+    "MD_DIPNOT_MAX": 20000,
+    "ONIZLEME_HTML_MAX": 5242880
+  },
+  "md_ornekleri": [
+    {
+      "ad": "satir tam sınır",
+      "uret": {
+        "tur": "satir",
+        "adet": 65536
+      },
+      "asar": false
+    },
+    {
+      "ad": "satir sınır + 1",
+      "uret": {
+        "tur": "satir",
+        "adet": 65537
+      },
+      "asar": true
+    },
+    {
+      "ad": "bayt tam sınır",
+      "uret": {
+        "tur": "bayt",
+        "adet": 524288
+      },
+      "asar": false
+    },
+    {
+      "ad": "bayt sınır + 1",
+      "uret": {
+        "tur": "bayt",
+        "adet": 524289
+      },
+      "asar": true
+    },
+    {
+      "ad": "boru tam sınır",
+      "uret": {
+        "tur": "boru",
+        "adet": 100000
+      },
+      "asar": false
+    },
+    {
+      "ad": "boru sınır + 1",
+      "uret": {
+        "tur": "boru",
+        "adet": 100001
+      },
+      "asar": true
+    },
+    {
+      "ad": "dipnot tam sınır",
+      "uret": {
+        "tur": "dipnot",
+        "adet": 20000
+      },
+      "asar": false
+    },
+    {
+      "ad": "dipnot sınır + 1",
+      "uret": {
+        "tur": "dipnot",
+        "adet": 20001
+      },
+      "asar": true
+    }
+  ]
+}

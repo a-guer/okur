@@ -1,0 +1,314 @@
+{
+ "bicim": 1,
+ "aciklama": "Gönderilmeyi bekleyen not düzeltmesi ile aynı notun uzak kaydı (tasarım §7.9; masaüstü 8c düzeltme turu 1, I1). Bu cihaz notun 'taban' hâlini çekmiş, 'bekleyen' hâlini yazmış ama göndermemiştir (null: yalnız rengi değişti); öbür cihaz 'uzak' hâlini yazmıştır. uzakOnce: uzak kaydın HLC'si bekleyenden küçük (önce yazılmış, sonra gelmiş); retteGelir: uzak kayıt gönderim sırasında sunucuya yazılır (ret yolu); tabanYok: bekleyen yazımın tabanı saklanmamış; uzakSildi: uzak kayıt notu (işaretiyle) siler. Çıktıda 'not' null: kayıt silinmiş. Çıktı: iki tarafta notun son hâli ('not') ve 'Önceki sürüm' olarak saklanan metin ('onceki', null: yok; zamanı eskinin HLC'si: 'oncekiZamani'). Kural önce çekmeyi gerektirir: 'önce çekilir' satırı gönder→çek sırasında kırmızıdır. Masaüstü: tst_isaret_esitleme bekleyen_not_duzenlemesi_ezilince_saklanir; Android: Task 11. Karar P34 (not kaybolmaz): uzak taraf notu silmiş ya da yazısını boşaltmışsa ve bekleyen bir metin düzeltmesi varsa düzeltme kazanır, not geri gelir. Karar P35: notun son hâliyle aynı metin 'Önceki sürüm' olarak saklanmaz (boşaltmada da). 'taban' her örnekte kendi tabanıdır.",
+ "ornekler": [
+  {
+   "ad": "çekmede, ikisi de eski metni değiştirdi",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "BİR\niki\nüç",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki\nüç",
+    "onceki": "bir\nİKİ",
+    "oncekiZamani": "bekleyen"
+   }
+  },
+  {
+   "ad": "push reddinde, ikisi de eski metni değiştirdi",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "BİR\niki\nüç",
+    "retteGelir": true,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki\nüç",
+    "onceki": "bir\nİKİ",
+    "oncekiZamani": "bekleyen"
+   }
+  },
+  {
+   "ad": "çekmede, uzak yalnız ekledi: birleşir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "bir\niki\nüç",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\nİKİ\nüç",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "push reddinde, uzak yalnız ekledi: birleşir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "bir\niki\nüç",
+    "retteGelir": true,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\nİKİ\nüç",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzak hâl bekleyeni içeriyor: saklanmaz",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\niki\nüç",
+    "uzak": "bir\niki\nüç\ndört",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\niki\nüç\ndört",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "bekleyende yalnız renk değişti: saklanmaz",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": null,
+    "uzak": "BİR\niki",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzakta yalnız renk değişti: bekleyenin metni kalır",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "bir\niki",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\nİKİ",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "taban bilinmiyor: birleşme kanıtlanamaz, saklanır",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "bir\niki\nüç",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": true
+   },
+   "cikti": {
+    "not": "bir\niki\nüç",
+    "onceki": "bir\nİKİ",
+    "oncekiZamani": "bekleyen"
+   }
+  },
+  {
+   "ad": "uzak önce yazdı, ikisi de değiştirdi: onunki saklanır",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "BİR\niki\nüç",
+    "retteGelir": false,
+    "uzakOnce": true,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\nİKİ",
+    "onceki": "BİR\niki\nüç",
+    "oncekiZamani": "uzak"
+   }
+  },
+  {
+   "ad": "uzak önce yazdı, ikisi de ekledi: birleşir, onunki önce",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\niki\ndört",
+    "uzak": "bir\niki\nüç",
+    "retteGelir": false,
+    "uzakOnce": true,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\niki\nüç\ndört",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "gönderilmiş düzeltme, eski tabanlı bekleyen yazımla ezilmez (önce çekilir)",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "BİR\niki",
+    "retteGelir": false,
+    "uzakOnce": true,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\nİKİ",
+    "onceki": "BİR\niki",
+    "oncekiZamani": "uzak"
+   }
+  },
+  {
+   "ad": "uzak eski satırı düzeltti, bekleyen yalnız ekledi: birleşir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\niki\nüç",
+    "uzak": "BİR\niki",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki\nüç",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzak önce yazdı, eski satırı düzeltti, bekleyen yalnız ekledi: birleşir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\niki\nüç",
+    "uzak": "BİR\niki",
+    "retteGelir": false,
+    "uzakOnce": true,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki\nüç",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzak son satırı uzattı, bekleyen eski satırı düzeltti: birleşir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "BİR\niki",
+    "uzak": "bir\niki ve üç",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki ve üç",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "bekleyen son satırı uzattı, uzak eski satırı düzeltti: birleşir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\niki ve üç",
+    "uzak": "BİR\niki",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki ve üç",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzak notu sildi, bekleyen düzeltme kazanır: not geri gelir",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": null,
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false,
+    "uzakSildi": true
+   },
+   "cikti": {
+    "not": "bir\nİKİ",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzak yazıyı boşalttı, bekleyen düzeltme kazanır; aynı metin Önceki sürüm olmaz",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": "bir\nİKİ",
+    "uzak": "",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "bir\nİKİ",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "uzak notu sildi, bekleyende yalnız renk değişti: silme geçer",
+   "girdi": {
+    "taban": "bir\niki",
+    "bekleyen": null,
+    "uzak": null,
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false,
+    "uzakSildi": true
+   },
+   "cikti": {
+    "not": null,
+    "onceki": null
+   }
+  },
+  {
+   "ad": "üç satırlık taban: uzak ilk satırı düzeltti, bekleyen yalnız ekledi: birleşir",
+   "girdi": {
+    "taban": "bir\niki\nüç",
+    "bekleyen": "bir\niki\nüç\ndört",
+    "uzak": "BİR\niki\nüç",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "BİR\niki\nüç\ndört",
+    "onceki": null
+   }
+  },
+  {
+   "ad": "tek satırlık taban: ikisi de değiştirdi, bekleyen Önceki sürüm olur",
+   "girdi": {
+    "taban": "bir",
+    "bekleyen": "birinci",
+    "uzak": "ilk",
+    "retteGelir": false,
+    "uzakOnce": false,
+    "tabanYok": false
+   },
+   "cikti": {
+    "not": "ilk",
+    "onceki": "birinci",
+    "oncekiZamani": "bekleyen"
+   }
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+# Okur masaüstü (kelam-okur-masaustu): macOS (Apple Silicon ve Intel .dmg) ve Arch/CachyOS (.pkg.tar.zst) derlemesi.
+# Qt 6.8 tabanı Debian 13 kabında denetlenir.
+# Android APK'ları burada derlenmez; imza anahtarları evde kalır.
+# Anytype motoru (anytype-heart grpc-server) masaustu/anytype/surum.json'daki sürüm ve SHA-256'yla indirilir: Debian'da
+# araclar/anytype-motoru-indir.sh, Arch'ta PKGBUILD (source_<mimari>), macOS'ta mac-derle.sh. Motorlu sınamalar
+# (`ctest -L anytype`) yalnız LocalOnly koşar.
+# Kabul kapısı (KELAM_KABUL_ZORUNLU=1): Takip'in imzalı okuyucu profili sınaması (takip_profil) gerçek sunucuyu
+# (server/forest_server.py: python3, cryptography, saat dilimi verisi) açar; ön koşulu eksikse "Skipped" yeşil
+# görünmez, düşer. Açık depoda sunucu kaynağı yoktur: orada sınama hiç koşmaz (ctest -E) ve bu bir uyarıyla yazılır.
+# Özel varlıklar (külliyat, Herkul yazı tipleri; masaustu/paket/VARLIK-PAKETI.md): açık depoda gizli depodan,
+# onun salt okunur dağıtım anahtarıyla (OKUR_VARLIK_ANAHTARI sırrı; ya da sürüm ekinden OKUR_VARLIK_BELIRTECI ile) alınır ve
+# SHA-256'sı denetlenir (.github/actions/varlik-paketi). Sırlar çatalın ve istek (pull request) koşularının eline geçmez:
+# iş akışı yalnız main'e itmeyle ve elle başlar. Paket varken onlara muhtaç sınama atlanamaz (aynı kabul kapısı). Sır yoksa koşu paketsizdir: o sınamalar nedeniyle atlanır,
+# Arch çıktısının adı "-PAKETSIZ-yayimlanmaz" ile biter. Paketli Arch çıktısı herkese açık depoda yalnız
+# şifreli yüklenir; düşen sınamanın günlüğü de orada yalnız sınama ve işlev adını basar (araclar/ci-ctest.sh; ctest doğrudan
+# çağrılmaz).
+# Mac paketi hiçbir depoda, Arch paketi herkese açık depoda şifresiz yüklenmez: paket, OKUR_PAKET_ACIK_ANAHTARI depo değişkenindeki age açık anahtarına
+# şifrelenir (araclar/sifreli-cikti.py), yalnız .dmg.age ve .pkg.tar.zst.age yüklenir; değişken yoksa iş derlemeden
+# durur. Orada Arch paketi mağazanın yayın paketidir (araclar/arch-yayin-paketi.sh: genel x86-64 tabanı). Paketsiz koşunun
+# dmg'si yüklenmez. Bu düzeni acik-depo-hazirla.sh taraması denetler: yeni eylem ya da yükleme yolu orada izin ister.
+name: masaustu
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "masaustu/**"
+      - "app/src/main/assets/herkul/**"
+      - "app/src/main/res/font/**"
+      - "app/src/main/res/values/activation_strings.xml"
+      - "app/src/test/resources/sozluk/**"
+      - "app/src/test/resources/herkul/**"
+      - "app/src/test/resources/kitaplarim/**"
+      - "app/src/test/resources/baglanti/**"
+      - "app/src/test/resources/anytype/**"
+      - "e2e/src/test/resources/sure-ornekleri.json"
+      - "e2e/src/test/resources/renk-ornekleri.json"
+      - "app/src/main/java/com/huangder/lumibooks/kitaplarim/KitapMetinleri.kt"
+      - "app/src/main/java/com/huangder/lumibooks/ui/settings/KayitPaylasimi.kt"
+      - "forest-art/src/main/assets/kaykit/**"
+      - "docs/masaustu/tasarim/**"
+      - ".github/workflows/masaustu.yml"
+      - ".github/actions/varlik-paketi/**"
+  workflow_dispatch:
+    inputs:
+      isler:
+        description: "Koşacak işler (mac-intel: yalnız Intel Mac paketi)"
+        type: choice
+        default: hepsi
+        options:
+          - hepsi
+          - mac-intel
+
+permissions:
+  contents: read
+
+concurrency:
+  # Yalnız Intel denemesi süren tam koşuyu iptal etmez.
+  group: masaustu-${{ github.ref }}${{ inputs.isler == 'mac-intel' && '-mac-intel' || '' }}
+  cancel-in-progress: true
+
+jobs:
+  debian-qt68:
+    name: Debian 13 · Qt 6.8 (taban, KELAM_SIKI)
+    if: inputs.isler != 'mac-intel'   # itmede girdi boştur: iş koşar
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 90
+    steps:
+      - name: Bağımlılıklar
+        run: |
+          apt-get update -q
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -q --no-install-recommends \
+            git openssh-client ca-certificates cmake ninja-build g++ pkg-config qt6-base-dev qt6-base-dev-tools \
+            qt6-declarative-dev qml6-module-qtquick qml6-module-qtquick-controls \
+            qml6-module-qtquick-templates qml6-module-qtquick-layouts qml6-module-qtquick-effects \
+            qml6-module-qtquick-shapes qml6-module-qtquick-window qml6-module-qtqml-workerscript \
+            qml6-module-qtquick-dialogs qml6-module-qt-labs-folderlistmodel \
+            qml6-module-qttest libqt6sql6-sqlite qtkeychain-qt6-dev libssl-dev libgl1-mesa-dri \
+            qt6-tools-dev qt6-shadertools-dev qt6-base-private-dev xvfb xauth python3 python3-cryptography \
+            tzdata fonts-dejavu-core curl procps
+      - uses: actions/checkout@v5
+      - name: Özel varlıklar (gizli depodan, SHA-256 denetimli; sır yoksa paketsiz)
+        id: varlik
+        uses: ./.github/actions/varlik-paketi
+        with:
+          anahtar: ${{ secrets.OKUR_VARLIK_ANAHTARI }}
+          belirtec: ${{ secrets.OKUR_VARLIK_BELIRTECI }}
+          depo: ${{ secrets.OKUR_VARLIK_DEPOSU }}
+      - name: Anytype motoru (surum.json, SHA-256 doğrulamalı)
+        run: |
+          masaustu/araclar/anytype-motoru-indir.sh --hedef linux-amd64 \
+            "$GITHUB_WORKSPACE/masaustu/anytype/.indirilen/linux-amd64"
+          echo "MOTOR_DIZINI=$GITHUB_WORKSPACE/masaustu/anytype/.indirilen/linux-amd64" >> "$GITHUB_ENV"
+      - name: Testler (Debug, uyarılar hata; yavaş, canlı sunuculu ve motorlu testler hariç)
+        env:
+          VARLIK_KIPI: ${{ steps.varlik.outputs.kip }}
+          VARLIK_YUKLE: ${{ steps.varlik.outputs.yukle }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          echo "Qt $(qtpaths6 --qt-version)"
+          cmake -S masaustu -B yapi-qt68 -G Ninja -DCMAKE_BUILD_TYPE=Debug -DKELAM_TESTLER=ON -DKELAM_SIKI=ON \
+            -DKELAM_ANYTYPE_MOTOR_DIZINI="$MOTOR_DIZINI"
+          cmake --build yapi-qt68
+          if [ -f server/forest_server.py ]; then disla='^$'; else
+            echo "::warning::Sunucu kaynağı yok (açık depo): takip_profil ve kayit_sunucu kabul sınamaları koşmadı"; disla='^(takip_profil|kayit_sunucu)$'
+          fi
+          if [ "$VARLIK_KIPI" != paketsiz ]; then export KELAM_KABUL_ZORUNLU=1; fi
+          cd yapi-qt68 && QT_QPA_PLATFORM=offscreen KELAM_ACILIS_SINIRI_MS=1500 \
+            ../masaustu/araclar/ci-ctest.sh -j 3 --output-on-failure -LE "yavas|canli|anytype" -E "$disla"
+      - name: Anytype motorlu testler (LocalOnly)
+        shell: bash
+        env:
+          VARLIK_KIPI: ${{ steps.varlik.outputs.kip }}
+          VARLIK_YUKLE: ${{ steps.varlik.outputs.yukle }}
+        run: |
+          # Motorsuz "yeşil" koşu olmasın: motor yoksa, hiç sınama seçilmezse ya da bir sınama motorsuz atlanırsa düşer.
+          if [ "$VARLIK_KIPI" != paketsiz ]; then export KELAM_KABUL_ZORUNLU=1; fi
+          test -x "$MOTOR_DIZINI/grpc-server" || { echo "Anytype motoru bulunamadı: $MOTOR_DIZINI/grpc-server" >&2; exit 1; }
+          cd yapi-qt68 && QT_QPA_PLATFORM=offscreen KELAM_ANYTYPE_MOTORU="$MOTOR_DIZINI/grpc-server" \
+            CTEST_GUNLUGU=anytype-ctest.log \
+            ../masaustu/araclar/ci-ctest.sh --output-on-failure --no-tests=error -V -L anytype
+          if grep -q "KELAM_ANYTYPE_MOTORU tanımsız" anytype-ctest.log; then
+            echo "Motorlu sınamalar motorsuz atlandı" >&2; exit 1
+          fi
+          if pgrep -x grpc-server; then echo "Sınamadan sonra grpc-server açık kaldı" >&2; exit 1; fi
+
+  arch:
+    name: Arch / CachyOS (x86_64)
+    if: inputs.isler != 'mac-intel'
+    runs-on: ubuntu-24.04
+    container: archlinux:base-devel
+    timeout-minutes: 90
+    steps:
+      - name: Bağımlılıklar
+        run: |
+          pacman -Syu --noconfirm --needed git openssh cmake ninja qt6-base qt6-declarative qt6-svg \
+            qt6-imageformats qt6-shadertools qtkeychain-qt6 openssl hicolor-icon-theme \
+            xorg-server-xvfb xorg-xauth mesa ttf-dejavu python python-cryptography tzdata
+      - uses: actions/checkout@v5
+      - name: Özel varlıklar (gizli depodan, SHA-256 denetimli; sır yoksa paketsiz)
+        id: varlik
+        uses: ./.github/actions/varlik-paketi
+        with:
+          anahtar: ${{ secrets.OKUR_VARLIK_ANAHTARI }}
+          belirtec: ${{ secrets.OKUR_VARLIK_BELIRTECI }}
+          depo: ${{ secrets.OKUR_VARLIK_DEPOSU }}
+      - name: Paket açık anahtarı (herkese açık depoda paketli koşu; yoksa iş derlemeden durur)
+        if: steps.varlik.outputs.kip == 'paketli' && steps.varlik.outputs.yukle == 'false'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: python3 -I masaustu/araclar/sifreli-cikti.py anahtar
+      - name: Testler (Release, offscreen; yavaş, canlı sunuculu ve tarayıcılı testler hariç)
+        env:
+          VARLIK_KIPI: ${{ steps.varlik.outputs.kip }}
+          VARLIK_YUKLE: ${{ steps.varlik.outputs.yukle }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          cmake -S masaustu -B yapi-test -G Ninja -DCMAKE_BUILD_TYPE=Release -DKELAM_TESTLER=ON -DKELAM_SIKI=OFF
+          cmake --build yapi-test
+          if [ -f server/forest_server.py ]; then disla='^$'; else
+            echo "::warning::Sunucu kaynağı yok (açık depo): takip_profil ve kayit_sunucu kabul sınamaları koşmadı"; disla='^(takip_profil|kayit_sunucu)$'
+          fi
+          if [ "$VARLIK_KIPI" != paketsiz ]; then export KELAM_KABUL_ZORUNLU=1; fi
+          cd yapi-test && QT_QPA_PLATFORM=offscreen KELAM_ACILIS_SINIRI_MS=1500 \
+            ../masaustu/araclar/ci-ctest.sh -j 3 --output-on-failure -LE "yavas|canli" -E "$disla"
+      - name: Kaynak arşivi ve paket (root olmayan kullanıcıyla; şifreli çıkacaksa yayın paketi, yoksa düz makepkg)
+        env:
+          SIFRELI: ${{ steps.varlik.outputs.kip == 'paketli' && steps.varlik.outputs.yukle == 'false' }}
+          VARLIK_KIPI: ${{ steps.varlik.outputs.kip }}
+        run: |
+          surum=$(sed -n 's/^project(KelamOkur VERSION \([0-9.]*\).*/\1/p' masaustu/CMakeLists.txt)
+          [ -n "$surum" ] || { echo "Sürüm masaustu/CMakeLists.txt'ten okunamadı" >&2; exit 1; }
+          echo "SURUM=$surum" >> "$GITHUB_ENV"
+          masaustu/araclar/arsiv-olustur.sh "$surum" "$PWD/cikti"
+          useradd -m derleyici
+          mkdir -p /home/derleyici/pkg
+          cp "cikti/kelam-okur-masaustu-$surum.tar.gz" /home/derleyici/pkg/
+          cp "cikti/kelam-okur-masaustu-$surum.PKGBUILD" /home/derleyici/pkg/PKGBUILD
+          chown -R derleyici /home/derleyici/pkg
+          if [ "$SIFRELI" = true ]; then
+            # Mağazanın paketi: genel x86-64 tabanı, bayrak ve komut taraması (paket/makepkg-yayin.conf).
+            su derleyici -c "bash '$PWD/masaustu/araclar/arch-yayin-paketi.sh' /home/derleyici/pkg/PKGBUILD --noconfirm"
+          else
+            su derleyici -c "cd /home/derleyici/pkg && makepkg --noconfirm -f"
+            paket=$(ls /home/derleyici/pkg/*.pkg.tar.zst)
+            cp /home/derleyici/pkg/src/build/src/kelam-okur.debug "${paket%.pkg.tar.zst}.debug"
+          fi
+          # Simge dosyası paketle birlikte saklanır (çökme kayıtları: araclar/cokme_yeri.py); sonradan üretilemez.
+          cp /home/derleyici/pkg/*.pkg.tar.zst /home/derleyici/pkg/*.debug cikti/
+          pacman -U --noconfirm cikti/*.pkg.tar.zst
+          QT_QPA_PLATFORM=offscreen kelam-okur --surum | tee /dev/stderr | grep -qx "Okur $surum"
+          QT_QPA_PLATFORM=offscreen kelam-okur --kaynak-denetimi | tee /dev/stderr \
+            | grep -qx "anytype motoru: /usr/lib/kelam-okur/anytype/grpc-server"
+          # Paketsiz koşuda külliyat yoktur; öbürlerinde pakette olmalı.
+          if [ "$VARLIK_KIPI" != paketsiz ]; then test -f /usr/share/kelam-okur/herkul/corpus/books.json; fi
+          test -x /usr/lib/kelam-okur/anytype/grpc-server
+          test -f /usr/share/licenses/kelam-okur-masaustu/anytype-ASAL-1.0.md
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.yukle == 'true'
+        with:
+          name: kelam-okur-masaustu-arch${{ steps.varlik.outputs.ek }}
+          path: |
+            cikti/*.pkg.tar.zst
+            cikti/*.debug
+            cikti/*.tar.gz
+            cikti/*.PKGBUILD
+          if-no-files-found: error
+      - name: Yayın paketini şifrele (age, SHA-256 doğrulamalı) ve yüklenecek dizini denetle
+        if: steps.varlik.outputs.kip == 'paketli' && steps.varlik.outputs.yukle == 'false'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: |
+          paket=$(ls cikti/*.pkg.tar.zst)   # birden çoksa böyle bir dosya yoktur, sifrele düşer
+          python3 -I masaustu/araclar/sifreli-cikti.py age-indir "$RUNNER_TEMP/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py sifrele "$paket" sifreli-cikti \
+            --surum "$SURUM" --age "$RUNNER_TEMP/age/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py denetle sifreli-cikti "$paket"
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.kip == 'paketli' && steps.varlik.outputs.yukle == 'false'
+        with:
+          name: okur-masaustu-arch-sifreli
+          path: sifreli-cikti/*.pkg.tar.zst.age
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Simge dosyasını şifrele (paketle birlikte indirilip saklanır) ve yüklenecek dizini denetle
+        if: steps.varlik.outputs.kip == 'paketli' && steps.varlik.outputs.yukle == 'false'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: |
+          simge=$(ls cikti/*.debug)
+          python3 -I masaustu/araclar/sifreli-cikti.py sifrele "$simge" sifreli-simge \
+            --surum "$SURUM" --age "$RUNNER_TEMP/age/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py denetle sifreli-simge "$simge"
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.kip == 'paketli' && steps.varlik.outputs.yukle == 'false'
+        with:
+          name: okur-masaustu-arch-simgeler-sifreli
+          path: sifreli-simge/*.debug.age
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  mac:
+    name: macOS (Apple Silicon)
+    # macOS dakikaları pahalı: yalnız main'de ve elle tetiklenince.
+    if: (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch') && inputs.isler != 'mac-intel'
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - name: Özel varlıklar (gizli depodan, SHA-256 denetimli; sır yoksa paketsiz)
+        id: varlik
+        uses: ./.github/actions/varlik-paketi
+        with:
+          anahtar: ${{ secrets.OKUR_VARLIK_ANAHTARI }}
+          belirtec: ${{ secrets.OKUR_VARLIK_BELIRTECI }}
+          depo: ${{ secrets.OKUR_VARLIK_DEPOSU }}
+      - name: Paket açık anahtarı (yoksa iş derlemeden durur)
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: python3 -I masaustu/araclar/sifreli-cikti.py anahtar
+      - name: Derle ve paketle (mac-derle.sh; Anytype motorunu gh ile indirir)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VARLIK_KIPI: ${{ steps.varlik.outputs.kip }}
+        run: |
+          if [ "$VARLIK_KIPI" != paketsiz ]; then export KELAM_KABUL_ZORUNLU=1; fi
+          bash masaustu/paket/mac-derle.sh
+          bash masaustu/paket/mac-acilis-dene.sh masaustu/dagitim/Okur.app
+          ls -la masaustu/dagitim
+      - name: Paketi şifrele (age, SHA-256 doğrulamalı) ve yüklenecek dizini denetle
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: |
+          surum=$(sed -n 's/^project(KelamOkur VERSION \([0-9.]*\).*/\1/p' masaustu/CMakeLists.txt)
+          [ -n "$surum" ] || { echo "Sürüm masaustu/CMakeLists.txt'ten okunamadı" >&2; exit 1; }
+          python3 -I masaustu/araclar/sifreli-cikti.py age-indir "$RUNNER_TEMP/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py sifrele masaustu/dagitim/Okur.dmg sifreli-cikti \
+            --surum "$surum" --age "$RUNNER_TEMP/age/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py denetle sifreli-cikti masaustu/dagitim/Okur.dmg
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        with:
+          name: okur-masaustu-mac-sifreli
+          path: sifreli-cikti/*.dmg.age
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Simge dosyasını şifrele (paketle birlikte indirilip saklanır) ve yüklenecek dizini denetle
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: |
+          surum=$(sed -n 's/^project(KelamOkur VERSION \([0-9.]*\).*/\1/p' masaustu/CMakeLists.txt)
+          simge=masaustu/dagitim/Okur.dSYM.tar.gz
+          tar -czf "$simge" -C masaustu/dagitim Okur.dSYM
+          python3 -I masaustu/araclar/sifreli-cikti.py sifrele "$simge" sifreli-simge \
+            --surum "$surum" --age "$RUNNER_TEMP/age/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py denetle sifreli-simge "$simge"
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        with:
+          name: okur-masaustu-mac-simgeler-sifreli
+          path: sifreli-simge/*.dSYM.tar.gz.age
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  mac-intel:
+    name: macOS (Intel)
+    # Homebrew Intel için hazır paket üretmediğinden Qt'nin resmî ikilisi gelir, OpenSSL kaynaktan derlenir
+    # (paket/mac-intel-bagimliliklar.sh). Adımlar mac işiyle aynı olmalı (test_araclar.py denetler).
+    if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - name: Özel varlıklar (gizli depodan, SHA-256 denetimli; sır yoksa paketsiz)
+        id: varlik
+        uses: ./.github/actions/varlik-paketi
+        with:
+          anahtar: ${{ secrets.OKUR_VARLIK_ANAHTARI }}
+          belirtec: ${{ secrets.OKUR_VARLIK_BELIRTECI }}
+          depo: ${{ secrets.OKUR_VARLIK_DEPOSU }}
+      - name: Paket açık anahtarı (yoksa iş derlemeden durur)
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: python3 -I masaustu/araclar/sifreli-cikti.py anahtar
+      - name: Derle ve paketle (mac-derle.sh; Anytype motorunu gh ile indirir)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VARLIK_KIPI: ${{ steps.varlik.outputs.kip }}
+        run: |
+          if [ "$VARLIK_KIPI" != paketsiz ]; then export KELAM_KABUL_ZORUNLU=1; fi
+          bash masaustu/paket/mac-derle.sh
+          bash masaustu/paket/mac-acilis-dene.sh masaustu/dagitim/Okur.app
+          ls -la masaustu/dagitim
+      - name: Paketi şifrele (age, SHA-256 doğrulamalı) ve yüklenecek dizini denetle
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: |
+          surum=$(sed -n 's/^project(KelamOkur VERSION \([0-9.]*\).*/\1/p' masaustu/CMakeLists.txt)
+          [ -n "$surum" ] || { echo "Sürüm masaustu/CMakeLists.txt'ten okunamadı" >&2; exit 1; }
+          python3 -I masaustu/araclar/sifreli-cikti.py age-indir "$RUNNER_TEMP/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py sifrele masaustu/dagitim/Okur-intel.dmg sifreli-cikti \
+            --surum "$surum" --age "$RUNNER_TEMP/age/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py denetle sifreli-cikti masaustu/dagitim/Okur-intel.dmg
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        with:
+          name: okur-masaustu-mac-intel-sifreli
+          path: sifreli-cikti/*.dmg.age
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Simge dosyasını şifrele (paketle birlikte indirilip saklanır) ve yüklenecek dizini denetle
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        env:
+          OKUR_PAKET_ACIK_ANAHTARI: ${{ vars.OKUR_PAKET_ACIK_ANAHTARI }}
+        run: |
+          surum=$(sed -n 's/^project(KelamOkur VERSION \([0-9.]*\).*/\1/p' masaustu/CMakeLists.txt)
+          simge=masaustu/dagitim/Okur-intel.dSYM.tar.gz
+          tar -czf "$simge" -C masaustu/dagitim Okur-intel.dSYM
+          python3 -I masaustu/araclar/sifreli-cikti.py sifrele "$simge" sifreli-simge \
+            --surum "$surum" --age "$RUNNER_TEMP/age/age"
+          python3 -I masaustu/araclar/sifreli-cikti.py denetle sifreli-simge "$simge"
+      - uses: actions/upload-artifact@v5
+        if: steps.varlik.outputs.kip != 'paketsiz'
+        with:
+          name: okur-masaustu-mac-intel-simgeler-sifreli
+          path: sifreli-simge/*.dSYM.tar.gz.age
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

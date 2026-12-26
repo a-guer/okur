@@ -1,0 +1,27 @@
+{
+  "denetim": "kontrol",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [],
+    "dipnotlar": [
+      {
+        "isaret": "3",
+        "devam": false,
+        "parcalar": [
+          {
+            "t": "Mürekkep dağılmış: [okunamadı].",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": false,
+    "okunamayan": true,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

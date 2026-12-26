@@ -1,0 +1,202 @@
+{
+  "denetim": "tamam",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Ölçüler",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "altyazi",
+        "duzey": 0,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Tablo 1. Fenerin ölçüleri",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "tablo",
+        "satirlar": [
+          {
+            "hucreler": [
+              {
+                "baslik": true,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "parça",
+                    "b": "n"
+                  }
+                ]
+              },
+              {
+                "baslik": true,
+                "sutunAyir": 2,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "ölçü",
+                    "b": "n"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hucreler": [
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 2,
+                "parcalar": [
+                  {
+                    "t": "kule",
+                    "b": "n"
+                  }
+                ]
+              },
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "yükseklik",
+                    "b": "n"
+                  }
+                ]
+              },
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "24 m",
+                    "b": "n"
+                  },
+                  {
+                    "t": "1",
+                    "b": "d"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hucreler": [
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "genişlik\n(tabanda)",
+                    "b": "n"
+                  }
+                ]
+              },
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "7 m",
+                    "b": "n"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hucreler": [
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "ışık",
+                    "b": "k"
+                  }
+                ]
+              },
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "نور",
+                    "b": "n"
+                  }
+                ]
+              },
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Ölçüler yaz sonunda alındı.",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [
+      {
+        "isaret": "1",
+        "devam": false,
+        "parcalar": [
+          {
+            "t": "Deniz yüzünden ölçülmüştür.",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "sayfa_disi": [
+      {
+        "tur": "sayfano",
+        "metin": "3"
+      }
+    ],
+    "basili_no": "3",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

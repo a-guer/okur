@@ -1,0 +1,72 @@
+# Okur masaüstü (paket kelam-okur-masaustu) — CachyOS / Arch Linux paketi.
+# Kaynak, yerel arşivdir (araclar/arsiv-olustur.sh üretir; sha256sums orada doldurulur). Arşiv ile bu dosya aynı
+# klasördeyken: makepkg -si -p kelam-okur-masaustu-<sürüm>.PKGBUILD
+# CMAKE_BUILD_TYPE=None: derleme bayrakları makepkg'nin CFLAGS/CXXFLAGS/LDFLAGS'ından gelir (kendi makinen
+# için). Mağazada yayımlanan hazır paket yalnız araclar/arch-yayin-paketi.sh ile derlenir: genel x86-64 tabanı.
+_surum=0.5.0
+# Anytype motoru (anytype-heart grpc-server): sürüm ve sha256'lar masaustu/anytype/surum.json'dakiyle aynı olmalı
+# (tests/arsiv denetler).
+_anytype=v0.51.15
+pkgname=kelam-okur-masaustu
+pkgver=${_surum//-/_}
+pkgrel=1
+pkgdesc='Okur masaüstü okuyucusu: Herkul külliyatı, telefonla eşitlenen kaldığın yer'
+arch=(x86_64 aarch64)
+# Anytype motoru (Go ikilisi, ~165 MB) strip edilmez: üreticinin ikilisi olduğu gibi kurulur.
+options=(!strip)
+# url yok: projenin herkese açık bir adresi yok (depo dışarıya itilmiyor).
+# custom: Anytype motorunun Any Source Available License 1.0'ı (usr/share/licenses/$pkgname/anytype-ASAL-1.0.md).
+license=(custom OFL-1.1)
+# qt6-imageformats: bir kapak WebP. qt6-svg: Qt'nin SVG simge/görüntü eklentileri.
+# qt6-declarative QtQuick.Dialogs (Notlar → Dışa aktar dosya penceresi) ve Qt.labs.folderlistmodel'i de içerir.
+depends=(gcc-libs glibc hicolor-icon-theme openssl qt6-base qt6-declarative qt6-imageformats qt6-svg qtkeychain-qt6)
+# qt6-shadertools: orman gölgelendiricileri derlemede .qsb'ye çevrilir (yalnız derleme aracı).
+makedepends=(cmake ninja qt6-shadertools)
+optdepends=('qt6-wayland: Wayland oturumunda yerel çalışma')
+source=("kelam-okur-masaustu-$_surum.tar.gz")
+source_x86_64=("https://github.com/anyproto/anytype-heart/releases/download/$_anytype/js_${_anytype}_linux-amd64.tar.gz")
+source_aarch64=("https://github.com/anyproto/anytype-heart/releases/download/$_anytype/js_${_anytype}_linux-arm64.tar.gz")
+# Motor paketi kendi dizinine (anytype/) açılır: srcdir'in köküne grpc-server, protobuf/ vb. dağılmasın.
+noextract=("js_${_anytype}_linux-amd64.tar.gz" "js_${_anytype}_linux-arm64.tar.gz")
+sha256sums=('SKIP')
+sha256sums_x86_64=('b49510ab4beed3632ab38eca95fc9e608279d38025daf2a6ae2c53b07f1d6f10')
+sha256sums_aarch64=('610ba57744823362027271bcc5c803699224ce11a31f3ce5655fb51b0a5582f3')
+
+prepare() {
+  local _motor
+  case "$CARCH" in
+    x86_64) _motor=linux-amd64 ;;
+    aarch64) _motor=linux-arm64 ;;
+    *) echo "Anytype motoru bu mimaride yok: $CARCH" >&2; return 1 ;;
+  esac
+  rm -rf anytype
+  mkdir anytype
+  tar -xzf "js_${_anytype}_${_motor}.tar.gz" -C anytype grpc-server
+}
+
+build() {
+  cmake -S "kelam-okur-masaustu-$_surum/masaustu" -B build -G Ninja \
+    -DCMAKE_BUILD_TYPE=None \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DKELAM_TESTLER=OFF \
+    -DKELAM_SIMGELER=ON \
+    -DKELAM_ANYTYPE_MOTOR_DIZINI="$srcdir/anytype"
+  cmake --build build
+}
+
+package() {
+  # Orman çizimi Qt'nin özel QRhi API'sini kullanır; Qt bunu yalnız derlendiği sürümle güvenceler. Paket derlendiği
+  # qt6-base ara sürümüne sabitlenir (ör. 6.12 → >=6.12, <6.13): pacman, Okur yeniden derlenmeden qt6-base'in ara
+  # sürümünü yükseltmez (kısmi yükseltmeyi reddeder). Uygulama da çalışan Qt farklıysa ormanı çizmez (OrmanOgesi).
+  local _qtsurum _qt
+  _qtsurum=$(pacman -Q qt6-base | awk '{print $2}')
+  _qtsurum=${_qtsurum#*:}
+  _qt=$(cut -d. -f1,2 <<<"$_qtsurum")
+  [[ "$_qt" =~ ^[0-9]+\.[0-9]+$ ]] || { echo "qt6-base sürümü okunamadı: $_qtsurum" >&2; return 1; }
+  depends+=("qt6-base>=$_qt" "qt6-base<${_qt%.*}.$(( ${_qt#*.} + 1 ))")
+
+  DESTDIR="$pkgdir" cmake --install build
+  # Motor /usr/lib/kelam-okur/anytype/grpc-server'a kurulur (kelam-okur onu <bin>/../lib/kelam-okur/anytype'ta bulur).
+  # Arch düzeni: lisanslar (yazı tipleri, Anytype motoru) /usr/share/licenses/$pkgname altında.
+  mv "$pkgdir/usr/share/licenses/kelam-okur" "$pkgdir/usr/share/licenses/$pkgname"
+}

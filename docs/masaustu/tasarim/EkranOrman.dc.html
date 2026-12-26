@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Orman</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=EB+Garamond:wght@400;500;600&amp;family=Spectral:wght@400;600&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Literata:opsz,wght@7..72,400;7..72,600&amp;family=Archivo:wght@400;700;900&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Playfair+Display:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Nunito:wght@400;600;800&amp;family=Lora:wght@400;600&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="{{s.kok}}">
+  <header style="{{s.ust}}; position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding: 18px 40px; min-height: 40px">
+    <div style="{{s.baslik}}; font-size: 26px">Okur</div>
+    <nav aria-label="Ana menü" style="display: flex; gap: 20px; font-size: 15px">
+      <a href="#" style="{{s.link}}">Kütüphane</a>
+      <a href="#" style="{{s.link}}">Kelimeler</a>
+      <a href="#" style="{{s.link}}">Notlar</a>
+      <a href="#" style="{{s.link}}">Plan</a>
+      <a href="#" aria-current="page" style="{{s.link}}; font-weight: 700; border-bottom: 2px solid {{t.vurgu}}; padding-bottom: 3px">Orman</a>
+    </nav>
+  </header>
+  <main style="position: relative; flex: 1; overflow: hidden">
+    <sc-if value="{{orman}}" hint-placeholder-val="{{ true }}">
+      <img src="{{orman}}" alt="{{ormanAdi}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; user-select: none; {{ormanSusu}}">
+    </sc-if>
+
+    <sc-if value="{{dolu}}" hint-placeholder-val="{{ true }}">
+      <div style="position: absolute; top: 24px; left: 50%; transform: translateX(-50%); {{s.serit}}; display: flex; align-items: center; gap: 22px; height: 52px; padding: 0 24px 0 6px; box-sizing: border-box; white-space: nowrap">
+        <div role="tablist" aria-label="Görünüm" style="{{s.secici}}; display: flex; padding: 4px; gap: 2px">
+          <button role="tab" aria-selected="{{adaSecili}}" style="{{secAda}}; height: 36px; padding: 0 18px; font: inherit; font-size: 14px; font-weight: 700">Bugünün adası</button>
+          <button role="tab" aria-selected="{{haritaSecili}}" style="{{secHarita}}; height: 36px; padding: 0 18px; font: inherit; font-size: 14px; font-weight: 700">Bütün orman</button>
+        </div>
+        <dl aria-label="Orman sayıları" style="display: flex; align-items: baseline; gap: 20px; margin: 0; font-size: 14px">
+          <sc-for list="{{sayilar}}" as="n" hint-placeholder-count="3">
+            <div style="display: flex; align-items: baseline; gap: 5px"><dt style="{{s.sayi}}; font-size: 17px">{{n.deger}}</dt><dd style="margin: 0; {{s.soluk}}">{{n.ad}}</dd></div>
+          </sc-for>
+        </dl>
+      </div>
+
+      <section aria-labelledby="bugun" style="position: absolute; left: 40px; bottom: 32px; width: 300px; height: 132px; box-sizing: border-box; {{s.panel}}; padding: 18px; display: flex; align-items: center; gap: 16px">
+        <div role="img" aria-label="{{halkaAdi}}" style="flex: none; position: relative; width: 96px; height: 96px">
+          <div style="position: absolute; inset: 0; border-radius: 48px; background: {{halka}}; {{s.halkaMaske}}"></div>
+          <div style="{{s.halkaIc}}; position: absolute; inset: 11px; border-radius: 37px; overflow: hidden">
+            <img src="{{fidan}}" alt="" style="width: 74px; height: 74px; display: block">
+          </div>
+        </div>
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+          <h2 id="bugun" style="{{s.baslik}}; font-size: 18px; line-height: 1.25">{{bugunBaslik}}</h2>
+          <sc-if value="{{bugunAlt}}" hint-placeholder-val="{{ true }}"><span style="font-size: 13px; {{s.soluk}}">{{bugunAlt}}</span></sc-if>
+          <a href="#" style="{{s.vurguYazi}}; text-decoration: none; font-size: 14px; font-weight: 700; margin-top: 6px">Plan'a git →</a>
+        </div>
+      </section>
+
+      <sc-if value="{{ipucu}}" hint-placeholder-val="{{ true }}">
+        <div style="position: absolute; right: 40px; bottom: 32px; {{s.ipucu}}; height: 32px; padding: 0 14px; display: flex; align-items: center; font-size: 13px">Sürükle: döndür · Tekerlek: yakınlaştır</div>
+      </sc-if>
+    </sc-if>
+
+    <sc-if value="{{kart}}" hint-placeholder-val="{{ true }}">
+      <section aria-labelledby="durum" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 520px; box-sizing: border-box; {{s.durumKarti}}; padding: 32px 40px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+        <sc-if value="{{kartSusu}}" hint-placeholder-val="{{ true }}">
+          <img src="{{kartSusu}}" alt="" style="width: 80px; height: 80px; display: block; margin-bottom: 2px">
+        </sc-if>
+        <h2 id="durum" style="{{s.baslik}}; font-size: 24px">{{kartBaslik}}</h2>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55">{{kartMetin}}</p>
+        <sc-if value="{{kartDugme}}" hint-placeholder-val="{{ true }}">
+          <button style="{{s.dugme}}; margin-top: 12px; height: 46px; padding: 0 24px; font: inherit; font-size: 15px; font-weight: 700">{{kartDugme}}</button>
+        </sc-if>
+      </section>
+    </sc-if>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tema":{"editor":"enum","default":"t01","options":["t01","t02","t03","t04","t05","t06","t07","t08","t09","t10","t11"]},"gorunum":{"editor":"enum","default":"ada","options":["ada","harita","bos","esitleme"]},"$preview":{"width":1440,"height":900}}'>
+const TEMALAR = {
+  t01: { zemin: '#FFFFFF', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#EFEFEF', bulanik: 'none', murekkep: '#111111', soluk: '#555555', vurgu: '#D7261E', vurguYazi: '#FFFFFF', cizgi: '#111111', kalin: '2px', yaricap: '0px', golge: 'none', baslikFont: "'Inter Tight', Helvetica, sans-serif", baslikAgirlik: 800, buyukHarf: false, govdeFont: "'Inter Tight', Helvetica, sans-serif", arayuzFont: "'Inter Tight', Helvetica, sans-serif", metin: 19, satir: 1.7, boya: 'rgba(215,38,30,.10)', isaret: '#FFE14D', ust: '#FFFFFF', ustYazi: '#111111', kagit: '#FFFFFF', kagitYazi: '#111111', kagitSoluk: '#555555', sutun: 1, kapaklar: ['#111111', '#D7261E', '#555555', '#2B2B2B', '#8C1A14', '#3A3A3A', '#111111'], kapakYazi: '#FFFFFF' },
+  t02: { zemin: '#0E1B33', desen: 'repeating-linear-gradient(45deg, rgba(212,175,55,.07) 0 2px, transparent 2px 16px), repeating-linear-gradient(-45deg, rgba(212,175,55,.07) 0 2px, transparent 2px 16px)', yuzey: '#14244A', yuzey2: '#1E3363', bulanik: 'none', murekkep: '#F3E9D2', soluk: '#D2C5A3', vurgu: '#D4AF37', vurguYazi: '#0E1B33', cizgi: '#B8952E', kalin: '1px', yaricap: '2px', golge: '0 0 0 4px #14244A, 0 0 0 5px rgba(212,175,55,.5)', baslikFont: "'Cormorant Garamond', Georgia, serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'EB Garamond', Georgia, serif", arayuzFont: "'EB Garamond', Georgia, serif", metin: 21, satir: 1.8, boya: 'rgba(184,149,46,.20)', isaret: 'rgba(212,175,55,.42)', ust: '#0A1428', ustYazi: '#F3E9D2', kagit: '#F6EEDC', kagitYazi: '#2A1F10', kagitSoluk: '#5E4E33', sutun: 1, kapaklar: ['#7A1F2B', '#1F4E5F', '#5B3A1A', '#2E3F7A', '#6B2E5A', '#123524', '#7A1F2B'], kapakYazi: '#F3E9D2' },
+  t03: { zemin: '#F3EFE6', desen: 'none', yuzey: '#FBF8F1', yuzey2: '#E9E2D3', bulanik: 'none', murekkep: '#2A2723', soluk: '#5E574C', vurgu: '#9E3B2C', vurguYazi: '#FFFFFF', cizgi: '#D3CAB8', kalin: '1px', yaricap: '2px', golge: 'none', baslikFont: "'Spectral', Georgia, serif", baslikAgirlik: 400, buyukHarf: false, govdeFont: "'Spectral', Georgia, serif", arayuzFont: "'Inter', system-ui, sans-serif", metin: 20, satir: 1.9, boya: 'rgba(158,59,44,.10)', isaret: '#EADFC4', ust: '#F3EFE6', ustYazi: '#2A2723', kagit: '#FBF8F1', kagitYazi: '#2A2723', kagitSoluk: '#5E574C', sutun: 1, kapaklar: ['#D9CFBC', '#C9BCA3', '#E3D9C6', '#CFC3AA', '#D6CBB5', '#E8DFCD', '#D9CFBC'], kapakYazi: '#2A2723' },
+  t04: { zemin: '#D9E1EA', desen: 'radial-gradient(circle at 12% 18%, rgba(255,186,150,.6) 0, transparent 38%), radial-gradient(circle at 88% 26%, rgba(140,170,255,.6) 0, transparent 42%), radial-gradient(circle at 50% 100%, rgba(150,215,195,.55) 0, transparent 45%)', yuzey: 'rgba(255,255,255,.55)', yuzey2: 'rgba(255,255,255,.42)', bulanik: 'blur(22px) saturate(150%)', murekkep: '#14202B', soluk: '#38444F', vurgu: '#2D5BD7', vurguYazi: '#FFFFFF', cizgi: 'rgba(255,255,255,.8)', kalin: '1px', yaricap: '18px', golge: '0 12px 32px rgba(20,32,43,.12)', baslikFont: "'Plus Jakarta Sans', system-ui, sans-serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'Literata', Georgia, serif", arayuzFont: "'Plus Jakarta Sans', system-ui, sans-serif", metin: 20, satir: 1.8, boya: 'rgba(45,91,215,.13)', isaret: 'rgba(255,214,102,.65)', ust: 'rgba(255,255,255,.45)', ustYazi: '#14202B', kagit: 'rgba(255,255,255,.66)', kagitYazi: '#14202B', kagitSoluk: '#38444F', sutun: 1, kapaklar: ['#2D5BD7', '#C4553A', '#2E7F72', '#5B4BD1', '#9A6A08', '#14202B', '#2D5BD7'], kapakYazi: '#FFFFFF' },
+  t05: { zemin: '#FFF4D6', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#FFE066', bulanik: 'none', murekkep: '#000000', soluk: '#2B2B2B', vurgu: '#FF5A36', vurguYazi: '#000000', cizgi: '#000000', kalin: '3px', yaricap: '0px', golge: '6px 6px 0 #000000', baslikFont: "'Archivo', Arial, sans-serif", baslikAgirlik: 900, buyukHarf: true, govdeFont: "'Source Serif 4', Georgia, serif", arayuzFont: "'Archivo', Arial, sans-serif", metin: 20, satir: 1.7, boya: 'rgba(255,90,54,.25)', isaret: '#FFE066', ust: '#FF5A36', ustYazi: '#000000', kagit: '#FFFFFF', kagitYazi: '#000000', kagitSoluk: '#2B2B2B', sutun: 1, kapaklar: ['#3A86FF', '#FF5A36', '#FFE066', '#8AC926', '#C77DFF', '#FFFFFF', '#3A86FF'], kapakYazi: '#000000', dugmeCizgi: '#000000' },
+  t06: { zemin: '#FAF7F2', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#EDE7DD', bulanik: 'none', murekkep: '#1A1A1A', soluk: '#524D47', vurgu: '#A4161A', vurguYazi: '#FFFFFF', cizgi: '#1A1A1A', kalin: '1px', yaricap: '0px', golge: 'none', baslikFont: "'Playfair Display', Georgia, serif", baslikAgirlik: 800, buyukHarf: false, govdeFont: "'Source Serif 4', Georgia, serif", arayuzFont: "'Inter', system-ui, sans-serif", metin: 19, satir: 1.65, boya: 'rgba(164,22,26,.09)', isaret: '#F5E6A8', ust: '#FAF7F2', ustYazi: '#1A1A1A', kagit: '#FAF7F2', kagitYazi: '#1A1A1A', kagitSoluk: '#524D47', sutun: 2, kapaklar: ['#1A1A1A', '#A4161A', '#3B4A5A', '#6B5C47', '#2F4F3A', '#5A2A3A', '#1A1A1A'], kapakYazi: '#FAF7F2' },
+  t07: { zemin: '#E9E9E7', desen: 'none', yuzey: '#F6F6F4', yuzey2: '#D9D9D7', bulanik: 'none', murekkep: '#000000', soluk: '#363636', vurgu: '#000000', vurguYazi: '#FFFFFF', cizgi: '#000000', kalin: '1.5px', yaricap: '4px', golge: 'none', baslikFont: "'Literata', Georgia, serif", baslikAgirlik: 600, buyukHarf: false, govdeFont: "'Literata', Georgia, serif", arayuzFont: "'IBM Plex Sans', system-ui, sans-serif", metin: 20, satir: 1.75, boya: 'rgba(0,0,0,.09)', isaret: '#CBCBC9', ust: '#F6F6F4', ustYazi: '#000000', kagit: '#F6F6F4', kagitYazi: '#000000', kagitSoluk: '#363636', sutun: 1, kapaklar: ['#000000', '#3A3A3A', '#5A5A5A', '#1E1E1E', '#474747', '#2B2B2B', '#000000'], kapakYazi: '#FFFFFF' },
+  t08: { zemin: '#0F1A15', desen: 'none', yuzey: '#16241D', yuzey2: '#203529', bulanik: 'none', murekkep: '#ECE3CC', soluk: '#BCB195', vurgu: '#C89B5A', vurguYazi: '#0F1A15', cizgi: '#3A5144', kalin: '1px', yaricap: '6px', golge: '0 10px 28px rgba(0,0,0,.4)', baslikFont: "'Cormorant Garamond', Georgia, serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'EB Garamond', Georgia, serif", arayuzFont: "'Inter', system-ui, sans-serif", metin: 21, satir: 1.85, boya: 'rgba(200,155,90,.20)', isaret: 'rgba(200,155,90,.36)', ust: '#0B140F', ustYazi: '#ECE3CC', kagit: '#131F19', kagitYazi: '#E7DEC6', kagitSoluk: '#BCB195', sutun: 1, kapaklar: ['#5A1E1E', '#1E3A2E', '#4A3416', '#1E2A4A', '#4A3A1E', '#2E1E3E', '#5A1E1E'], kapakYazi: '#ECD9B0' },
+  t09: { zemin: '#F4F1FB', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#EAE3F7', bulanik: 'none', murekkep: '#1E1B2E', soluk: '#4F4966', vurgu: '#6750A4', vurguYazi: '#FFFFFF', cizgi: '#E0D9F0', kalin: '1px', yaricap: '24px', golge: '0 2px 10px rgba(30,27,46,.06)', baslikFont: "'Nunito', system-ui, sans-serif", baslikAgirlik: 800, buyukHarf: false, govdeFont: "'Lora', Georgia, serif", arayuzFont: "'Nunito', system-ui, sans-serif", metin: 20, satir: 1.8, boya: 'rgba(103,80,164,.13)', isaret: '#FFE3A3', ust: '#F4F1FB', ustYazi: '#1E1B2E', kagit: '#FFFFFF', kagitYazi: '#1E1B2E', kagitSoluk: '#4F4966', sutun: 1, kapaklar: ['#6750A4', '#7D5260', '#386A20', '#006A6A', '#8B5000', '#4F378B', '#6750A4'], kapakYazi: '#FFFFFF' },
+  t10: { zemin: '#0A0E09', desen: 'repeating-linear-gradient(0deg, rgba(184,245,160,.035) 0 1px, transparent 1px 3px)', yuzey: '#0E150D', yuzey2: '#162613', bulanik: 'none', murekkep: '#B8F5A0', soluk: '#86C873', vurgu: '#39FF14', vurguYazi: '#0A0E09', cizgi: '#2E5A22', kalin: '1px', yaricap: '0px', golge: 'none', baslikFont: "'JetBrains Mono', monospace", baslikAgirlik: 700, buyukHarf: true, govdeFont: "'JetBrains Mono', monospace", arayuzFont: "'JetBrains Mono', monospace", metin: 17, satir: 1.75, boya: 'rgba(57,255,20,.15)', isaret: 'rgba(57,255,20,.32)', ust: '#0E150D', ustYazi: '#B8F5A0', kagit: '#0E150D', kagitYazi: '#B8F5A0', kagitSoluk: '#86C873', sutun: 1, kapaklar: ['#132011', '#1A2E16', '#0F1A0D', '#203A1A', '#162613', '#1A2E16', '#132011'], kapakYazi: '#B8F5A0' },
+  t11: { zemin: '#0B1020', desen: 'radial-gradient(circle at 12% 18%, rgba(255,120,90,.30) 0, transparent 40%), radial-gradient(circle at 88% 26%, rgba(90,120,255,.38) 0, transparent 44%), radial-gradient(circle at 50% 100%, rgba(60,190,160,.26) 0, transparent 46%)', yuzey: 'rgba(22,28,48,.55)', yuzey2: 'rgba(255,255,255,.08)', bulanik: 'blur(22px) saturate(150%)', murekkep: '#E8ECF5', soluk: '#A9B3C7', vurgu: '#8AAEFF', vurguYazi: '#0B1020', cizgi: 'rgba(255,255,255,.14)', kalin: '1px', yaricap: '18px', golge: '0 12px 32px rgba(0,0,0,.45)', baslikFont: "'Plus Jakarta Sans', system-ui, sans-serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'Literata', Georgia, serif", arayuzFont: "'Plus Jakarta Sans', system-ui, sans-serif", metin: 20, satir: 1.8, boya: 'rgba(138,174,255,.20)', isaret: 'rgba(255,214,102,.32)', ust: 'rgba(11,16,32,.50)', ustYazi: '#E8ECF5', kagit: 'rgba(22,28,48,.62)', kagitYazi: '#E3E8F2', kagitSoluk: '#A9B3C7', sutun: 1, kapaklar: ['#3A5BD9', '#B5523C', '#2E7F72', '#5B4BD1', '#8A5E08', '#1E2740', '#3A5BD9'], kapakYazi: '#FFFFFF' }
+};
+// Orman zemini: Android'in sayfa zemini (ForestMapScreen / ForestPanel: gündüz #DDF1E4→#F4FBF1, gece #10241B→#1B3A2B).
+// Koyu temalar gece ışığı ve gece görsellerini alır.
+const GECE_TEMALARI = ['t02', 't08', 't10', 't11'];
+const ZEMIN = { gunduz: ['#DDF1E4', '#F4FBF1'], gece: ['#10241B', '#1B3A2B'] };
+// Görseller (orman-gorselleri/): uygulamanın orman çizicisiyle (kelam-orman-ciz) masaustu/tests/veri/orman fikstürlerinden,
+// saydam zeminli. ada/harita: uzun-260 (189 ağaç, 71 kuru, 260 gün); ilk-ada: bos; fidan-37: bugunlu (büyüme 0,37);
+// fidan-tam: uzun-260 saplingLook (büyüme 1); bos-fidan: bos sapling (ağaçsız sütun).
+// ÇERÇEVE KURALI (Görev 12'nin kamerası; ayrıntı task-10-report.md): ada/harita/ilk ada, modellerin ekrandaki kutusu
+// içerik alanının "sahne dikdörtgenine" (x 40..G−40, y 100..Y−48) tek ölçekle sığıp ortalanacak biçimde yerleşir.
+// Fidan: büyümüş ağacın çerçeve kutusu 70 px'lik kareye sığar × (1 + 0,4·(1 − büyüme)), çizilen kutu diskin ortasında.
+const GORUNUMLER = {
+  ada: { orman: 'ada', ormanAdi: 'Bugünün adası', dolu: true, buyume: 37 },
+  harita: { orman: 'harita', ormanAdi: 'Bütün orman', dolu: true, buyume: 100, ipucu: true },
+  bos: { orman: 'ilk-ada', ormanAdi: 'İlk ada', kart: { sus: 'bos-fidan', baslik: 'Orman henüz boş', metin: "Takip'ten okuma planı gelince orman büyümeye başlar." } },
+  esitleme: { orman: 'ilk-ada', ormanAdi: '', sus: true, kart: { baslik: 'Eşitleme kapalı', metin: 'Ormanın telefondakiyle aynı olması için eşitleme gerekir.', dugme: 'Eşitlemeyi aç' } }
+};
+// '#RRGGBB' → 'rgba(r,g,b,a)' (seçili bölümün gölgesi temanın vurgusundan).
+function saydam(hex, a) {
+  const n = parseInt(hex.slice(1), 16);
+  return 'rgba(' + (n >> 16 & 255) + ',' + (n >> 8 & 255) + ',' + (n & 255) + ',' + a + ')';
+}
+function stiller(t, gece) {
+  const kenar = t.kalin + ' solid ' + t.cizgi;
+  const z = gece ? ZEMIN.gece : ZEMIN.gunduz;
+  // Orman camı: camlı temalarda (bulanık) gece camı lacivert değil, zeminin koyu yeşili (#0C1E16); durum kartı daha yoğun
+  // (gündüz beyaz .80, gece .72) — canlı çimenin bulanığı kartı lekelemesin. Camsız temalar kendi yüzeylerini kullanır.
+  const camli = t.bulanik !== 'none';
+  const cam = camli && gece ? 'rgba(12,30,22,.55)' : t.yuzey;
+  const durumCami = camli ? (gece ? 'rgba(12,30,22,.88)' : 'rgba(255,255,255,.95)') : t.kagit;
+  // Durum kartı canlı çimenin tam ortasında: doygunluk artırımı (saturate 150%) yeşili kartta lekeye çeviriyordu;
+  // bu kartta yalnız daha geniş bulanıklık (32 px), doygunluk yok; kart ormanın en karışık yerinde (gri kaya + parlak
+  // çimen) durduğundan buzlu süt camı yoğunluğunda (gündüz .95, gece .88) — tek düz yüzey okunur.
+  const durumBulanik = camli ? 'blur(32px)' : t.bulanik;
+  return {
+    kenar: kenar,
+    kok: 'height: 900px; background: linear-gradient(180deg, ' + z[0] + ', ' + z[1] + '); color: ' + t.murekkep + '; font-family: ' + t.arayuzFont + '; display: flex; flex-direction: column; overflow: hidden',
+    ust: 'background: ' + t.ust + '; color: ' + t.ustYazi + '; border-bottom: ' + kenar + '; backdrop-filter: ' + t.bulanik,
+    panel: 'background: ' + cam + '; color: ' + t.murekkep + '; border: ' + kenar + '; border-radius: ' + t.yaricap + '; box-shadow: ' + t.golge + '; backdrop-filter: ' + t.bulanik,
+    // Şerit ve seçici yuvarlak uçlu: 52 px şerit, 4 px içeride 36 px bölümler (iç içe yarıçaplar).
+    serit: 'background: ' + cam + '; color: ' + t.murekkep + '; border: ' + kenar + '; border-radius: 26px; box-shadow: ' + t.golge + '; backdrop-filter: ' + t.bulanik,
+    secici: 'background: ' + t.yuzey2 + '; border-radius: 22px',
+    secili: 'background: ' + t.vurgu + '; color: ' + t.vurguYazi + '; border: 0; border-radius: 18px; box-shadow: 0 2px 8px ' + saydam(t.vurgu, gece ? .22 : .28),
+    secilmemis: 'background: transparent; color: ' + t.murekkep + '; border: 0; border-radius: 18px',
+    ipucu: 'background: ' + cam + '; color: ' + t.soluk + '; border: ' + kenar + '; border-radius: 16px; backdrop-filter: ' + t.bulanik,
+    // Ormanın ortasındaki durum kartı: yoğun cam, metin tam mürekkep (canlı yeşil üstünde de okunur).
+    durumKarti: 'background: ' + durumCami + '; color: ' + t.kagitYazi + '; border: ' + kenar + '; border-radius: ' + t.yaricap + '; box-shadow: ' + t.golge + '; backdrop-filter: ' + durumBulanik,
+    halkaIc: 'background: ' + cam + '; color: ' + t.murekkep,
+    // Plan halkasının renkleri ve oranı (dış 96, iç 74 ≈ Plan'ın 120/92'si); halka içi saydam cam olduğundan konik dolgu
+    // yalnız 11 px'lik bantta kalır (içte dilim olarak görünmez).
+    halkaMaske: '-webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 11px), #000 calc(100% - 10.5px)); mask: radial-gradient(farthest-side, transparent calc(100% - 11px), #000 calc(100% - 10.5px))',
+    baslik: 'font-family: ' + t.baslikFont + '; font-weight: ' + t.baslikAgirlik + '; text-transform: ' + (t.buyukHarf ? 'uppercase' : 'none') + '; letter-spacing: ' + (t.buyukHarf ? '.03em' : '-.01em') + '; margin: 0',
+    sayi: 'font-family: ' + t.baslikFont + '; font-weight: ' + t.baslikAgirlik + '; letter-spacing: -.01em; margin: 0',
+    soluk: 'color: ' + t.soluk,
+    vurguYazi: 'color: ' + t.vurgu,
+    link: 'color: inherit; text-decoration: none',
+    dugme: 'background: ' + t.vurgu + '; color: ' + t.vurguYazi + '; border: ' + t.kalin + ' solid ' + (t.dugmeCizgi || t.vurgu) + '; border-radius: ' + t.yaricap + '; box-shadow: ' + t.golge
+  };
+}
+class Component extends DCLogic {
+  renderVals() {
+    const tema = this.props.tema || 't01';
+    const t = TEMALAR[tema] || TEMALAR.t01;
+    const gece = GECE_TEMALARI.indexOf(tema) >= 0;
+    const s = stiller(t, gece);
+    const g = GORUNUMLER[this.props.gorunum] || GORUNUMLER.ada;
+    const isik = gece ? 'gece' : 'gunduz';
+    const yol = (ad) => 'orman-gorselleri/' + ad + '-' + isik + '.png';
+    const dikildi = g.buyume >= 100;
+    return {
+      t: t,
+      s: s,
+      orman: g.orman ? yol(g.orman) : '',
+      ormanAdi: g.ormanAdi || '',
+      // Eşitleme kapalıyken ilk ada yalnız süs: soluk ve yumuşak (gerçek orman bilinmiyor).
+      ormanSusu: g.sus ? 'opacity: .32; filter: blur(3px) saturate(70%)' : '',
+      dolu: !!g.dolu,
+      adaSecili: this.props.gorunum === 'harita' ? 'false' : 'true',
+      haritaSecili: this.props.gorunum === 'harita' ? 'true' : 'false',
+      secAda: this.props.gorunum === 'harita' ? s.secilmemis : s.secili,
+      secHarita: this.props.gorunum === 'harita' ? s.secili : s.secilmemis,
+      sayilar: [{ deger: '189', ad: 'ağaç' }, { deger: '71', ad: 'kuru' }, { deger: '260', ad: 'gün' }],
+      // İz: Plan'daki yuzey2 açık temada beyaz cam kartta görünmez kaldığından vurgunun soluk tonu (boya).
+      halka: 'conic-gradient(' + t.vurgu + ' 0 ' + (g.buyume || 0) + '%, ' + t.boya + ' ' + (g.buyume || 0) + '% 100%)',
+      halkaAdi: dikildi ? 'Bugünün ağacı dikildi' : 'Bugünün ağacı yüzde ' + g.buyume + ' büyüdü',
+      fidan: yol(dikildi ? 'fidan-tam' : 'fidan-37'),
+      bugunBaslik: dikildi ? 'Bugünün ağacı dikildi' : 'Bugün %' + g.buyume,
+      bugunAlt: dikildi ? '' : 'Bugünün ağacı büyüyor',
+      ipucu: !!g.ipucu,
+      kart: !!g.kart,
+      kartSusu: g.kart && g.kart.sus ? yol(g.kart.sus) : '',
+      kartBaslik: g.kart ? g.kart.baslik : '',
+      kartMetin: g.kart ? g.kart.metin : '',
+      kartDugme: g.kart && g.kart.dugme ? g.kart.dugme : ''
+    };
+  }
+}
+</script>
+</body>
+</html>

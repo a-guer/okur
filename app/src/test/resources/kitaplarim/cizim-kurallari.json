@@ -1,0 +1,3495 @@
+{
+ "listeIsareti": [
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 1
+   },
+   "cikti": "•"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 2
+   },
+   "cikti": "◦"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 3
+   },
+   "cikti": "▪"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 4
+   },
+   "cikti": "▪"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 0
+   },
+   "cikti": "•"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 9
+   },
+   "cikti": "▪"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 2,
+    "style": "a"
+   },
+   "cikti": "◦"
+  },
+  {
+   "girdi": {
+    "ordered": false,
+    "depth": 1,
+    "devam": true
+   },
+   "cikti": ""
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 3,
+    "devam": true
+   },
+   "cikti": ""
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 3
+   },
+   "cikti": "3."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 1
+   },
+   "cikti": "1."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 4,
+    "number": 10
+   },
+   "cikti": "10."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 0
+   },
+   "cikti": "0."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": -5
+   },
+   "cikti": "-5."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 1000000
+   },
+   "cikti": "1000000."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 1,
+    "style": "a"
+   },
+   "cikti": "a."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 2,
+    "style": "a"
+   },
+   "cikti": "b."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 25,
+    "style": "a"
+   },
+   "cikti": "y."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 26,
+    "style": "a"
+   },
+   "cikti": "z."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 27,
+    "style": "a"
+   },
+   "cikti": "aa."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 28,
+    "style": "a"
+   },
+   "cikti": "ab."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 52,
+    "style": "a"
+   },
+   "cikti": "az."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 53,
+    "style": "a"
+   },
+   "cikti": "ba."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 702,
+    "style": "a"
+   },
+   "cikti": "zz."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 703,
+    "style": "a"
+   },
+   "cikti": "aaa."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 704,
+    "style": "a"
+   },
+   "cikti": "aab."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 18278,
+    "style": "a"
+   },
+   "cikti": "zzz."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 18279,
+    "style": "a"
+   },
+   "cikti": "aaaa."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 1,
+    "style": "A"
+   },
+   "cikti": "A."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 2,
+    "style": "A"
+   },
+   "cikti": "B."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 26,
+    "style": "A"
+   },
+   "cikti": "Z."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 27,
+    "style": "A"
+   },
+   "cikti": "AA."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 702,
+    "style": "A"
+   },
+   "cikti": "ZZ."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 2,
+    "number": 703,
+    "style": "A"
+   },
+   "cikti": "AAA."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 0,
+    "style": "a"
+   },
+   "cikti": "0."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": -1,
+    "style": "A"
+   },
+   "cikti": "-1."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 1,
+    "style": "i"
+   },
+   "cikti": "i."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 2,
+    "style": "i"
+   },
+   "cikti": "ii."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 3,
+    "style": "i"
+   },
+   "cikti": "iii."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 4,
+    "style": "i"
+   },
+   "cikti": "iv."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 5,
+    "style": "i"
+   },
+   "cikti": "v."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 8,
+    "style": "i"
+   },
+   "cikti": "viii."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 9,
+    "style": "i"
+   },
+   "cikti": "ix."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 14,
+    "style": "i"
+   },
+   "cikti": "xiv."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 40,
+    "style": "i"
+   },
+   "cikti": "xl."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 49,
+    "style": "i"
+   },
+   "cikti": "xlix."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 90,
+    "style": "i"
+   },
+   "cikti": "xc."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 400,
+    "style": "i"
+   },
+   "cikti": "cd."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 444,
+    "style": "i"
+   },
+   "cikti": "cdxliv."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 900,
+    "style": "i"
+   },
+   "cikti": "cm."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 1994,
+    "style": "i"
+   },
+   "cikti": "mcmxciv."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 2024,
+    "style": "i"
+   },
+   "cikti": "mmxxiv."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 3000,
+    "style": "i"
+   },
+   "cikti": "mmm."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 3888,
+    "style": "i"
+   },
+   "cikti": "mmmdccclxxxviii."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 3999,
+    "style": "i"
+   },
+   "cikti": "mmmcmxcix."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 3,
+    "number": 1,
+    "style": "I"
+   },
+   "cikti": "I."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 3,
+    "number": 4,
+    "style": "I"
+   },
+   "cikti": "IV."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 3,
+    "number": 1994,
+    "style": "I"
+   },
+   "cikti": "MCMXCIV."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 3,
+    "number": 3999,
+    "style": "I"
+   },
+   "cikti": "MMMCMXCIX."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 0,
+    "style": "i"
+   },
+   "cikti": "0."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 0,
+    "style": "I"
+   },
+   "cikti": "0."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": -1,
+    "style": "i"
+   },
+   "cikti": "-1."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": -1,
+    "style": "I"
+   },
+   "cikti": "-1."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 4000,
+    "style": "i"
+   },
+   "cikti": "4000."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 4000,
+    "style": "I"
+   },
+   "cikti": "4000."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 4001,
+    "style": "i"
+   },
+   "cikti": "4001."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 4001,
+    "style": "I"
+   },
+   "cikti": "4001."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 100000,
+    "style": "i"
+   },
+   "cikti": "100000."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 100000,
+    "style": "I"
+   },
+   "cikti": "100000."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 7,
+    "style": "x"
+   },
+   "cikti": "7."
+  },
+  {
+   "girdi": {
+    "ordered": true,
+    "depth": 1,
+    "number": 7,
+    "style": ""
+   },
+   "cikti": "7."
+  }
+ ],
+ "sayfaIsareti": [
+  {
+   "girdi": "85",
+   "cikti": "— 85 —"
+  },
+  {
+   "girdi": "xii",
+   "cikti": "— xii —"
+  },
+  {
+   "girdi": "",
+   "cikti": "—  —"
+  },
+  {
+   "girdi": "1",
+   "cikti": "— 1 —"
+  },
+  {
+   "girdi": "A-3",
+   "cikti": "— A-3 —"
+  },
+  {
+   "girdi": "  ",
+   "cikti": "—    —"
+  },
+  {
+   "girdi": "dipnot 4",
+   "cikti": "— dipnot 4 —"
+  },
+  {
+   "girdi": "—",
+   "cikti": "— — —"
+  }
+ ],
+ "sutunGenislikleri": [
+  {
+   "enAz": [],
+   "enCok": [],
+   "genislik": 500,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": []
+  },
+  {
+   "enAz": [],
+   "enCok": [],
+   "genislik": 0,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": []
+  },
+  {
+   "enAz": [
+    50
+   ],
+   "enCok": [
+    200
+   ],
+   "genislik": 500,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    200
+   ]
+  },
+  {
+   "enAz": [
+    50
+   ],
+   "enCok": [
+    900
+   ],
+   "genislik": 500,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    500.0
+   ]
+  },
+  {
+   "enAz": [
+    600
+   ],
+   "enCok": [
+    900
+   ],
+   "genislik": 500,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    500.0
+   ]
+  },
+  {
+   "enAz": [
+    50
+   ],
+   "enCok": [
+    900
+   ],
+   "genislik": 0,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": null
+  },
+  {
+   "enAz": [
+    50
+   ],
+   "enCok": [
+    900
+   ],
+   "genislik": -10,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": null
+  },
+  {
+   "enAz": [
+    50,
+    60,
+    70
+   ],
+   "enCok": [
+    100,
+    150,
+    200
+   ],
+   "genislik": 600,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    100,
+    150,
+    200
+   ]
+  },
+  {
+   "enAz": [
+    50,
+    60,
+    70
+   ],
+   "enCok": [
+    300,
+    400,
+    500
+   ],
+   "genislik": 600,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    152.94117647058823,
+    200.0,
+    247.05882352941177
+   ]
+  },
+  {
+   "enAz": [
+    40,
+    40
+   ],
+   "enCok": [
+    200,
+    400
+   ],
+   "genislik": 300,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    107.6923076923077,
+    192.3076923076923
+   ]
+  },
+  {
+   "enAz": [
+    100,
+    100
+   ],
+   "enCok": [
+    100,
+    100
+   ],
+   "genislik": 200,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    100,
+    100
+   ]
+  },
+  {
+   "enAz": [
+    100,
+    100,
+    100
+   ],
+   "enCok": [
+    500,
+    500,
+    500
+   ],
+   "genislik": 299,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": null
+  },
+  {
+   "enAz": [
+    1000,
+    50
+   ],
+   "enCok": [
+    1500,
+    60
+   ],
+   "genislik": 400,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    348.4919472913616,
+    51.50805270863836
+   ]
+  },
+  {
+   "enAz": [
+    1000,
+    50
+   ],
+   "enCok": [
+    1500,
+    60
+   ],
+   "genislik": 150,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": null
+  },
+  {
+   "enAz": [
+    5,
+    5,
+    5
+   ],
+   "enCok": [
+    10,
+    20,
+    30
+   ],
+   "genislik": 200,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    36,
+    36,
+    36
+   ]
+  },
+  {
+   "enAz": [
+    5,
+    5,
+    5
+   ],
+   "enCok": [
+    10,
+    20,
+    30
+   ],
+   "genislik": 107,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": null
+  },
+  {
+   "enAz": [
+    5,
+    5,
+    5
+   ],
+   "enCok": [
+    10,
+    20,
+    30
+   ],
+   "genislik": 108,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    36,
+    36,
+    36
+   ]
+  },
+  {
+   "enAz": [
+    0,
+    0
+   ],
+   "enCok": [
+    0,
+    0
+   ],
+   "genislik": 0,
+   "enAzSinir": 0,
+   "enAzTavan": 0,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "enAz": [
+    0,
+    0
+   ],
+   "enCok": [
+    0,
+    0
+   ],
+   "genislik": 10,
+   "enAzSinir": 0,
+   "enAzTavan": 0,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "enAz": [
+    -5,
+    20
+   ],
+   "enCok": [
+    -10,
+    30
+   ],
+   "genislik": 100,
+   "enAzSinir": 10,
+   "enAzTavan": 50,
+   "cikti": [
+    10,
+    30
+   ]
+  },
+  {
+   "enAz": [
+    10,
+    10
+   ],
+   "enCok": [
+    100,
+    100
+   ],
+   "genislik": 50,
+   "enAzSinir": 20,
+   "enAzTavan": 10,
+   "cikti": [
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "enAz": [
+    10,
+    10
+   ],
+   "enCok": [
+    100,
+    100
+   ],
+   "genislik": 100,
+   "enAzSinir": 20,
+   "enAzTavan": 10,
+   "cikti": [
+    50.0,
+    50.0
+   ]
+  },
+  {
+   "enAz": [
+    10
+   ],
+   "enCok": [
+    20,
+    30
+   ],
+   "genislik": 100,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": null
+  },
+  {
+   "enAz": [
+    36,
+    36,
+    36,
+    36
+   ],
+   "enCok": [
+    36,
+    36,
+    36,
+    36
+   ],
+   "genislik": 144,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    36,
+    36,
+    36,
+    36
+   ]
+  },
+  {
+   "enAz": [
+    36,
+    36,
+    36,
+    36
+   ],
+   "enCok": [
+    72,
+    72,
+    72,
+    72
+   ],
+   "genislik": 200,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    50.0,
+    50.0,
+    50.0,
+    50.0
+   ]
+  },
+  {
+   "enAz": [
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "enCok": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+   ],
+   "genislik": 1000,
+   "enAzSinir": 10,
+   "enAzTavan": 100,
+   "cikti": [
+    106.89655172413794,
+    112.06896551724138,
+    117.24137931034483,
+    122.41379310344828,
+    127.58620689655173,
+    132.75862068965517,
+    137.93103448275863,
+    143.10344827586206
+   ]
+  },
+  {
+   "enAz": [
+    36.5,
+    40.25
+   ],
+   "enCok": [
+    300.75,
+    120.5
+   ],
+   "genislik": 320.125,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    223.18169448476053,
+    96.94330551523947
+   ]
+  },
+  {
+   "enAz": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "enCok": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+   ],
+   "genislik": 2000,
+   "enAzSinir": 10,
+   "enAzTavan": 100,
+   "cikti": [
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25,
+    31.25
+   ]
+  },
+  {
+   "enAz": [
+    50,
+    50
+   ],
+   "enCok": [
+    30,
+    20
+   ],
+   "genislik": 400,
+   "enAzSinir": 36,
+   "enAzTavan": 144,
+   "cikti": [
+    50,
+    50
+   ]
+  }
+ ],
+ "satirYukseklikleri": [
+  {
+   "satirSayisi": 0,
+   "hucreler": [],
+   "cikti": []
+  },
+  {
+   "satirSayisi": -3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": []
+  },
+  {
+   "satirSayisi": 1,
+   "hucreler": [],
+   "cikti": [
+    0.0
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [],
+   "cikti": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "satirSayisi": 1,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 20
+    }
+   ],
+   "cikti": [
+    20
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 20
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 35
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    35,
+    10
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 20
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 30
+    },
+    {
+     "satir": 2,
+     "satirAyir": 1,
+     "yukseklik": 40
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 25
+    }
+   ],
+   "cikti": [
+    25,
+    30,
+    40
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 100
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 20
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 30
+    },
+    {
+     "satir": 2,
+     "satirAyir": 1,
+     "yukseklik": 5
+    }
+   ],
+   "cikti": [
+    20,
+    80,
+    5
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 40
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 20
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 30
+    }
+   ],
+   "cikti": [
+    20,
+    30,
+    0.0
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 50
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 20
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 30
+    }
+   ],
+   "cikti": [
+    20,
+    30,
+    0.0
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 3,
+     "yukseklik": 90
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 2,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    10,
+    70
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 1,
+     "satirAyir": 5,
+     "yukseklik": 100
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 2,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    0.0,
+    10,
+    90
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 1,
+     "satirAyir": 4,
+     "yukseklik": 50
+    }
+   ],
+   "cikti": [
+    0.0,
+    50.0
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 100,
+     "yukseklik": 70
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    60
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 2147483647,
+     "yukseklik": 70
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    60
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 100
+    },
+    {
+     "satir": 1,
+     "satirAyir": 2,
+     "yukseklik": 150
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 2,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    90,
+    60
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 1,
+     "satirAyir": 2,
+     "yukseklik": 150
+    },
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 100
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 2,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    90,
+    60
+   ]
+  },
+  {
+   "satirSayisi": 3,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 60
+    },
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 90
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    80,
+    0.0
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 5,
+     "satirAyir": 1,
+     "yukseklik": 30
+    },
+    {
+     "satir": -1,
+     "satirAyir": 1,
+     "yukseklik": 30
+    },
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10
+    }
+   ],
+   "cikti": [
+    10,
+    0.0
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 0,
+     "yukseklik": 30
+    },
+    {
+     "satir": 1,
+     "satirAyir": -2,
+     "yukseklik": 40
+    }
+   ],
+   "cikti": [
+    30,
+    40
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": -5
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 15
+    }
+   ],
+   "cikti": [
+    0.0,
+    15
+   ]
+  },
+  {
+   "satirSayisi": 2,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 10.5
+    },
+    {
+     "satir": 0,
+     "satirAyir": 2,
+     "yukseklik": 30.25
+    },
+    {
+     "satir": 1,
+     "satirAyir": 1,
+     "yukseklik": 7.125
+    }
+   ],
+   "cikti": [
+    10.5,
+    19.75
+   ]
+  },
+  {
+   "satirSayisi": 1048577,
+   "hucreler": [],
+   "cikti": []
+  },
+  {
+   "satirSayisi": 1048577,
+   "hucreler": [
+    {
+     "satir": 0,
+     "satirAyir": 1,
+     "yukseklik": 9
+    }
+   ],
+   "cikti": []
+  }
+ ],
+ "resimBoyutu": [
+  {
+   "dogal": [
+    800,
+    400
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    600.0,
+    300.0
+   ]
+  },
+  {
+   "dogal": [
+    100,
+    50
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    100.0,
+    50.0
+   ]
+  },
+  {
+   "dogal": [
+    600,
+    2000
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    270.0,
+    900.0
+   ]
+  },
+  {
+   "dogal": [
+    600,
+    2000
+   ],
+   "sutun": 600,
+   "sinir": 0,
+   "cikti": [
+    600.0,
+    2000.0
+   ]
+  },
+  {
+   "dogal": [
+    800,
+    400
+   ],
+   "sutun": 600,
+   "sinir": 0,
+   "cikti": [
+    600.0,
+    300.0
+   ]
+  },
+  {
+   "dogal": [
+    600,
+    400
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    600.0,
+    400.0
+   ]
+  },
+  {
+   "dogal": [
+    601,
+    400
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    600.0,
+    399.33444259567386
+   ]
+  },
+  {
+   "dogal": [
+    1000,
+    1000
+   ],
+   "sutun": 600,
+   "sinir": 300,
+   "cikti": [
+    300.0,
+    300.0
+   ]
+  },
+  {
+   "dogal": [
+    1000,
+    1000
+   ],
+   "sutun": 300,
+   "sinir": 600,
+   "cikti": [
+    300.0,
+    300.0
+   ]
+  },
+  {
+   "dogal": [
+    16384,
+    16384
+   ],
+   "sutun": 500,
+   "sinir": 800,
+   "cikti": [
+    500.0,
+    500.0
+   ]
+  },
+  {
+   "dogal": [
+    1,
+    1
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "dogal": [
+    8,
+    8
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    8.0,
+    8.0
+   ]
+  },
+  {
+   "dogal": [
+    800,
+    400
+   ],
+   "sutun": 600,
+   "sinir": -5,
+   "cikti": [
+    600.0,
+    300.0
+   ]
+  },
+  {
+   "dogal": [
+    0,
+    100
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "dogal": [
+    100,
+    0
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "dogal": [
+    -1,
+    100
+   ],
+   "sutun": 600,
+   "sinir": 900,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "dogal": [
+    100,
+    100
+   ],
+   "sutun": 0,
+   "sinir": 900,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "dogal": [
+    100,
+    100
+   ],
+   "sutun": -50,
+   "sinir": 900,
+   "cikti": [
+    0,
+    0
+   ]
+  },
+  {
+   "dogal": [
+    4000,
+    100
+   ],
+   "sutun": 333.5,
+   "sinir": 50,
+   "cikti": [
+    333.5,
+    8.3375
+   ]
+  },
+  {
+   "dogal": [
+    100,
+    4000
+   ],
+   "sutun": 333.5,
+   "sinir": 500.5,
+   "cikti": [
+    12.5125,
+    500.49999999999994
+   ]
+  }
+ ],
+ "baglantiGuvenli": [
+  {
+   "girdi": "https://ornek.org/a",
+   "cikti": true
+  },
+  {
+   "girdi": "HTTP://A.ORG",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:a@b.c",
+   "cikti": true
+  },
+  {
+   "girdi": "https:///x",
+   "cikti": false
+  },
+  {
+   "girdi": "javascript:alert(1)",
+   "cikti": false
+  },
+  {
+   "girdi": "file:///etc/passwd",
+   "cikti": false
+  },
+  {
+   "girdi": "data:text/html,x",
+   "cikti": false
+  },
+  {
+   "girdi": "intent://x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/\u0000",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/ b",
+   "cikti": false
+  },
+  {
+   "girdi": "",
+   "cikti": false
+  },
+  {
+   "girdi": "http",
+   "cikti": false
+  },
+  {
+   "girdi": "http:",
+   "cikti": false
+  },
+  {
+   "girdi": "https:",
+   "cikti": false
+  },
+  {
+   "girdi": "https://",
+   "cikti": false
+  },
+  {
+   "girdi": "https:// ",
+   "cikti": false
+  },
+  {
+   "girdi": "http://a",
+   "cikti": true
+  },
+  {
+   "girdi": "HtTpS://Ornek.Org:8443/yol?x=1#p",
+   "cikti": true
+  },
+  {
+   "girdi": "//ornek.org/a",
+   "cikti": false
+  },
+  {
+   "girdi": "ornek.org",
+   "cikti": false
+  },
+  {
+   "girdi": "/a/b",
+   "cikti": false
+  },
+  {
+   "girdi": "#b_1_2",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:?subject=x",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c?subject=merhaba",
+   "cikti": false
+  },
+  {
+   "girdi": "MAILTO:A@B.C",
+   "cikti": true
+  },
+  {
+   "girdi": "https://kullanici:parola@ornek.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://kullanici@/x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://@ornek.org",
+   "cikti": true
+  },
+  {
+   "girdi": "https://:80/x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://ornek.org:80",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]/x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1/x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://bücher.de/üye",
+   "cikti": true
+  },
+  {
+   "girdi": "https://xn--bcher-kva.de/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://例え.jp/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/a\tb",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/a\nb",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/a\rb",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/a\\b",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org\\x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/ b",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/　b",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/​b",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/‮b",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/é",
+   "cikti": true
+  },
+  {
+   "girdi": "ftp://a.org/x",
+   "cikti": false
+  },
+  {
+   "girdi": "tel:+905551112233",
+   "cikti": false
+  },
+  {
+   "girdi": "sms:123",
+   "cikti": false
+  },
+  {
+   "girdi": "vbscript:x",
+   "cikti": false
+  },
+  {
+   "girdi": "JaVaScRiPt:alert(1)",
+   "cikti": false
+  },
+  {
+   "girdi": "blob:https://a.org/x",
+   "cikti": false
+  },
+  {
+   "girdi": "about:blank",
+   "cikti": false
+  },
+  {
+   "girdi": "https:/a.org",
+   "cikti": false
+  },
+  {
+   "girdi": "https:a.org",
+   "cikti": false
+  },
+  {
+   "girdi": "https//a.org",
+   "cikti": false
+  },
+  {
+   "girdi": "http://?x",
+   "cikti": false
+  },
+  {
+   "girdi": "http://#x",
+   "cikti": false
+  },
+  {
+   "girdi": "http://a.org?x=1",
+   "cikti": true
+  },
+  {
+   "girdi": "http://a.org#x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/%00",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/%20",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+   "cikti": false
+  },
+  {
+   "girdi": "https://good.com＠evil.com/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://good.com／evil.com",
+   "cikti": false
+  },
+  {
+   "girdi": "https://evil.com＃good.com",
+   "cikti": false
+  },
+  {
+   "girdi": "https://evil.com？x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://evil.com：80/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a℀b.com/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://℅.com/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org﹫evil.com/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a℁b.com/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a℆b.com/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org﹟x/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org﹖x/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org﹕80/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a︓80/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org：80",
+   "cikti": false
+  },
+  {
+   "girdi": "https://＠a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://ａ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ａｂｃ.ｏｒｇ/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ＡＢＣ.org/yol",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/yol／x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/yol＠x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/?q=＠",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/#／",
+   "cikti": true
+  },
+  {
+   "girdi": "https://bücher.de/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/ａ",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ⓐ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a².org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ǆ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ﬁ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a․b.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a‥b.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a…b.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://kız.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://user＠x:pw@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u@a℀b.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org:８０/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org:80／x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[evil.com]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1.2.3.4]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[vZ.x]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[[::1]]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://x[::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1]x/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v1.x]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[fe80::1%25eth0]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]:8080/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]:/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]:abc/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]?x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]#x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[]",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[",
+   "cikti": false
+  },
+  {
+   "girdi": "https://]",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[a/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://::1]/x",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u@[::1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://u:p@[::1]:80/x",
+   "cikti": true
+  },
+  {
+   "girdi": "https://u[x@[::1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::ffff:1.2.3.4]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1.2.3.4]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::+1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[+1::]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.+4]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7:8]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7:8:9]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7::]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7:8::]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1::2]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1::2::3]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[:1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1:]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[:::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[12345::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[g::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.256]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::01.2.3.4]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.4.5]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1.2.3.4::]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[fe80::1%eth0]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[fe80::1%]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[fe80::1%25]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[fe80::1%a%b]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[fe80::1%a/b]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1%1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[V1.x]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v1.]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[vg.x]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v1.x:y]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[v1f.a-b~c]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[v1.x]:80/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[v.x]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1]:80:90/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org@[::1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]@/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[ ::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[１::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::ｆ]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1]​/",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c?attach=/etc/passwd",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c?attachment=file:///etc/passwd",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c?subject=x",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:?to=a@b.c",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c#x",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:a@b.c?",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:?",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c?x#y",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c#?x",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto:a@b.c,d@e.f",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:a%40b.c",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:#x",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:é@b.c",
+   "cikti": true
+  },
+  {
+   "girdi": "MAILTO:a@b.c?Subject=x",
+   "cikti": false
+  },
+  {
+   "girdi": "mailto://a@b.c",
+   "cikti": true
+  },
+  {
+   "girdi": "mailto:a@b.c?body=%3F",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/࢐",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/࢑",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/⁤",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/﻿",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/؜",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::A]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::a:B]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[0:0:0:0:0:0:0:0]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:1.2.3.4]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7:1.2.3.4]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.4]:80/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[00000::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[0001::1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1.2.3.04]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.0]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1.2.3.00]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::.1.2.3]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.4%x]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7::8]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1:2:3:4:5:6:7]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[:1::2]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1::]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1:]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1::2]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1:2:3:4:5:6:7:8]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7:8%x]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1%a:b]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1%%]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[:]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::]:80/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[:::]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1.2.3.4]:80/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1:2:3:4:5:6:7:8:]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.2.3.4:5]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[1.2.3.4:5::]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::١]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1.２.3.4]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u[x]@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u[x]@v1.x/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://u[x]@[::1]/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://u@x[::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u[x@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u]x@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u[x]@a.org:80/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[x]:p@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u@[::1]a/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u@[::1]:80/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]a/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a[::1]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[::1]x:80/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v1.x]y/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[v1.x]]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://[[v1.x]/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org/[x]",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/]",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org?[",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org#]",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org/a[b",
+   "cikti": true
+  },
+  {
+   "girdi": "https://a.org?x=[::1",
+   "cikti": true
+  },
+  {
+   "girdi": "https://[::1]/a]b",
+   "cikti": true
+  },
+  {
+   "girdi": "https://u：p@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://u℅p@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://ａ：b@a.org/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://a.org:℀/",
+   "cikti": false
+  },
+  {
+   "girdi": "https://ａ@ａ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://İ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ǅ.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://ª.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://㎑.org/",
+   "cikti": true
+  },
+  {
+   "girdi": "https://㏒.org/",
+   "cikti": true
+  }
+ ],
+ "icBaglanti": [
+  {
+   "girdi": "#b_3_12",
+   "cikti": [
+    2,
+    "b_3_12"
+   ]
+  },
+  {
+   "girdi": "#b_1_0",
+   "cikti": [
+    0,
+    "b_1_0"
+   ]
+  },
+  {
+   "girdi": "#b_0_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#x",
+   "cikti": null
+  },
+  {
+   "girdi": "b_3_1",
+   "cikti": null
+  },
+  {
+   "girdi": "https://ornek.org/#b_3_1",
+   "cikti": null
+  },
+  {
+   "girdi": "",
+   "cikti": null
+  },
+  {
+   "girdi": "#",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_",
+   "cikti": null
+  },
+  {
+   "girdi": "#b__1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3_",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3_1_2",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3_x",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_x_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#B_3_1",
+   "cikti": null
+  },
+  {
+   "girdi": "# b_3_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3_1 ",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_-1_2",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_1_-2",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_03_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3_01",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_+3_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_3_1\n",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_999999999_999999999",
+   "cikti": [
+    999999998,
+    "b_999999999_999999999"
+   ]
+  },
+  {
+   "girdi": "#b_1000000000_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_1_1000000000",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_99999999999999999999_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_٣_1",
+   "cikti": null
+  },
+  {
+   "girdi": "#b_12_0",
+   "cikti": [
+    11,
+    "b_12_0"
+   ]
+  },
+  {
+   "girdi": "#b_1_00",
+   "cikti": null
+  }
+ ],
+ "baglantiAcilabilir": [
+  {
+   "girdi": "mailto:destek@kotu.com%23@banka.com.tr",
+   "acilabilir": false,
+   "anaMakine": "destek@kotu.com#@banka.com.tr"
+  },
+  {
+   "girdi": "mailto:destek@kotu.com%23",
+   "acilabilir": false,
+   "anaMakine": "destek@kotu.com#"
+  },
+  {
+   "girdi": "mailto:destek%40kotu.com@banka.com.tr",
+   "acilabilir": false,
+   "anaMakine": "destek@kotu.com@banka.com.tr"
+  },
+  {
+   "girdi": "mailto:destek@kotu.com%40banka.com.tr",
+   "acilabilir": false,
+   "anaMakine": "destek@kotu.com@banka.com.tr"
+  },
+  {
+   "girdi": "mailto:destek@kotu.com@banka.com.tr",
+   "acilabilir": false,
+   "anaMakine": "destek@kotu.com@banka.com.tr"
+  },
+  {
+   "girdi": "MAILTO:a%23b@ornek.org",
+   "acilabilir": false,
+   "anaMakine": "a#b@ornek.org"
+  },
+  {
+   "girdi": "mailto:ali@ornek.org,destek%40kotu.com@banka.com.tr",
+   "acilabilir": false,
+   "anaMakine": "ali@ornek.org, destek@kotu.com@banka.com.tr"
+  },
+  {
+   "girdi": "mailto:destek@kotu.com#@banka.com.tr",
+   "acilabilir": false,
+   "anaMakine": "destek@kotu.com#@banka.com.tr"
+  },
+  {
+   "girdi": "mailto:ali@ornek.org#x",
+   "acilabilir": false,
+   "anaMakine": "ali@ornek.org#x"
+  },
+  {
+   "girdi": "mailto:ali@fa%C3%9F.de",
+   "acilabilir": false,
+   "anaMakine": "ali@faß.de"
+  },
+  {
+   "girdi": "mailto:ali@faß.de",
+   "acilabilir": false,
+   "anaMakine": "ali@faß.de"
+  },
+  {
+   "girdi": "mailto:ali@b%C3%BCcher.de",
+   "acilabilir": true,
+   "anaMakine": "ali@xn--bcher-kva.de"
+  },
+  {
+   "girdi": "mailto:ali@bücher.de",
+   "acilabilir": true,
+   "anaMakine": "ali@xn--bcher-kva.de"
+  },
+  {
+   "girdi": "mailto:ali@banka.com.tr%2Ekotu.com",
+   "acilabilir": true,
+   "anaMakine": "ali@banka.com.tr.kotu.com"
+  },
+  {
+   "girdi": "mailto:ali@banka.com.tr%2ekotu.com",
+   "acilabilir": true,
+   "anaMakine": "ali@banka.com.tr.kotu.com"
+  },
+  {
+   "girdi": "mailto:ali@ornek.org%2Cveli@kotu.com",
+   "acilabilir": true,
+   "anaMakine": "ali@ornek.org, veli@kotu.com"
+  },
+  {
+   "girdi": "mailto:a@b.c%0D%0ABcc:x@y.z",
+   "acilabilir": false,
+   "anaMakine": "a@b.c%0D%0ABcc:x@y.z"
+  },
+  {
+   "girdi": "mailto:a@b.c%0Ax@y.z",
+   "acilabilir": false,
+   "anaMakine": "a@b.c%0Ax@y.z"
+  },
+  {
+   "girdi": "mailto:ali%E2%80%AEgro.kotu@ornek.org",
+   "acilabilir": false,
+   "anaMakine": "ali%E2%80%AEgro.kotu@ornek.org"
+  },
+  {
+   "girdi": "mailto:a@b.c%3Fattach=/etc/passwd",
+   "acilabilir": false,
+   "anaMakine": "a@b.c?attach=/etc/passwd"
+  },
+  {
+   "girdi": "mailto:ali%20veli@ornek.org",
+   "acilabilir": true,
+   "anaMakine": "ali veli@ornek.org"
+  },
+  {
+   "girdi": "mailto:ali%zz@ornek.org",
+   "acilabilir": false,
+   "anaMakine": "ali%zz@ornek.org"
+  },
+  {
+   "girdi": "mailto:ali%2@ornek.org",
+   "acilabilir": false,
+   "anaMakine": "ali%2@ornek.org"
+  },
+  {
+   "girdi": "mailto:ali@ornek.org,veli@ornek.org",
+   "acilabilir": true,
+   "anaMakine": "ali@ornek.org, veli@ornek.org"
+  },
+  {
+   "girdi": "mailto:ali@ornek.org,,veli@ornek.org",
+   "acilabilir": true,
+   "anaMakine": "ali@ornek.org, veli@ornek.org"
+  },
+  {
+   "girdi": "mailto:Ali@Ornek.ORG",
+   "acilabilir": true,
+   "anaMakine": "Ali@ornek.org"
+  },
+  {
+   "girdi": "mailto:a@b.c",
+   "acilabilir": true,
+   "anaMakine": "a@b.c"
+  },
+  {
+   "girdi": "https://iyi.com@kotu.com/",
+   "acilabilir": true,
+   "anaMakine": "kotu.com"
+  },
+  {
+   "girdi": "HTTPS://ORNEK.org",
+   "acilabilir": true,
+   "anaMakine": "ornek.org"
+  },
+  {
+   "girdi": "https://bücher.de/",
+   "acilabilir": true,
+   "anaMakine": "xn--bcher-kva.de"
+  },
+  {
+   "girdi": "https://faß.de/kitap",
+   "acilabilir": false,
+   "anaMakine": "faß.de"
+  },
+  {
+   "girdi": "https://[::1]:8443/x",
+   "acilabilir": true,
+   "anaMakine": "[::1]"
+  },
+  {
+   "girdi": "https://ornek.org/straße?ß=1",
+   "acilabilir": true,
+   "anaMakine": "ornek.org"
+  },
+  {
+   "girdi": "javascript:alert(1)",
+   "acilabilir": false,
+   "anaMakine": ""
+  },
+  {
+   "girdi": "mailto:a@b.c?x=1",
+   "acilabilir": false,
+   "anaMakine": ""
+  },
+  {
+   "girdi": "mailto:ali@ornek.org%zz",
+   "acilabilir": false,
+   "anaMakine": "ali@ornek.org%zz"
+  },
+  {
+   "girdi": "mailto:ali@ex%20ample.com",
+   "acilabilir": false,
+   "anaMakine": "ali@ex ample.com"
+  },
+  {
+   "girdi": "mailto:ali@Ex_Ample.com",
+   "acilabilir": false,
+   "anaMakine": "ali@ex_ample.com"
+  },
+  {
+   "girdi": "mailto:ali_veli@ornek.org",
+   "acilabilir": true,
+   "anaMakine": "ali_veli@ornek.org"
+  },
+  {
+   "girdi": "mailto:ali@[192.168.1.1]",
+   "acilabilir": false,
+   "anaMakine": "ali@[192.168.1.1]"
+  },
+  {
+   "girdi": "https://ornek.org/a%zz",
+   "acilabilir": true,
+   "anaMakine": "ornek.org"
+  }
+ ]
+}

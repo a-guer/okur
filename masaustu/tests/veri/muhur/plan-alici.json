@@ -1,0 +1,135 @@
+{
+  "aciklama": "masaustu/araclar/muhur-fikstur.py --senaryo plan-alici ile üretildi (server/forest_server.py seal_box); yalnız sınama anahtarları. Bağlamı ya da yöneticisi yanlış kutularda 'plans' boştur.",
+  "okuyucuOzelDer": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx+hRANCAARr+F1f6EWYsQymGZ7AnM19NdzXGV/dHcdzegxnAG7yUblS8l7sHe7R/KGRg4mQRmNX0xSt+36XYLjZr8jzmpWt",
+  "okuyucuNoktasi": "BGv4XV/oRZixDKYZnsCczX013NcZX90dx3N6DGcAbvJRuVLyXuwd7tH8oZGDiZBGY1fTFK37fpdguNmvyPOala0=",
+  "yoneticiNoktasi": "BLFqCyudZBGeUd5+sMIc4lLyWs9iuyRQqIqt05Codkn/xec8UFzMDP0NOlTuh+5q9PkiiARvDHIgw1CMmGua414=",
+  "kullanici": "KK-0001",
+  "planlar": {
+    "sozler@1": {
+      "planId": "plan-sozler-01",
+      "revision": 1,
+      "content": "{\"kitap\":\"Sözler\",\"kitap_id\":\"herkul:risale:sozler\",\"olusturma_tarihi\":\"2026-09-16\",\"baslangic_tarihi\":\"2026-09-16\",\"gunluk_kelime_hedefi\":2200,\"toplam_kelime\":118342,\"toplam_gun\":2,\"gunler\":[{\"gun\":1,\"tarih\":\"2026-09-16\",\"kelime_hedefi_kumulatif\":2200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"textPosition\":1500,\"textLength\":8000,\"exact\":\"bir paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.19}}},{\"gun\":2,\"tarih\":\"2026-09-17\",\"kelime_hedefi_kumulatif\":4400,\"hedef\":{\"chapterIndex\":1,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"textPosition\":300,\"textLength\":9000,\"exact\":\"başka paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.03}}}]}",
+      "kutu": "AQRMaH0qeFk0LisibkceEB21Z2GKcvcuqW0mtgWmvBoRcWG2vJMy1Xv1Y4lhTX6oRhu9OYprmtoVc/ifdfeAh3xlZud23EkkzFtYwQf5o0kv9Y/5TJtbDHNDjukrqOUCq1jEpsKq7AsAz/2C7qAI3BfxMfBkR0S5c053uIFFSNCJTxJJhow9cGAizO5L75JuGtyIHOTbfIDA6Z7Ztno6B4sXRiofxDEICWibAFhACmwQ7uXm0ukjKSHVZUSdBx/c+DP0WbiFIRx0HOWndcrM4Y1jY8jN9KltJFEiUCfewXZLknfrl6AaSpQTVohfMm5SdnT2imtN4qh+AXqX+CXprLoye8xne0G+SHlDyKudHYdLzQCl9xz2LjjQum7NAY0YtNoXXpDAkklM+5+aEIisKPVVibG3UWW8qPEXQgErrkI3qOKKgjSBNsIH4Gnd4xHHEbOmfe9FbsIIV296LIcy7r6GyfrNkt2pM5kAFIjzERq7wiqMa31KLhtQR4zkGYm9NAFJpqa0vGGWOeka6RaMpqLpYvZHpRxHLsQs+vmfddn1ThmMH94a7AcPdrayj1Um7DOlSbo7JyQzQ4/vv+s/njTMd6UtCdxd+p9G8Pvk2e3uuUlGuLy3ID3fAMytNGadFeUMwEFI8WYc9opcnCiLZYjSnhLX9a5nxLZKnzbONkLbyiQIAekq/j09JiNzapnpWKM83+rDf4MRyZ/Lmwh1jnTWEjFNXNsf0RBDe2NIvOLu9+8HS/2eKZDkaN2EhSfTDQ8muvDs6jMmRi5eTIn5RepKcYxBxSIgUYIN6J1fYxp2bHNKwNkYd8G9vDaoKdpPGc0ftc1tM2Vi7wjNTaa1l1cYsK8fVf4d1PSLg+ctAuLLGjyiHAiuk4qD555zPjzt+cWPlc3I1Ecw8E8arhRPuC8AXO+MvVRV5K8UIGVpfGgcDenjGW7XBwSBlyBrduOSKqVUo1kyQ6BFNgGX5iI+rESi44iyhOVRB3sjUeZcQO2iSRy3RsVLoTJ7FrMa8OCaW0NQR6z7fh9DFQr16N/JeQXV1snkzDdUL8/hJ+v4neVeayKCPep277paVVi/1K2eW9vubxu1Srl3dCqrBUCsFRjF4xIwyJuZ2jBGElw44via5Ec1/iSs7zca5tdLxk9Krc+mzTFQBneebU9z8nTq2Ko9ca53gEVOvqmuSR4j1AkMVAdm4/N/Rg8BHP7mMFpijEs1+vAluzSp3BEXpw/vIDlKkU4pHOWzpzpfm3mDZdHlQI8qMDjkWkV1B6Ti9iKs7S051moRYlLPDFVzA/bjMOm/nfH+Slaz0L9MwQbIZITBpQahbH/SukLGUdHxDhezOVZAE3goXJvovEikYY0ZUSOvsAmfqs6j4GfYfhDndIvK6TnRl8i21MTMnxqZimgbX/veF/QBmM1pzp0AEMk1ik77euohY8MOjvN55DBd1Kz5dtSrDoB02NXEsfo="
+    },
+    "sozler@2": {
+      "planId": "plan-sozler-01",
+      "revision": 2,
+      "content": "{\"kitap\":\"Sözler\",\"kitap_id\":\"herkul:risale:sozler\",\"olusturma_tarihi\":\"2026-09-16\",\"baslangic_tarihi\":\"2026-09-16\",\"gunluk_kelime_hedefi\":2200,\"toplam_kelime\":118342,\"toplam_gun\":2,\"gunler\":[{\"gun\":1,\"tarih\":\"2026-09-16\",\"kelime_hedefi_kumulatif\":2200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"textPosition\":1500,\"textLength\":8000,\"exact\":\"bir paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.19}}},{\"gun\":2,\"tarih\":\"2026-09-17\",\"kelime_hedefi_kumulatif\":4400,\"hedef\":{\"chapterIndex\":1,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"textPosition\":600,\"textLength\":9000,\"exact\":\"başka paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.07}}}]}",
+      "kutu": "AQTq12kjcSJvU45+sLcVv1VaYUrJZ5/nY4ET8GeavQ2lzckOjETYg+/RjpaZhsZAQBFGukh3ilN9uz3Ob1JXJE/58mpuPHvyade+GRUMLTKUtdmzapeU5iN6i3CMimVYJ4HQUHYG0dXplIU6O09vXJhesB7P2p7P6p9Mrh08uKvpBflqHQjVt3tp5RIS7+KcapxP+1cpxL56TnLLAV53F1CyCcPziGPy5mPPAueoOdWM+MZepzmluZHqXpytuxPtAkZTuhrjzQvtNixDI6CpAM88XF4L8kDPPG1K/3frTxfHVBC3pSTxghC+7s24nMTLIuH/bMmt3yBFByidva1unzn+oJR76IqG2NsVS9aCIc08cgJvGwU8wOKm8OK8KnhLg19bHKVO8fmq5abrlmIoBP1Djqaw4VAqx21SNckL63i6RAc6LhZecGoYu2K/MUf9qGUxZCCerDm2HCEzdMHb6mQZTIbuIjSOwDfr0nIsAjobd5lCtV575SVoXJ0NFcey3ZxF84MRaki87PULYpsC+EadwwivmuwUO4SlE8zfykHSjMKFpYYoATNj42+5CaUk3Ly8Aqz4xUXBW+tCcU67mA1rHqXQYTUPsmOntZ9m6uBaEUgFNXiWBVqv5W5JRFD1s+XBZ6hr28JQObXg5EfQApbmFLEKP7+NTzI2mcKpxcBM3g5rV5mZJose61dZTEdP3Ix2mjXwuxLjHKs0ovU/bksexB0ntwlLCcF95Ju8aA5fuM8GUg1J3DAXn17+qUPt57lvzSiH18dW8mA8VPY0RKP/5df81yKIeGdoinSauM0QLV0Yk/1e3rdQmr2skFidAzkdCF7ZCQFvptGknZ7pPOo0YFq2SdTFUVeWgjYqhbDBSu1B1iO4Smv3n/z9iF89nUfD3LY7zsB4YKNYdRVFyM6UdGf/fW/S0xE5fvFU4+CnyEKqKb/SIvQ6ZF6GFWl2DnXKPoOymambafN5bt5n5ePxJJhvM+8VF5Mpjyd4rS/t4hLJ/42NjD6yZHwP5l+5I0BIwQWyWTPYyw3q5SozUJkMeQYiKU6JHHm3B8tExAWhxzv3E2mrdGjVvvhY7mTw5lKH4Se0qNECExmYrnRfxMhWuAhNNjdxNbQuyZ8KV442cL57Ctmh6Gb+a99fHOhwDCio8Vnx9METLpnuND1TGSuarNmzE0MNmj9QJQk9yP+j1eGaAK2tbUbp7HFMBXvw7RhKz8YuXKSrYLsmxFvyvrzQgMlBkxRFaGLEuS57qNci+nXj6ViEFEuny5laQS+gnxxxrBe30EfYp81efxuwnez0Sob6nbTGnE3QHxQvizKNZrpZM4+5P3vZl83zWEkmjd5FXOYpZ/9UHseC8gi9Pfx41GWob2AWDMhxVMgFRtTV6+VWMN/ICNpXJncs0BQQnlb0l41LhUqrC4p92h1LvurGbNtRIJ5EjLYofKgx0ecTXQ0GPKxYau8kVno5"
+    },
+    "mektubat@1": {
+      "planId": "plan-mektubat-01",
+      "revision": 1,
+      "content": "{\"kitap\":\"Mektubat\",\"kitap_id\":\"herkul:risale:mektubat\",\"olusturma_tarihi\":\"2026-09-16\",\"baslangic_tarihi\":\"2026-09-16\",\"gunluk_kelime_hedefi\":2200,\"toplam_kelime\":118342,\"toplam_gun\":2,\"gunler\":[{\"gun\":1,\"tarih\":\"2026-09-16\",\"kelime_hedefi_kumulatif\":2200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"textPosition\":1500,\"textLength\":8000,\"exact\":\"bir paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.19}}},{\"gun\":2,\"tarih\":\"2026-09-17\",\"kelime_hedefi_kumulatif\":4400,\"hedef\":{\"chapterIndex\":1,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"textPosition\":300,\"textLength\":9000,\"exact\":\"başka paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.03}}}]}",
+      "kutu": "AQTJmMSqDdHI9tUKw92u5DayAQhcJPAXps9DxF4DSGU7BBjVnezhgtiN+HP3JM/aHTEKPkKJC93+O+8tnHJxk7671SvTyTkXlB3hR6hZdMo3Ve9gx8u9e1GXO19tbCd73NWguMHkQy1n171OhjW99FLA6rzsUi0oYelALhoql2iZ70T7aUz5KkwpLDuzcsUjzqqNo+cCg147yVoHSSGHnnNSdVtK+78snvt7BBRTuYwYev6Z+N9o/Oq35z4eP71DiAiEZN+IqsnTUgtkBqPFIFikRkTuqJsvpouF+RGZmpXtqCX5eek6PHhBAv/atdlLPBJfoYxvzWKxR8zPwcbL1GNW5B4YeuVzQw3TPFtDo0YoFssMR39at/e2RBQUj5sKqHNKXgxU7sOzSE7Cx+aYm3zTrK1kPM3Dv1JjeU1fNLsEK+PJ8TV+Keg1q7Qdd+WXXK836xkfQlM4RpYF6kx6ILTcQg/Po9c12k+wTYexPdFAd5ozGZZpIZEKi2HsrjF0oak0smJ4ZxQbniax3DOMriXoAC0PYm4OwfZRbVVdkjEKLlmPr5R3GUM1SBmROc5D37C0lTCfc0fYG46DdwPfCxHj4iiIBxkTptRGDAM+F3tKhPQLtEfbWi/owNidf9jGTCtNJTdu4zyrailXMWpRRcnupdBUGWbmIbRUsVbxPepkJ91vKs0lrHHQH8g/c3l9uo8fbC+A8upfhvkiyZSy9ruQ1W4Ak3vvAc6Pt/SlbCEzVx2ZT1ELxTd2VivYJG/XxAT9GsRMldRIflo0ljRkgKpQSqIf83qZzNXtWSeWjfI8ljSfIxB7+hGdkviVAH/6Kh876SBPiFkVvofyVEo3fgLbGD6/5RlcFc1P9+Q68XhsCC5JgS+qnFtL+ORb/oCu+Oi5kXwwktQveu0m+9gtSqqqIeLUQPLdrOdEP7qAkpympoFKhSzPYV5qgsaijR7TsWZLLN2y6v6UWabTFPcMobCqLZNK6ZCyzJvkC/qFmY+k2AfOkNe9h/yPqRrrqtvUfUH8aGk/Z7BSnollxRd6nCxRzTRXxzYncCxHcOMknMZqdLoIKIsrNxIeCPXbx2nWIdv1ZFmJzs0kO00b1uj59F+330OWyjUS66/sWhq5nzdoufZSTXrzK1T6KnjdqWVnQ7ViIMEnrKxcKZQrHajKRWVBmQpLuqByKlngXV1w+nCFxHnQ16YOwUOMnsuey25LqD6xJo/KWSiB6LFngAvJHoYNphaCHvOnkQcBS+HoHxpjBtenRiMHRwgbYQdELVyj2lsAzh8ELGCDJLJvGl1BmHjXJ99tCDE0X/LPhjd7lUixYILDFNpUOA+yFLnqEYjSWqEEbs99u0TsyZrUJux+DdNX3AVcH7ZzmbieYeDFi7DNWtdUovgTtB3wdB15CNH43ejf40h0BBASLA60he32NPpWC/LMI0pM6pphroGrHVQLORJZs2QNih7t+wBlj9oC"
+    },
+    "sozlerYeni@1": {
+      "planId": "plan-sozler-02",
+      "revision": 1,
+      "content": "{\"kitap\":\"Sözler (yeni)\",\"kitap_id\":\"herkul:risale:sozler\",\"olusturma_tarihi\":\"2026-09-20\",\"baslangic_tarihi\":\"2026-09-20\",\"gunluk_kelime_hedefi\":2200,\"toplam_kelime\":118342,\"toplam_gun\":2,\"gunler\":[{\"gun\":1,\"tarih\":\"2026-09-20\",\"kelime_hedefi_kumulatif\":2200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"textPosition\":1500,\"textLength\":8000,\"exact\":\"bir paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.19}}},{\"gun\":2,\"tarih\":\"2026-09-21\",\"kelime_hedefi_kumulatif\":4400,\"hedef\":{\"chapterIndex\":1,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"textPosition\":300,\"textLength\":9000,\"exact\":\"başka paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.03}}}]}",
+      "kutu": "AQSXJgssq8JfZ5dzxwVIkRemqSH3vQersP/Q1BakfBAGyfCi7hv6mgmb/Y15YpSZsOEuAZaHDbWo3gG5XAo6XyXqPkd+DgczgyZ0gazIXM/UDQDccOxYzaO2F/r+8ItQLh+h9x+c7NNOpxrwgyuprgLvyS3ZeagqJRIZQOe5pH8u1e9okDBGkMBPK8CwRFAzDLn/CHzKpkflRpXfknJArRSVCSx8q368oCBa2Yy1lSrPq47Fc72h4R5m8vJRKVUzhnDBqlNpxiqroJOQmpMSbASH1cfZBvF1BcvMVdL84T0yIx+aIwWKxPlV0FYqybYpP6pYYpU0FLK61C4bsNsRB7MeIGK7UzZo5pVk9DruNsl3sIs7jPym99g7HeAu+R2nMuZZZKvLs77YV0oQsQeTD0hSO1KrAUJ8qpQOCpIPDk9cxv2LNv0tDH6LemysoWPwdj60FkJApQeE0JFkTAeaYrr7pfoVWDUqBPH0l5YtjCEPUL+Mc3ydwwRtI0/uH720pYdSvln/xKavb1JjktsP+0naRsyj3teYfWc9N8g4SjQHUxlaE2ADSGou+NzM6ZrCGd3pUIOlcA37x1Tw84fT558RpI+lazk+4IhMT+vh+/A5EGJxzfqb+FAJUqsvu5puGFJN+3O3Xfx64icfpYIlMbhbP+SwvZ0wEPAP/avyV4Gy0z5OTUq/CGdP975jB+oF67bIcLCmSfDI7AgB9aMY2WQPiKvibzItA4Do0dgrPz5ZmSz/zKZRyBSnnPfwDcdaRfwyDV+YSISp/zy9uYGt9J/U+O/H5wnX/LlBW+fTTPPSdBgRv0kCMuHphq3rApDABgTgcVyFvrKazEZJoolyYL4XKZydQPcYLfdqM2gJ23wla4DL4oOY3N976g4vk5AwvFERCHqH4gBgGvDpKYoXrDI7eHRYskBKNK+o68KOiriK/VvxDyBdBl12WuOALcRqBeqBKBzEphzQmLA+hxAZ7rP+tDNunj2TT6PwDgyWzAMnQBYT6HprzBHCtt0Kp/nMpjIMtArD7fWg8NqsfwXqZTtm+jcnbZkBJQ76NctJOGGyeSqX5d5Y2q/VFm7CK9dviMgFTHr53RI4XH/OlIwUr4e9Qhr6Oa6ISdNoz/Lshi/DnxcdwAd0ZprcrgR8QIM/8N05QTh1WDr1iDPPQdUo3HAPW5X8E1R9iHAdOGwNhp18kovgOE7A1xIFZCnlhY6iJBQIq1il+WO7atYCqsWIJCSWXG/PorOXr+8VmAMnHgInErfBcKW95wZ5IveU7mw1vVJfU6vIzjsJdDo/wS+BqhlkD6xn2ftEl6XzUHD2lrMZzkMUPB27C3VwViTLL3wfPTIWUBSvz0O0hsC1piSvJIJcDWYpqnjAp/W0n0JKmlCV7v7WCg+EuHARFdEx2BmoAAAaCu/yZcPhShTzZp148zincTD2CEoqceSkKVlfnC3gHT+BYHXquPv68Qw0yu5Pj0UT"
+    },
+    "sozler@1-baskaYonetici": {
+      "planId": "plan-sozler-01",
+      "revision": 1,
+      "content": "{\"kitap\":\"Sözler\",\"kitap_id\":\"herkul:risale:sozler\",\"olusturma_tarihi\":\"2026-09-16\",\"baslangic_tarihi\":\"2026-09-16\",\"gunluk_kelime_hedefi\":2200,\"toplam_kelime\":118342,\"toplam_gun\":2,\"gunler\":[{\"gun\":1,\"tarih\":\"2026-09-16\",\"kelime_hedefi_kumulatif\":2200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"textPosition\":1500,\"textLength\":8000,\"exact\":\"bir paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.19}}},{\"gun\":2,\"tarih\":\"2026-09-17\",\"kelime_hedefi_kumulatif\":4400,\"hedef\":{\"chapterIndex\":1,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"textPosition\":300,\"textLength\":9000,\"exact\":\"başka paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.03}}}]}",
+      "kutu": "AQRTLerQZgULFO9Rajo3sLTbrbsDT5fT/sKPj/UMprCQrXToRthDE1gbOm4n+gkIQ86l4QYRp2BCnHd+M6voCLYtjH2QCxRc5fo18vbmX2j7SMS4emiYQP223Lq/b6DXW4qALftuuYWfQmrDyo/5l7xi4rybw4G8SQ29q0T4ll3T8iAOZZGYRS4PSkDsZ38nNRtRQ8LswU/FMQquy8FowvM1wm6MJ+2UPKWUs3ycLEUsgJ5keVdyliE3OBqh3gRnpTpTdBp4zV2tPzR2QDY72KbZw0nbQKUNF/GdvdIwqR0Wzc1ql5qnfYUGg/6jhyx8fqWuu8OL7JjLwTAh4BDxQgJcSANg6Unf/D6QS0jQOWgahExtICiGlboUXvwf13FB0kKAvbqYUVM6HMQPEgTWvpEc34ROvgywhbpCfQu3kz3J+0GBWUgNxMGBxa24zbDKo9tQyss7LE/L3aySYTV64j1vq2fdnjAYW+xycKIotG2F2dTOLaj4xOMrUPzAUBKgJaUhlOsQw9w5RXVtK741WgJscF3Dtpr7cjF5eJnqFRvsl/9etv4oNIDQcpr86De2qBqmD+KWtrjZj5eYWrf80FjDC6Mdfq1MJMoYyMI1/ERVzJK+i6Qzob4zx/z4xCnfK+5k7yvGFNnkeGYCszQJaW508SArdKGFn8Bra/4wwRQ0fsd7tcMys7XeCRvrgFY6kypFZ5vdN4CUDIYDNIaApB5Yj5Ru3w8p8qcKgBMiOJMsMGWCfVa1Nsc3D+xH6HFO3csUcajB88w4sH9wNPUtTTssz7i1mYMg1sSUNNwj8dNkT4txHDnNREojKAQsF8yBE3f8qAqLj7/U3eE/9FfimtKx+Afi0oILHCpof5VFH1pIVoInV911CTfrJfMbPWvT5e+LSAr55z/B6I9HK8uQMcdrJb37Z7DQF+n5j0ZDQuYJUNCzzCOMc5fY9vroH1VeB6BJxUMZlB6xboMjKcxOEM2IZcn2YSAFzyuhcyRbjMyRuvwUGXMTZvAVbwgqCDTqxWarQRgR6ElShExRrilbUbPXf//VRGZdyfGf3rTIFslbl+NsiVBgYJKIT0M2fOA5SJqpe1kuZKFEaUbcOcL2+yyUAjeeueAE7UYYbINJId33DCAmcRYLsrmVGyFad6R4Kty9IcOZNO9eAsESXzx/y0QnB3Br0E8KOGNMA7lCiPa3bwihGmjo/tGXZ63XtWprhiGeZRZOQqpD3FoBDgKBhdorUdJsOFIuC2lNYNLmbQEgaepxlh2M3HOjYsxOrygnvunPJp0Di29Q5uvhL315xD/rQw6xVzf5Es2Op/zuWgW85tZYI5pL8zY/HYg5MDPwBI81RyPV8t0xR542Lrws9fvVJEjlERmBmUropTudYAswnbcNwEusbUpjEppxr4MhqT5hujiQSPfGuMu+M9b2DB9yqMtDN4X4NAJkPHGey4qB+Uu4wZvP4kiWtA=="
+    },
+    "sozler@1-baskaBaglam": {
+      "planId": "plan-sozler-01",
+      "revision": 1,
+      "content": "{\"kitap\":\"Sözler\",\"kitap_id\":\"herkul:risale:sozler\",\"olusturma_tarihi\":\"2026-09-16\",\"baslangic_tarihi\":\"2026-09-16\",\"gunluk_kelime_hedefi\":2200,\"toplam_kelime\":118342,\"toplam_gun\":2,\"gunler\":[{\"gun\":1,\"tarih\":\"2026-09-16\",\"kelime_hedefi_kumulatif\":2200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0000.xhtml\",\"textPosition\":1500,\"textLength\":8000,\"exact\":\"bir paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.19}}},{\"gun\":2,\"tarih\":\"2026-09-17\",\"kelime_hedefi_kumulatif\":4400,\"hedef\":{\"chapterIndex\":1,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/chapter-0001.xhtml\",\"textPosition\":300,\"textLength\":9000,\"exact\":\"başka paragraf\",\"prefix\":\"\",\"suffix\":\"\",\"progression\":0.03}}}]}",
+      "baglam": "plan:KK-0002:plan-sozler-01:1",
+      "kutu": "AQT5sWISU8NvDfqUcqzUDQ9Sg26RV+CelLxyTd164Ks8jEKkqcvOwPm4VIdHj3ICERmGm7CDq2Ip0JY3+TxeSSvSfM4mytp3esXOgKJhiyBBkMfrd6nwau0xyv7NtN0+4XxbpqEtBGRJs3X9VmoQKDjvyrCMNDH/PbGF9wWOpte537zJZ4cgALm3gzdfzEU5/+Gy1Dzn4qAkBjYLhRmvWGCGm4vL6KQZTMdrS7L5J6Q9l657pjxu/endBfPTKI4KwpJ+1fpq5ODCMGKwqDHzvXv4YYgd7QEWSeLuUmauJMInBeLQDT7R8MiN58j51vP9FeZa2nu64ESf7JwTJMfZeS0xSt2E5V2hkhKIry9CPMZrseyWPgA1aT5on2lXbfwfTfi0US8g7cbYhStuxOzz042S35O0IZVVoioaTkSw8GFy8NzkvKKuVBFdZfJmUeGKLYVlUVg5V+zxMWhemYTMBkvu1ZhM10ilzgKkNUrObtGOQB4i/r9nR3u4x9sKA+FkVnjGI2ggg1jOtto5wLjy7uiz0CVoKOZ+NednizL2d8CGOKTgJvy6jGBojEXjrIDIXXUynKQroQWFOIYISp9c4O1SCdcabHpT1qAw8OcXI8oeeElgMRupdwMS8VPKUjvg0Lu6y1H35Cm43XVW0hbHyFHLSTqYrLTalLadsiUDxEWBGzNpbN2fr89QANxHkJJDeU0eQo87VOCuuvmKHRYb3QWLKy5cIRwGuru4CenXvw0NYGR98MpW+/2vTLsceuslFXE/W/lCyGORY3g9ckNkggSI6tjEhvu+/nZJR3xsiH64lmTUlFcMyd8CgiokDYqqvnidsEShi0tAUzoKQtXnMNvsf4yIo0ze0tCuVxvp7WSwSlhdExaCD9rPGIvF45cYWbtYPIae3pCGDk9fOKtQHoDM9tSD9K753JVeDthYSysilNJlklDghqmDWKsgIZxXGVpEEzk/PEGoz2QItCYQd8d3qBArFFXqD8VFYby3AIxd+IMOf5bTv1Brt47zySnZDbzJY0dTNs66xcOSXbjAN3/xMO8R1Lq/0G34PV6n++hMI7l/mKeKxBO1BwNAO2zz9oF1lI99PS/Hx9gKEu2jVaY1kSoRVN2/gaJoDYGpPpW7+iST72K5xWqwlsN6l4EgtQUSc/1BaUNDX162vKT6toHYc0TmogVKotJIDNACYMHNtObugimbokB9AojIJ/T3vo1DvN77NtY91xZo6tz/dKor8v5RxDyZeeaP/j+xaV9ZhiZ3RtEkDk1wF43/BXv7u8gnvyjPPnRtjpWhCOeJtSY/lBQwOoNGuyArZikepzxYX3+4buvtntGkCDoPSbtjeQS4lN52pqm30Y5mb33wJ+Rm265iutT4uulzdjt1/jW8K57rgNXPgQF0uhe0+cGF6ul1RoOP6O2AXIzcmHI1bHCIfCPyVVcJhsPexTpd8UKqe/Tf8jYJcbXHWA=="
+    }
+  },
+  "listeler": {
+    "tek100": {
+      "issuedAt": 100,
+      "content": "{\"issuedAt\":100,\"plans\":[{\"planId\":\"plan-sozler-01\",\"revision\":1}]}",
+      "plans": [
+        {
+          "planId": "plan-sozler-01",
+          "revision": 1
+        }
+      ],
+      "kutu": "AQSAP1H0EM9+wzf/ToQDcIXHMNFAAhBaIYe2wgca8ZCkLVA/KlESisILl4Wrdji/jqHP8G1tovPTeJtrTymFxrM1DQStnhXTGffFkvV0znxff4y+/d6kTFJThx3CJN0aq1ahzeT8WVwpfuYLKtUDmjuZ7rEnY4PzrP4mIaOAHjw0RBiz/ytbHcQTlkEB7myL2ZCJvrR4WZWxfJwo6MNKVJaz8UNE0z93+0fXu+PeTTH22qfB7+c3HyCz55w/Ra37vKZGihucE6NzL4wffU3U0WR1bnr6+/dpkHYhlp4nuRoG8aIVKesaYtHmL09lOVsY5r7ujb9T9eOqyjXZhJvInOMd/sFJOGsQJaRBjHHi2y+UMSY6uMvLYm7jNsEyQ3voPuo="
+    },
+    "iki100": {
+      "issuedAt": 100,
+      "content": "{\"issuedAt\":100,\"plans\":[{\"planId\":\"plan-sozler-01\",\"revision\":1},{\"planId\":\"plan-mektubat-01\",\"revision\":1}]}",
+      "plans": [
+        {
+          "planId": "plan-sozler-01",
+          "revision": 1
+        },
+        {
+          "planId": "plan-mektubat-01",
+          "revision": 1
+        }
+      ],
+      "kutu": "AQQY1iR8BgvJ6grpmYYtPlPZ5KCxi0dbu6yH+nQGkZl7ClOPAa/o61C9hriFX6/tJIvAQJaH8G2j1IV0q/ybzt9lsotrP4QUwoGjnJams+anq2FWmvowfDW/lWkN4gOx8z5tukLXtJWLVsb8VTBZkkyQ5owee4a8yYLnB7oUoyF/CEOzOpMKu37S4dZo3IE2qiIh8Ctm9Yav/9HXuBYdHpwGbBPIK8cOMazOOn4eIpcUiwhXERUEDhMaQD7r/iqs2x67IaZus5xbEZ7v/g1w8asNATJHHqqAzrOl+Rrwru0YPfby5qVjX6pQUT7N/cRC3KPfpcZwAwCqcDOKFg0TLClM5kJ5pKmz32lzB57/ghIiYFrZONy0PHnYAE/XEtB12d5KFyVh9pLX26rhgP9lVQkgk7HdGpNWOo7aflJh9kuOAGqjD7I4rHDxj/a/oXXFDlbIng=="
+    },
+    "tek200": {
+      "issuedAt": 200,
+      "content": "{\"issuedAt\":200,\"plans\":[{\"planId\":\"plan-sozler-01\",\"revision\":2}]}",
+      "plans": [
+        {
+          "planId": "plan-sozler-01",
+          "revision": 2
+        }
+      ],
+      "kutu": "AQTJUazkCMjxs9uysP/X8gJ+OO05Mhy2fbK9eSx1ak3rMCB6ciOaAcKlZsPH4WqTFzKDAntpIcTwTzDtKHqjhFNZtj4rw1U33/4kdwMrSHEvdCdm4v78cncpmdHc30ZLrciVzIvSdLW+8L0AAlp7/ldh2a3kx7v5uRga3qJ9qd9EfKODno4utXqrvO97yYtg8xTVTb9LXNIGvAk5LA/XHkz+0DQK9GeVeZ0aWAjU7Za1/MPT8dugsrcBd3ttyzV+z7ySGSWrIOgasNcsW+HuM/J7NxR5np9sbVE3RFl3Ld8turKaZBen8kunK78vAaijozPdWTCj/fHyX2LRwOctKBysUIUfGzb3bi0366S4B+BhRs9ScDiUGKBnOajmncFxl/cb"
+    },
+    "yeni200": {
+      "issuedAt": 200,
+      "content": "{\"issuedAt\":200,\"plans\":[{\"planId\":\"plan-sozler-02\",\"revision\":1}]}",
+      "plans": [
+        {
+          "planId": "plan-sozler-02",
+          "revision": 1
+        }
+      ],
+      "kutu": "AQRYBnzA13VGtI+7F2lrwbRb9ZinFMdatqhzdHb3z1fQqv4ah41Ui+2qYKkX7hMBLkMISOJ2GXhtdwkEOnmGaDvH6esy/MgFbkcuFDlxdochaXu9vBF4kj1Zzf2UriCbD1TMS5Jlc66gBIDXV1GOJ+2R76jvLfmbyNt+/vvFei2WkDcD88qCwvvfZRBATVMPqylVAvb3d8XbDB5eWevF5PzyHNEvRjjfiwOV/hl+iBU7pypW/Ztau18THs8E/WGFF51Av/tV4d2b33C6u7KgL9BkhzbkJDipAZkn6SyVjh8ivxDqWGOsZLPn5UTvM5hUjcTRIToRqeVA7WQUu82gqjb8Xpx0OHs1ocX+bbpHaR4CKAigMEdYUl4SPO57xRCZZ+lquw=="
+    },
+    "eski50": {
+      "issuedAt": 50,
+      "content": "{\"issuedAt\":50,\"plans\":[{\"planId\":\"plan-mektubat-01\",\"revision\":1}]}",
+      "plans": [
+        {
+          "planId": "plan-mektubat-01",
+          "revision": 1
+        }
+      ],
+      "kutu": "AQRXUBXvzJpNdG0Ht8dd3i7VaMGI5SOBfXIo66F9sJqcrhR6zRfe5SBObeEcyZLB6w85VTEOHWfJEeBNMWtZqSaKqsOjnj3ojAhIRNVAzR3cEIBAtQaUEfaBI1Ft54sJlZXIWkU3oT9qrakDKSrAt/ZQ1BLNTf+PrOenyk709eCLLxNJFr+lu1iCb5GGNtbJccFdxJAiDyWJ/ThYZEE/h2KuBs546o9EyEKwtZ/x5gT7lEAaAJUueuGVTZxWrcm7KYbnZERurAVhrfuBFair66/rCLyR30KQx3dbhB6toWHeOOfbIwga2eSKn/s0rnsIEYIPimnr4aXztNXHBxxeiOV7yrn9Wc7KODejewc+EqJCDkC/PcBmDRUFl5f0DswJxoyZgA=="
+    },
+    "sozlerVeYok200": {
+      "issuedAt": 200,
+      "content": "{\"issuedAt\":200,\"plans\":[{\"planId\":\"plan-sozler-01\",\"revision\":2},{\"planId\":\"plan-sunucuda-yok-01\",\"revision\":1}]}",
+      "plans": [
+        {
+          "planId": "plan-sozler-01",
+          "revision": 2
+        },
+        {
+          "planId": "plan-sunucuda-yok-01",
+          "revision": 1
+        }
+      ],
+      "kutu": "AQS5gzc/rBKRSZiwzuvR1TmsUNGAH52eMcG47s+s6CPs0ztYwqGEb6Mqndw3PqHYxDS3SZq28sS4trbnbYIae44j1DyJ4/pcR8bp1LIJyjnf5PFYbrGQd5gWsulnUSqLwMv4koo5i3bSAbLepvo9Cs9eZLVLQE93kream+cG2tD04j8CiaOZSOA//oKQ1CPrBSXohKC7RIVVnnm5v+JDhOwag8ZWGuGjsd3IF/cXFrbc82J+WWQ9CkXQjf+fGWTVPLlFJKwMgcdAnO7h0tK/eNyl/hjHPFr7F3JaK05zUC5yO/J9U+bliIpY9Yb3vsGCW7MPnpQq8NFuQ6+byiPWeAgx0NFLOl/26WjZjXT7HSDIbzrvybLC5cEHUIFI6cYwxcHKowKyBX3hyIYXbJxDRMjP0An3TE6ph88MQlwcLyVOqdKaI7q3D0e2witVUUx9tgraQPaddq/ZRA=="
+    },
+    "baskaYonetici300": {
+      "issuedAt": 300,
+      "content": "{\"issuedAt\":300,\"plans\":[{\"planId\":\"plan-mektubat-01\",\"revision\":1}]}",
+      "plans": [],
+      "kutu": "AQR5Pb0tVQ9XQGsUnDQ41d/s0+KhTeKHOjl+fWM62SmogIOJjf+Wk+93lEtc8NvlaH0rmf89UhKTgKzQg6qD8Ez3wzOJ0c5biF8sa7CNA+CawTleo+wTdfLpn+RV/zrAdr33VvoKBzd8ohX3ZP6F+NXge3LQmnbnpbf4K8XnVossFc7FdSyrlCTuiGvznhnzL4eff342q1vjo8YqOelwlTaV68g9c/9QLP9/VAYmCybsUkV4EtfN7xEIg6HVWpiF7oB/C64hxqL7x6JCytBAnY/hpTMw8G441PaYNbv+q3WbBewuzfETFb7eIq5cWAhwvpdvELO6vDiHXq+C/izCUV+6Z7GAYQ0BPk08CrE+0FNuHRyi5uIg1ZXv7M7vBN9uKnDlCw0="
+    },
+    "baskaBaglam300": {
+      "issuedAt": 300,
+      "content": "{\"issuedAt\":300,\"plans\":[{\"planId\":\"plan-mektubat-01\",\"revision\":1}]}",
+      "plans": [],
+      "baglam": "planlist:KK-0002",
+      "kutu": "AQQfT5tnbZuRmV2Yb2+1qeW5cIaienC78TSimO2q8bdealicp0cTtMhdjOXOFhecPFsMNQ7q7lfPR4+RtJg+gnEEyNQybGqJThchRgE0kFid7vN0fW2fUl1TyZIneDTvsPNZ5Dtz/tj2mzPkrLFnSG0vN9g0W4RDyO1mnadhewhgSpGt6JiPIDS2fdMTaf74nwJeKRgwNtUhuTF/A+DnvviCEO3YUVn15lB336kAtbWPWOd7+LebcM7fKlEOf/CFaNyCe1LYIVKxnl378Qcr+4LZbf4QCXfWPzOuLK5/OWKyMWb/9g3movWKlF9I2Ez2PRcfm3jdyCyUfQfI20WJEE6MnTQAABP6OK4wyumeaY8OTsVtOCGV2UxJq3r1gBC+CXn6bA=="
+    }
+  }
+}

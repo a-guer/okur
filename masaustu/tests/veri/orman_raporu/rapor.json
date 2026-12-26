@@ -1,0 +1,69 @@
+// Masaüstü Orman Task 13: tst_orman_raporu rapor_alanlari_android_ile_ayni'nin beklenen reportData'sı. Elle yazıldı:
+// Android app/…/forestsync/ForestSyncEngine.kt buildPayload + run okunarak, alan alan. "//" ile başlayan satırlar
+// sınamada atılır. Fikstür (sınamadaki Ortam::tohum): saat yerel 5 Aralık 2026 10:00; plan "Deneme" (deneme:kitap,
+// 3-4-5 Aralık, bölüm 1/2/3 başı); okur bölüm 2'nin 500. karakterinde; telefondan orman günleri, gün özetleri, okuma
+// kayıtları; bir vurgu ve bir PDF mürekkebi notu; kelimelerTohumu'nun 3 kelime notu.
+{
+// buildPayload: .put("appVersion", BuildConfig.VERSION_NAME) → masaüstü kelam::surum(); sınama yerine "@SURUM@" koyar.
+"appVersion": "@SURUM@",
+// .put("readingDate", ReadingDayClock.effectiveReadingDate()): 10:00 < 19:00 → aynı gün.
+"readingDate": "2026-12-05",
+// JSONObject().put("liveSharing", liveSharing): canlı paylaşım onayı Task 14'e dek yok → false; false iken
+// "intervals" eklenmez (if (liveSharing) payload.put("intervals", …)).
+"liveSharing": false,
+// .put("today", {growth: standing.growth.toDouble(), complete: standing.complete, hasAssignment, books:
+// ReadingPlanTracker.booksJson(standing.plans)}). Bugünkü hedef bölüm 3 başı, dünkü bölüm 2 başı; okur 2:500 →
+// kesir 500/1000 = 0,5 (Float), IN_PROGRESS; büyüme ataması olan planların ortalaması 0,5; tamam değil.
+"today": {
+  "growth": 0.5,
+  "complete": false,
+  "hasAssignment": true,
+  "books": [
+    {"bookId": "deneme:kitap", "title": "Deneme", "status": "IN_PROGRESS", "fraction": 0.5, "daysBehind": 0,
+     "dayNumber": 3, "dayCount": 3, "startDate": "2026-12-03", "endDate": "2026-12-05"}
+  ]
+},
+// .put("forest", getForestDaysOnce(): ORDER BY date ASC, {date, completed}). record() rapordan önce çalışır: 4 Aralık
+// (geçmiş plan günü, kaydı yok) kuru yazılır; 20 Kasım ve 3 Aralık telefondan; bugün tamam değil → yok.
+"forest": [
+  {"date": "2026-11-20", "completed": true},
+  {"date": "2026-12-03", "completed": true},
+  {"date": "2026-12-04", "completed": false}
+],
+// .put("snapshots", getDailySnapshots(): ORDER BY date ASC, {date, growth: Float.toDouble, complete, hasAssignment,
+// books: JSONArray(booksJson), updatedAt}). updatedAt uzak kayıtta Hlc.ms(hlc) (telefon HLC'si 1764950400000).
+// 20 Kasım'ın growth'u belgede 0.1: Android toFloat ile okur → 0.10000000149011612. 5 Aralık'ı record() bu raporda
+// yazar (updatedAt yerel HLC, sınama gerçek saatle denetleyip 0 koyar).
+"snapshots": [
+  {"date": "2026-11-20", "growth": 0.10000000149011612, "complete": true, "hasAssignment": true, "books": [],
+   "updatedAt": 1764950400000},
+  {"date": "2026-12-04", "growth": 0.75, "complete": false, "hasAssignment": true,
+   "books": [{"bookId": "deneme:kitap", "title": "Deneme", "status": "IN_PROGRESS", "fraction": 0.75, "daysBehind": 0,
+              "dayNumber": 2, "dayCount": 3, "startDate": "2026-12-03", "endDate": "2026-12-05"}],
+   "updatedAt": 1764950400000},
+  {"date": "2026-12-05", "growth": 0.5, "complete": false, "hasAssignment": true,
+   "books": [{"bookId": "deneme:kitap", "title": "Deneme", "status": "IN_PROGRESS", "fraction": 0.5, "daysBehind": 0,
+              "dayNumber": 3, "dayCount": 3, "startDate": "2026-12-03", "endDate": "2026-12-05"}],
+   "updatedAt": 0}
+],
+// .put("readingTime", getDurationsByBookAndDate(): SELECT bookId, date, SUM(duration) … GROUP BY bookId, date →
+// {bookId, date, durationMs}). Sözler 4 Aralık: telefon 600 000 + bu bilgisayar 300 000.
+"readingTime": [
+  {"bookId": "deneme:kitap", "date": "2026-12-05", "durationMs": 120000},
+  {"bookId": "herkul:risale:sozler", "date": "2026-12-04", "durationMs": 900000},
+  {"bookId": "herkul:risale:sozler", "date": "2026-12-05", "durationMs": 60000}
+],
+// .put("books", okuma süresi olan kütüphane kitapları {bookId, title}). deneme:kitap kütüphanede (külliyatta) yok:
+// Android'deki gibi atlanır.
+"books": [
+  {"bookId": "herkul:risale:sozler", "title": "Sözler"}
+],
+// run: payload.put("notesSharing", notesSharing) — not paylaşımı varsayılan açık.
+"notesSharing": true,
+// run: .put("noteCount", notes.length() + kelimeNotlari.size): 1 vurgu (PDF mürekkebi sayılmaz) + 3 kelime notu.
+"noteCount": 4,
+// run: payload.put("reason", reason).
+"reason": "acilis",
+// run: .put("sentAt", now) — sınama saatini denetleyip 0 koyar (yerel saat diliminden bağımsız olsun).
+"sentAt": 0
+}

@@ -1,0 +1,43 @@
+{
+  "denetim": "kontrol",
+  "kaynak": "katman",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Bu satır metin katmanından gelir",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "ve olduğu gibi yazılır; 1453 sayısı da öyle.",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+diff --git a/clientlibrary/service/lib.go b/clientlibrary/service/lib.go
+index 73011f1..2547c44 100644
+--- a/clientlibrary/service/lib.go
++++ b/clientlibrary/service/lib.go
+@@ -12,6 +12,7 @@ import (
+ 	"github.com/gogo/protobuf/proto"
+ 
+ 	"github.com/anyproto/anytype-heart/core"
++	"github.com/anyproto/anytype-heart/core/api"
+ 	"github.com/anyproto/anytype-heart/core/event"
+ 	"github.com/anyproto/anytype-heart/metrics"
+ 	"github.com/anyproto/anytype-heart/pb"
+@@ -36,6 +37,7 @@ func init() {
+ 
+ 	PanicHandler = conc.OnPanic
+ 	metrics.Service.InitWithKeys(metrics.DefaultInHouseKey)
++	api.SetMiddlewareParams(mw)
+ 	registerClientCommandsHandler(
+ 		&ClientCommandsHandlerProxy{
+ 			client: mw,

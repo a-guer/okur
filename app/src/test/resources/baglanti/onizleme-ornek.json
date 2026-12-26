@@ -1,0 +1,600 @@
+{
+ "surum": 1,
+ "baslik": "Kuşların Göç Yolları Değişiyor",
+ "yazar": "Ayşe Yılmaz",
+ "taban": "https://ornek.org/haber/",
+ "parcalar": [
+  {
+   "kimlik": "p1",
+   "tur": "baslik",
+   "md": "# Kuşların Göç Yolları Değişiyor",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p1_0",
+     "type": "heading",
+     "alignment": "center",
+     "depth": 1,
+     "content": [
+      {
+       "type": "text",
+       "text": "Kuşların Göç Yolları Değişiyor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p2",
+   "tur": "paragraf",
+   "md": "Bilim insanları, iklim değişikliğinin **göçmen kuşların** rotalarını nasıl etkilediğini yıllardır inceliyor, ancak son veriler *beklenenden hızlı* bir değişime işaret ediyor.",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p2_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Bilim insanları, iklim değişikliğinin "
+      },
+      {
+       "type": "text",
+       "text": "göçmen kuşların",
+       "bold": true
+      },
+      {
+       "type": "text",
+       "text": " rotalarını nasıl etkilediğini yıllardır inceliyor, ancak son veriler "
+      },
+      {
+       "type": "text",
+       "text": "beklenenden hızlı",
+       "italic": true
+      },
+      {
+       "type": "text",
+       "text": " bir değişime işaret ediyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p3",
+   "tur": "paragraf",
+   "md": "Araştırma ekibi, [yayımlanan raporda](https://bilim.example/rapor) leyleklerin, turnaların ve kırlangıçların göç tarihlerinin son on yılda ortalama dokuz gün öne kaydığını, bazı türlerin ise kışı artık güneye inmeden geçirdiğini yazıyor.",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p3_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Araştırma ekibi, "
+      },
+      {
+       "type": "text",
+       "text": "yayımlanan raporda",
+       "link": "https://bilim.example/rapor"
+      },
+      {
+       "type": "text",
+       "text": " leyleklerin, turnaların ve kırlangıçların göç tarihlerinin son on yılda ortalama dokuz gün öne kaydığını, bazı türlerin ise kışı artık güneye inmeden geçirdiğini yazıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p4",
+   "tur": "resim",
+   "md": "![Göç eden leylek sürüsü](assets/r1)",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p4_0",
+     "type": "image",
+     "asset": "r1",
+     "width": 0,
+     "height": 0,
+     "alt": "Göç eden leylek sürüsü"
+    }
+   ]
+  },
+  {
+   "kimlik": "p5",
+   "tur": "paragraf",
+   "md": "Leylekler Boğaz üzerinden geçerken, eylül ayında çekilen bir fotoğraf.",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p5_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Leylekler Boğaz üzerinden geçerken, eylül ayında çekilen bir fotoğraf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p6",
+   "tur": "baslik",
+   "md": "## Veriler nasıl toplandı?",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p6_0",
+     "type": "heading",
+     "alignment": "center",
+     "depth": 2,
+     "content": [
+      {
+       "type": "text",
+       "text": "Veriler nasıl toplandı?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p7",
+   "tur": "paragraf",
+   "md": "Çalışmada kullanılan veriler, gönüllü gözlemcilerin, halkalama istasyonlarının ve uydu vericilerinin kayıtlarından derlendi. Ekip bu bağlantıya tıklayanların göremeyeceği bir yöntem değil, açık veri kullandı.",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p7_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Çalışmada kullanılan veriler, gönüllü gözlemcilerin, halkalama istasyonlarının ve uydu vericilerinin kayıtlarından derlendi. Ekip bu bağlantıya tıklayanların göremeyeceği bir yöntem değil, açık veri kullandı."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p8",
+   "tur": "paragraf",
+   "md": "Gözlem noktalarının sayısı yıllara göre şöyle değişti, ve her istasyonda en az üç gözlemci çalıştı:",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p8_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Gözlem noktalarının sayısı yıllara göre şöyle değişti, ve her istasyonda en az üç gözlemci çalıştı:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p9",
+   "tur": "tablo",
+   "md": "| Yıl | İstasyon | Gözlemci |\n| --- | --- | --- |\n| 2015 | Kızılırmak Deltası | 42 kişi |\n| 2020 | Manyas Gölü | 57 kişi |\n| 2025 | Eber Gölü | 63 kişi |",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p9_0",
+     "type": "table",
+     "cols": 3,
+     "rows": [
+      {
+       "cells": [
+        {
+         "col": 0,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": true,
+         "alignment": "center",
+         "content": [
+          {
+           "type": "text",
+           "text": "Yıl"
+          }
+         ]
+        },
+        {
+         "col": 1,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": true,
+         "alignment": "center",
+         "content": [
+          {
+           "type": "text",
+           "text": "İstasyon"
+          }
+         ]
+        },
+        {
+         "col": 2,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": true,
+         "alignment": "center",
+         "content": [
+          {
+           "type": "text",
+           "text": "Gözlemci"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "cells": [
+        {
+         "col": 0,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "2015"
+          }
+         ]
+        },
+        {
+         "col": 1,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "Kızılırmak Deltası"
+          }
+         ]
+        },
+        {
+         "col": 2,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "42 kişi"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "cells": [
+        {
+         "col": 0,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "2020"
+          }
+         ]
+        },
+        {
+         "col": 1,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "Manyas Gölü"
+          }
+         ]
+        },
+        {
+         "col": 2,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "57 kişi"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "cells": [
+        {
+         "col": 0,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "2025"
+          }
+         ]
+        },
+        {
+         "col": 1,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "Eber Gölü"
+          }
+         ]
+        },
+        {
+         "col": 2,
+         "colspan": 1,
+         "rowspan": 1,
+         "header": false,
+         "alignment": "left",
+         "content": [
+          {
+           "type": "text",
+           "text": "63 kişi"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p10",
+   "tur": "paragraf",
+   "md": "Araştırmacılar sonuçları değerlendirirken üç aşamalı bir yol izlediklerini, her aşamada verilerin bağımsız olarak denetlendiğini belirtiyor:",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p10_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Araştırmacılar sonuçları değerlendirirken üç aşamalı bir yol izlediklerini, her aşamada verilerin bağımsız olarak denetlendiğini belirtiyor:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p11",
+   "tur": "liste",
+   "md": "1. Ham kayıtlar temizlendi ve yinelenen gözlemler ayıklandı.\n\n2. Türlere göre göç tarihleri hesaplandı.\n\n3. Sonuçlar sıcaklık verileriyle karşılaştırıldı.",
+   "liste_bas": true,
+   "liste_son": true,
+   "bloklar": [
+    {
+     "id": "p11_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Ham kayıtlar temizlendi ve yinelenen gözlemler ayıklandı."
+      }
+     ],
+     "listItem": {
+      "ordered": true,
+      "number": 1,
+      "depth": 1
+     }
+    },
+    {
+     "id": "p11_1",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Türlere göre göç tarihleri hesaplandı."
+      }
+     ],
+     "listItem": {
+      "ordered": true,
+      "number": 2,
+      "depth": 1
+     }
+    },
+    {
+     "id": "p11_2",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Sonuçlar sıcaklık verileriyle karşılaştırıldı."
+      }
+     ],
+     "listItem": {
+      "ordered": true,
+      "number": 3,
+      "depth": 1
+     }
+    }
+   ]
+  },
+  {
+   "kimlik": "p12",
+   "tur": "resim",
+   "md": "![Turna kuşları gölde](assets/r2)",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p12_0",
+     "type": "image",
+     "asset": "r2",
+     "width": 0,
+     "height": 0,
+     "alt": "Turna kuşları gölde"
+    }
+   ]
+  },
+  {
+   "kimlik": "p13",
+   "tur": "resim",
+   "md": "![Yuvasında bir kırlangıç](assets/r3)",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p13_0",
+     "type": "image",
+     "asset": "r3",
+     "width": 0,
+     "height": 0,
+     "alt": "Yuvasında bir kırlangıç"
+    }
+   ]
+  },
+  {
+   "kimlik": "p14",
+   "tur": "alinti",
+   "md": "> “Kuşlar bize iklimin bugün nasıl değiştiğini gösteren en duyarlı tanıklardır,” diyor ekibin başındaki ornitolog.",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p14_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "“Kuşlar bize iklimin bugün nasıl değiştiğini gösteren en duyarlı tanıklardır,” diyor ekibin başındaki ornitolog."
+      }
+     ],
+     "quote": true
+    }
+   ]
+  },
+  {
+   "kimlik": "p15",
+   "tur": "paragraf",
+   "md": "Raporun sonunda, göç yolları üzerindeki sulak alanlara ilişkin eski bir dua da anılıyor, ve yerel halkın kuşlara bakışı şu sözlerle özetleniyor:",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p15_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Raporun sonunda, göç yolları üzerindeki sulak alanlara ilişkin eski bir dua da anılıyor, ve yerel halkın kuşlara bakışı şu sözlerle özetleniyor:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p16",
+   "tur": "paragraf",
+   "md": "سُبْحَانَ الَّذِي سَخَّرَ الطَّيْرَ فِي جَوِّ السَّمَاءِ",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p16_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "arabic",
+       "text": "سُبْحَانَ الَّذِي سَخَّرَ الطَّيْرَ فِي جَوِّ السَّمَاءِ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kimlik": "p17",
+   "tur": "paragraf",
+   "md": "Ekip, önümüzdeki yıllarda gözlem ağını genişletmeyi ve verileri *her ay* güncellemeyi planlıyor; ayrıntılar devam sayfasında yer alıyor.",
+   "liste_bas": false,
+   "liste_son": false,
+   "bloklar": [
+    {
+     "id": "p17_0",
+     "type": "paragraph",
+     "alignment": "justify",
+     "content": [
+      {
+       "type": "text",
+       "text": "Ekip, önümüzdeki yıllarda gözlem ağını genişletmeyi ve verileri "
+      },
+      {
+       "type": "text",
+       "text": "her ay",
+       "italic": true
+      },
+      {
+       "type": "text",
+       "text": " güncellemeyi planlıyor; ayrıntılar devam sayfasında yer alıyor."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "resimler": [
+  {
+   "kimlik": "r1",
+   "kaynak": "/resimler/leylek-1600.jpg",
+   "alt": "Göç eden leylek sürüsü"
+  },
+  {
+   "kimlik": "r2",
+   "kaynak": "/resimler/turna.jpg",
+   "alt": "Turna kuşları gölde"
+  },
+  {
+   "kimlik": "r3",
+   "kaynak": "/resimler/kirlangic.jpg",
+   "alt": "Yuvasında bir kırlangıç"
+  }
+ ]
+}

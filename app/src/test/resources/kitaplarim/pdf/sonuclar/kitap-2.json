@@ -1,0 +1,106 @@
+{
+  "denetim": "kontrol",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "bın sayfalarını tek tek saydı.",
+            "b": "n"
+          },
+          {
+            "t": "1",
+            "b": "d"
+          },
+          {
+            "t": " Sonra ışığı yaktı.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "İlk yaprakta ",
+            "b": "n"
+          },
+          {
+            "t": "بِسْمِ اللّٰهِ",
+            "b": "n"
+          },
+          {
+            "t": " yazılıydı",
+            "b": "n"
+          },
+          {
+            "t": "*",
+            "b": "d"
+          },
+          {
+            "t": "; altında 1931 tarihi vardı.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Rüzgâr kesilince kıyıdan bir ses geldi ve bekçi",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [
+      {
+        "isaret": "1",
+        "devam": false,
+        "parcalar": [
+          {
+            "t": "Defterde yüz on iki yaprak vardır.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "isaret": "*",
+        "devam": false,
+        "parcalar": [
+          {
+            "t": "Besmelenin yazısı sonradan koyulaş-",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "sayfa_disi": [
+      {
+        "tur": "sayfano",
+        "metin": "2"
+      }
+    ],
+    "basili_no": "2",
+    "devam": true,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

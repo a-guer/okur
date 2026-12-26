@@ -1,0 +1,16 @@
+# Yapı ve düzenleyici çıktıları
+masaustu/yapi*/
+yapi*/
+*.user
+
+# Depoya girmeyen yerel dosyalar: bağlantı dosyası, ortam ve anahtar dosyaları, ajan notları, özel varlık paketi
+# (Herkul yazı tipleri, külliyat ve kapaklar; derleme onu okur-varliklar/ altında bulur, yoksa OFL geri düşüşle derlenir).
+okur-baglanti.json
+.env
+.env.*
+*.pem
+*.key
+GEREKLI-SIFRELER.txt
+.superpowers/
+CLAUDE.md
+okur-varliklar/

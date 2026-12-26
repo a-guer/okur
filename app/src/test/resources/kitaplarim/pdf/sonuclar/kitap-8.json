@@ -1,0 +1,25 @@
+{
+  "denetim": "kontrol",
+  "kaynak": "goruntu",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "resim",
+        "x0": 0,
+        "y0": 0,
+        "x1": 1414,
+        "y1": 2000,
+        "aciklama": "Bu sayfa metne çevrilemedi; aslı gösteriliyor."
+      }
+    ],
+    "dipnotlar": [],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

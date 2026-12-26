@@ -1,0 +1,12 @@
+{
+  "surum": "v0.51.15",
+  "depo": "anyproto/anytype-heart",
+  "android_kaynak": {"commit": "5eac83a919ad4042bb9c87c20b536a7281988a66", "yama": "yama/jsonapi-mobil.patch", "aar_sha256": "f70495af5098bfca30698784973b532aab25af28c308f397f3e7c7d55957b08d"},
+  "paketler": {
+    "linux-amd64": {"dosya": "js_v0.51.15_linux-amd64.tar.gz", "sha256": "b49510ab4beed3632ab38eca95fc9e608279d38025daf2a6ae2c53b07f1d6f10"},
+    "linux-arm64": {"dosya": "js_v0.51.15_linux-arm64.tar.gz", "sha256": "610ba57744823362027271bcc5c803699224ce11a31f3ce5655fb51b0a5582f3"},
+    "darwin-arm64": {"dosya": "js_v0.51.15_darwin-arm64.tar.gz", "sha256": "c626e7bea4bd0a17b282029558b61dd9a7de72f7d35b5ca9cb3f560c039a989f"},
+    "darwin-amd64": {"dosya": "js_v0.51.15_darwin-amd64.tar.gz", "sha256": "1e2f9084189af61d22056ce1af2187656c728df299ca951a08ee25681b9ab1c0"},
+    "android": {"dosya": "android_lib_v0.51.15.tar.gz", "sha256": "fb761fff77eecf844601f48c2f1f28d62dfeff9fed3d8b6bbeabef07f5d865b8"}
+  }
+}

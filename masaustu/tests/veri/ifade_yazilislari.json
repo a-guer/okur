@@ -1,0 +1,270 @@
+{
+ "aciklama": "Söz öbeği yazılışları; beklenenler sozluk-sunucu ifade.py ile üretildi. Masaüstü (tst_sozluk_cekirdek) ve telefon (IfadeTest) ortak okur.",
+ "vakalar": [
+  {
+   "yazilis": "mevhibei sübhaniye",
+   "duzeltilmis": "mevhibei sübhaniye",
+   "parcalar": [
+    "mevhibei",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i sübhaniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe‑i sübhaniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe i sübhaniye",
+   "duzeltilmis": "mevhibe i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i\nsübhaniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "“mevhibe-i süb-\nhaniye,”",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i süb- haniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i süb­haniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i süb­\nhaniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-\ni sübhaniye",
+   "duzeltilmis": "mevhibei sübhaniye",
+   "parcalar": [
+    "mevhibei",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe -i sübhaniye",
+   "duzeltilmis": "mevhibe -i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "Mevhibe‐i  Sübhâniyye",
+   "duzeltilmis": "Mevhibe-i Sübhâniyye",
+   "parcalar": [
+    "Mevhibe-i",
+    "Sübhâniyye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "MEVHİBE–İ SÜBHÂNİYYE",
+   "duzeltilmis": "MEVHİBE-İ SÜBHÂNİYYE",
+   "parcalar": [
+    "MEVHİBE-İ",
+    "SÜBHÂNİYYE"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i sübhaniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "mevhibe-i​ sübhaniye",
+   "duzeltilmis": "mevhibe-i sübhaniye",
+   "parcalar": [
+    "mevhibe-i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "esmâ yı hüsnâ",
+   "duzeltilmis": "esmâ yı hüsnâ",
+   "parcalar": [
+    "esmâ-yı",
+    "hüsnâ"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "ESMÂ YI HÜSNÂ",
+   "duzeltilmis": "ESMÂ YI HÜSNÂ",
+   "parcalar": [
+    "ESMÂ-yı",
+    "HÜSNÂ"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "i sübhaniye",
+   "duzeltilmis": "i sübhaniye",
+   "parcalar": [
+    "i",
+    "sübhaniye"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "“ihlâs,”",
+   "duzeltilmis": "ihlâs",
+   "parcalar": [
+    "ihlâs"
+   ],
+   "tur": "tek"
+  },
+  {
+   "yazilis": "mevhibe i",
+   "duzeltilmis": "mevhibe i",
+   "parcalar": [
+    "mevhibe-i"
+   ],
+   "tur": "tek"
+  },
+  {
+   "yazilis": "“kalb, — ve (rûh)”",
+   "duzeltilmis": "kalb, — ve (rûh",
+   "parcalar": [
+    "kalb",
+    "ve",
+    "rûh"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "—",
+   "duzeltilmis": "",
+   "parcalar": [],
+   "tur": "tek"
+  },
+  {
+   "yazilis": " \n—, ",
+   "duzeltilmis": "",
+   "parcalar": [],
+   "tur": "tek"
+  },
+  {
+   "yazilis": "bir\u0000iki",
+   "duzeltilmis": "bir iki",
+   "parcalar": [
+    "bir",
+    "iki"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "bir iki üç dört beş altı",
+   "duzeltilmis": "bir iki üç dört beş altı",
+   "parcalar": [
+    "bir",
+    "iki",
+    "üç",
+    "dört",
+    "beş",
+    "altı"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "bir iki üç dört beş altı yedi",
+   "duzeltilmis": "bir iki üç dört beş altı yedi",
+   "parcalar": [
+    "bir",
+    "iki",
+    "üç",
+    "dört",
+    "beş",
+    "altı",
+    "yedi"
+   ],
+   "tur": "uzun"
+  },
+  {
+   "yazilis": "gözden düşmek",
+   "duzeltilmis": "gözden düşmek",
+   "parcalar": [
+    "gözden",
+    "düşmek"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "Kur’ân-ı Kerîm’in i’câzı",
+   "duzeltilmis": "Kur’ân-ı Kerîm’in i’câzı",
+   "parcalar": [
+    "Kur’ân-ı",
+    "Kerîm’in",
+    "i’câzı"
+   ],
+   "tur": "obek"
+  },
+  {
+   "yazilis": "sâi ve gayret",
+   "duzeltilmis": "sâi ve gayret",
+   "parcalar": [
+    "sâi",
+    "ve",
+    "gayret"
+   ],
+   "tur": "obek"
+  }
+ ]
+}
