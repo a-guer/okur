@@ -1,0 +1,24 @@
+<resources>
+    <!-- Settings › Services › Reading-forest server -->
+    <string name="forest_server_title" translatable="false">Okuma ormanı sunucusu</string>
+    <string name="forest_ambience_title" translatable="false">Namaz vakitleri ve hava</string>
+    <string name="forest_server_on_short" translatable="false">Sunucuya bağlı</string>
+    <string name="forest_server_hint" translatable="false">Örnek: 100.64.0.1</string>
+    <string name="forest_server_invalid" translatable="false">Sunucu adresi geçersiz. Örnek: 100.64.0.1</string>
+    <string name="forest_network_error" translatable="false">Sunucuya ulaşılamadı. Tailscale bağlı mı (Mullvad VPN açıksa Tailscale ile birlikte çalışacak şekilde ayarlı mı) ve adres doğru mu, kontrol edip tekrar dene.</string>
+
+    <string name="forest_consent_title" translatable="false">Okuma verilerinin paylaşımı</string>
+    <string name="forest_consent_body" translatable="false">Sunucuya bağlandığında Okur aşağıdaki bilgileri sunucuya gönderir ve bu bilgiler okuma grubunun sorumlusu tarafından görülebilir:</string>
+    <string name="forest_consent_items" translatable="false">• Sorumlunun hesabına verdiği ad, kullanıcı adın ve kimlik numaran\n• Okuma planındaki kitapların adları ve günlük hedefinin neresinde olduğun\n• Okuma ormanın: hangi günlerin ağacı büyüdü, hangileri kurudu\n• Geçmiş günlerdeki hedef ilerlemen ve kitap başına günlük okuma süren\n• Şu an okuduğun kitap ve kaç dakikadır okuduğun\n• Günün hangi saatlerinde okuduğun (okuma saatleri grafiği için)\n• İstediğin alışkanlıklar ve hangi günler yaptığın (kredi için)\n• Kitap notların ve vurguların, kelime notların ve favori kelimelerin (şifreli; yalnız sorumlun okur)\n• Ayrıca sorulur, yalnız sen açarsan: hangi sayfayı ne kadar okuduğun, baktığın her TDV kelimesinde ne kadar durduğun (şifreli; yalnız sorumlun okur) ve programın hata özetleri</string>
+    <string name="forest_consent_when" translatable="false">Yukarıdaki bilgiler uygulama açıkken gider: uygulamayı açtığında ve kapattığında, bir kitabı açtığında ve kitaptan çıktığında, uygulama açıkken 5 dakikada bir. Cihazlar arasında eşitlemeyi açarsan uygulama ayrıca arka planda, bildirimsiz, 15 dakikada bir eşitler: bu cihazdaki okuma verilerini (notlar dahil) sunucuya gönderir ve öbür cihazlarındaki değişiklikleri bu cihaza getirir; eşitlenen kopya sunucuda, sunucunun okuyabileceği biçimde saklanır. Veriler sunucuda saklanır; bağlantı şifrelidir. Kitap notların, vurguların, kelime notların ve favori kelimelerin varsayılan olarak sorumluna da gider; sorumluna giden bu kopya şifrelenir, sunucu okuyamaz, yalnız sorumlunun kendi cihazı açabilir. Ayarlardan \"Notlarımı paylaş\"ı kapatabilirsin; kapatınca sunucudaki bu kopya silinir. Sorumlun, bu bilgileri (notlar hariç) bir arkadaşına \"hayırhah\" olarak salt okunur gösterebilir. Sunucunun cihazına yazabildiği şeyler sorumlunun eklediği ya da kaldırdığı okuma planları ve onaylanan alışkanlıklar, eşitleme açıksa bir de öbür cihazlarından gelen değişikliklerdir; aynı kayıt iki cihazda değiştiyse en son değişen geçerli olur. Sorumlunun hatırlatmaları bildirim olarak değil, uygulamayı açınca ana ekranda görünür.</string>
+    <string name="forest_consent_required" translatable="false">Çıkış yapabilirsin; kitapların ve notların cihazda kalır.</string>
+    <string name="forest_consent_accept" translatable="false">Kabul ediyorum</string>
+    <string name="forest_consent_decline" translatable="false">Vazgeç</string>
+
+    <string name="widget_forest_name" translatable="false">Okuma Ormanım</string>
+    <string name="widget_forest_description" translatable="false">Okuma ormanın ve bugünün ağacı; altında namaz vakitleri ve hava</string>
+    <string name="widget_forest_rain" translatable="false">Yağmur</string>
+    <string name="widget_forest_rain_chart" translatable="false">Önümüzdeki 3 saatin yağmur grafiği</string>
+    <string name="widget_forest_today" translatable="false">Bugünün ağacı</string>
+    <string name="widget_forest_label" translatable="false">OKUMA ORMANIM</string>
+</resources>

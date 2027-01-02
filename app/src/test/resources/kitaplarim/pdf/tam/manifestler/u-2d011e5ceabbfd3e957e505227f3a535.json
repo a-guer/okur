@@ -1,0 +1,48 @@
+{
+  "bookId": "u-2d011e5ceabbfd3e957e505227f3a535",
+  "donusturucuSurumu": "pdf-1",
+  "bicimSurumu": 3,
+  "paketOzeti": "ccc4a515d7e7e81d55d29a8955bcff39b3c1305a05b30b75e8618a67b6b70f61",
+  "dosyalar": [
+    {
+      "yol": "assets/18ff47676079e49a3777d4a952c60b38f24cfa14dca3e78befd7184c1520b7a8.webp",
+      "sha256": "18ff47676079e49a3777d4a952c60b38f24cfa14dca3e78befd7184c1520b7a8",
+      "boyut": 488
+    },
+    {
+      "yol": "assets/b1b0a83f98b8416a8eeb88a18749edc8ef8a2a24920f9321492e82ae01b65861.webp",
+      "sha256": "b1b0a83f98b8416a8eeb88a18749edc8ef8a2a24920f9321492e82ae01b65861",
+      "boyut": 334
+    },
+    {
+      "yol": "book.json",
+      "sha256": "c8ec490604f3cf27c5a410805f0b000c3d59938b98f504bb602d2a082f728557",
+      "boyut": 1679
+    },
+    {
+      "yol": "chunks/1-1.json",
+      "sha256": "0a5d9151f43ace007eea4ac8d788e58eb96a0aac616183f42dcf8c1f6df9f3e9",
+      "boyut": 2765
+    },
+    {
+      "yol": "chunks/2-2.json",
+      "sha256": "5d2c99df6293b7ae3c69e32811c261c4ffb74a733996ae57af00ae983138ccbb",
+      "boyut": 2996
+    },
+    {
+      "yol": "chunks/3-3.json",
+      "sha256": "43587484082fdea1a516ebbea1507df196239aabbd48df9c29ae05e2f61939e4",
+      "boyut": 1537
+    },
+    {
+      "yol": "chunks/4-4.json",
+      "sha256": "e5c570c3aaa028cef265f640df2ed74708430639557959a21031328ecb7ede37",
+      "boyut": 1143
+    },
+    {
+      "yol": "cover.webp",
+      "sha256": "c6776808376c1d8d5d14b5d9cd629671f89402a43546c8ed36a4d669f0392fac",
+      "boyut": 416
+    }
+  ]
+}

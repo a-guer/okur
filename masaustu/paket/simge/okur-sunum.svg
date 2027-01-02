@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Okur Sunum</title>
+  <defs>
+    <radialGradient id="l1" gradientUnits="userSpaceOnUse" cx="198.9" cy="248.3" r="416.3"><stop offset="0" stop-color="#FFBA96" stop-opacity="0.42"/><stop offset="1" stop-color="#FFBA96" stop-opacity="0"/></radialGradient>
+    <radialGradient id="l2" gradientUnits="userSpaceOnUse" cx="825.1" cy="314.2" r="435.8"><stop offset="0" stop-color="#8CAAFF" stop-opacity="0.55"/><stop offset="1" stop-color="#8CAAFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="l3" gradientUnits="userSpaceOnUse" cx="512.0" cy="924.0" r="414.6"><stop offset="0" stop-color="#96D7C3" stop-opacity="0.3"/><stop offset="1" stop-color="#96D7C3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gece" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B3D52"/><stop offset="1" stop-color="#14202B"/>
+    </linearGradient>
+    <linearGradient id="ekran" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF4EE"/><stop offset=".55" stop-color="#F3F6FC"/><stop offset="1" stop-color="#DCE6FF"/>
+    </linearGradient>
+    <clipPath id="govde"><rect x="100.0" y="100.0" width="824.0" height="824.0" rx="185.0"/></clipPath>
+    <filter id="govdeGolgesi" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#14202B" flood-opacity=".22"/>
+    </filter>
+    <!-- ekranın çevresine yayılan ışık -->
+    <filter id="isik" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="44"/></filter>
+  </defs>
+  <g filter="url(#govdeGolgesi)">
+    <rect x="100.0" y="100.0" width="824.0" height="824.0" rx="185.0" fill="#14202B"/>
+  </g>
+  <g clip-path="url(#govde)">
+    <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#gece)"/>
+    <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#l1)"/>
+    <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#l2)"/>
+    <rect x="100.0" y="100.0" width="824.0" height="824.0" fill="url(#l3)"/>
+    <rect x="182.0" y="252.0" width="660.0" height="396.0" rx="40.0" fill="#DCE6FF" fill-opacity=".45" filter="url(#isik)"/>
+    <rect x="182.0" y="252.0" width="660.0" height="396.0" rx="40.0" fill="url(#ekran)" stroke="#FFFFFF" stroke-width="5"/>
+    <path fill="#14202B" d="M512 585Q483 585 458.1 574.9Q433.3 564.7 414.7 546.4Q396.1 528 385.7 503.4Q375.2 478.8 375.2 449.8Q375.2 420.9 385.6 396.2Q395.9 371.6 414.4 353.4Q433 335.2 457.9 325.1Q482.8 315 512 315Q541.2 315 566.1 325.1Q591 335.3 609.6 353.5Q628.1 371.7 638.4 396.3Q648.8 420.9 648.8 449.8Q648.8 478.8 638.3 503.4Q627.9 528 609.3 546.4Q590.7 564.7 565.9 574.9Q541 585 512 585ZM512 541.6Q531.1 541.6 547.3 534.7Q563.4 527.9 575.6 515.5Q587.7 503.2 594.3 486.4Q600.9 469.7 600.9 449.8Q600.9 430.1 594.3 413.4Q587.7 396.8 575.6 384.3Q563.4 371.9 547.3 365.2Q531.1 358.4 512 358.4Q492.9 358.4 476.7 365.2Q460.6 371.9 448.4 384.3Q436.3 396.8 429.7 413.4Q423.1 430.1 423.1 449.8Q423.1 469.7 429.7 486.4Q436.3 503.2 448.4 515.5Q460.6 527.9 476.8 534.7Q493 541.6 512 541.6Z"/>
+    <circle cx="372" cy="776" r="46" fill="#FFA27A"/><circle cx="512" cy="776" r="46" fill="#8CAAFF"/><circle cx="652" cy="776" r="46" fill="#7FD9BC"/>
+    <!-- koyu masaüstünde gövdenin kenarı kaybolmasın -->
+    <rect x="103.0" y="103.0" width="818.0" height="818.0" rx="182.0" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="6"/>
+  </g>
+</svg>

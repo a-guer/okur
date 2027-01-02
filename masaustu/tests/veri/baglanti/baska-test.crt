@@ -1,0 +1,14 @@
+# YALNIZ SINAMA: Okur masaustu tst_baglanti_indirici icin kendinden imzali sinama koku ve yapraklari.
+# Sir degildir; gercek hicbir yerde gecmez. Anahtari ornek-test-anahtar.der (DER). Uretimi: BENIOKU.md.
+-----BEGIN CERTIFICATE-----
+MIIB0jCCAXigAwIBAgIUIhVR4Sqfw8INlPa8bxcpfIZf0+YwCgYIKoZIzj0EAwIw
+KzEpMCcGA1UEAwwgT2t1ciBTaW5hbWEgS29rdSAoeWFsbml6IHNpbmFtYSkwIBcN
+MjYxMjIwMDQwODU3WhgPMjEyNjExMjYwNDA4NTdaMBUxEzARBgNVBAMMCmJhc2th
+LnRlc3QwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARo63qbHsnUaPF6pWAaqAKz
+/UKfM56siNHNEOI3c+49eT2awRLRk2Vh6Y/0uWclfac4iJE9mheh7jNjY/nw2+7m
+o4GNMIGKMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoG
+CCsGAQUFBwMBMBUGA1UdEQQOMAyCCmJhc2thLnRlc3QwHQYDVR0OBBYEFPMCLSlr
+bgn82Adz2m3tKXVz4Z6mMB8GA1UdIwQYMBaAFInvbuWAX/hP3rM4rNvwEriwJTAd
+MAoGCCqGSM49BAMCA0gAMEUCIQC6S6mnnBJ8NDvheln0TORmwLsdlhYaGWEKQu+3
+2jZpvwIgANRHtIDcsWhwb2HMYbaDscPxi4QW8S6Wwt+qe5/eb0k=
+-----END CERTIFICATE-----

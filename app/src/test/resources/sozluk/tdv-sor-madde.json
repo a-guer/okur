@@ -1,0 +1,35 @@
+{
+  "durum": "madde",
+  "emin": true,
+  "yontem": "yz",
+  "neden": null,
+  "yerler": [
+    {
+      "slug": "degirmenci",
+      "baslik": "DEĞİRMENCİ",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": "Seçimi",
+      "paragraf": 1,
+      "alinti": "Değirmenci, köyün yaşlıları önünde üç çuval buğday öğü\u00adterek seçilir.2 Tartısı eksik çıkan aday o yıl bir daha denenmez."
+    },
+    {
+      "slug": "degirmenci",
+      "baslik": "DEĞİRMENCİ",
+      "sira": 3,
+      "bolum_basligi": "Değirmenin İşleyişi",
+      "ara_baslik": null,
+      "paragraf": 0,
+      "alinti": "Seçim günü taş yeniden bilenir."
+    },
+    {
+      "slug": "degirmenci",
+      "baslik": "DEĞİRMENCİ",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": null,
+      "paragraf": 4,
+      "alinti": "Seçilen kişiye anahtar & önlük verilir, adı kapıya yazılır."
+    }
+  ]
+}

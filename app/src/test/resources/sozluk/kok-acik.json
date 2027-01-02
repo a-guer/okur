@@ -1,0 +1,31 @@
+{
+  "id": "101",
+  "kokler": [
+    {
+      "id": "102",
+      "baslik": "ŞEFKAT",
+      "arapca": "شفقت",
+      "gramer": "i.",
+      "giris": null,
+      "anlamlar": [
+        {
+          "sira": 1,
+          "metin": "Fidanı rüzgârdan koruyan bahçıvanın duyduğu his (uydurma örnek anlam): “Fidanın dibine bir avuç saman koydu.”"
+        },
+        {
+          "sira": 2,
+          "metin": "Küçüğe el uzatma (uydurma örnek anlam)."
+        },
+        {
+          "sira": 3,
+          "metin": "eski. Bir köy oyununda son sıraya verilen ad (uydurma örnek anlam)."
+        },
+        {
+          "sira": 4,
+          "metin": "Yalnız büyük pencerede görünmesi gereken dördüncü anlam (uydurma örnek anlam)."
+        }
+      ],
+      "acik": true
+    }
+  ]
+}

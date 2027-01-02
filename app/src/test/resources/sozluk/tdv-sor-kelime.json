@@ -1,0 +1,35 @@
+{
+  "durum": "aranamadi",
+  "emin": false,
+  "yontem": "kelime",
+  "neden": "ulasilamadi",
+  "yerler": [
+    {
+      "slug": "degirmenci",
+      "baslik": "DEĞİRMENCİ",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": "Ücreti",
+      "paragraf": 5,
+      "alinti": "Değirmenci on çuvalda bir tas un alır (bk. Ek 1, s. 12)."
+    },
+    {
+      "slug": "degirmenci",
+      "baslik": "DEĞİRMENCİ",
+      "sira": 3,
+      "bolum_basligi": "Değirmenin İşleyişi",
+      "ara_baslik": "Su hakkı",
+      "paragraf": 1,
+      "alinti": "Irmağın suyu sabah değirmene, öğleden sonra bahçelere verilir."
+    },
+    {
+      "slug": "degirmenci",
+      "baslik": "DEĞİRMENCİ",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": null,
+      "paragraf": 3,
+      "alinti": "Üç çuval"
+    }
+  ]
+}

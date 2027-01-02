@@ -1,0 +1,1401 @@
+{
+  "aciklama": "Kitaplarım kartının durum satırı (kitap ekleme Aşama 3: Android Görev 16 KartMetniTest, masaüstü Görev 13 tst_kitap_kart_metni). Her öge: eşitleme kaydı (`kimlik` + sunucunun `kayit` belgesi, K9) ve bu cihazdaki paket durumu (`yerelDurum`, `oran`, `yerelHata`: işçinin yazdığı kalıcı indirme hatasının kodu, yoksa null; eşitlenmez) → kartta görünen `metin` (boş: satır yok) ve kartın ipucunda/erişilebilir açıklamasında söylenen tam metin `aciklama` (yoksa `metin`in aynısı; A3-45: taranmış PDF'te kartta kısa, açıklamada uzun metin). Rozet (\"PDF\", \"EPUB\", \"TXT\") bu metne girmez.",
+  "ogeler": [
+    {
+      "ad": "epub_donusturuluyor",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": null,
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor…"
+    },
+    {
+      "ad": "epub_hata_ayrintili",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hata",
+        "hata": "Bu EPUB açılamadı.",
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülemedi"
+    },
+    {
+      "ad": "epub_hazir_inmedi",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "İndirilecek"
+    },
+    {
+      "ad": "epub_hazir_indiriliyor",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "indiriliyor",
+      "oran": 0.4299,
+      "yerelHata": null,
+      "metin": "İndiriliyor · %42"
+    },
+    {
+      "ad": "epub_hazir_indiriliyor_tamam",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "indiriliyor",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "İndiriliyor · %100"
+    },
+    {
+      "ad": "epub_hazir_indi",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": ""
+    },
+    {
+      "ad": "epub_hazir_denetleniyor",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "denetleniyor",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": ""
+    },
+    {
+      "ad": "epub_hazir_guncelle",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "guncelle",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Bu kitap için Okur'u güncelle"
+    },
+    {
+      "ad": "epub_hazir_indirme_hatasi",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "İndirilecek"
+    },
+    {
+      "ad": "txt_hazir_indi",
+      "kimlik": "u-435a4425b1fe4c9fa0a42dd99a1a8b20",
+      "kayit": {
+        "title": "Notlar",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "txt",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Notlar.txt",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": ""
+    },
+    {
+      "ad": "txt_donusturuluyor",
+      "kimlik": "u-435a4425b1fe4c9fa0a42dd99a1a8b20",
+      "kayit": {
+        "title": "Notlar",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "txt",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": null,
+        "boyut": 123456,
+        "asilAdi": "Notlar.txt",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor…"
+    },
+    {
+      "ad": "pdf_donusturuluyor_inmedi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 140,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 1,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor · 140/312 sayfa"
+    },
+    {
+      "ad": "pdf_donusturuluyor_okunuyor",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 140,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 1,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor · 140/312 sayfa"
+    },
+    {
+      "ad": "pdf_donusturuluyor_iniyor",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 141,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "indiriliyor",
+      "oran": 0.5,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor · 141/312 sayfa"
+    },
+    {
+      "ad": "pdf_donusturuluyor_buyuk",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 1500,
+          "biten": 1043,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor · 1043/1500 sayfa"
+    },
+    {
+      "ad": "pdf_donusturuluyor_ilerlemesiz",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor…"
+    },
+    {
+      "ad": "pdf_donusturuluyor_guncelle",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 140,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "guncelle",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Bu kitap için Okur'u güncelle"
+    },
+    {
+      "ad": "pdf_duraklatildi_kota",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "kota",
+          "devamZamani": 1765990000000
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_gunluk",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "gunluk",
+          "devamZamani": 1765990000000
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_gecici",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "gecici",
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_tavan",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "tavan",
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_ayar",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "ayar",
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_disk",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "disk",
+          "devamZamani": 1765990000000
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_inmedi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "kota",
+          "devamZamani": 1765990000000
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Çeviri durakladı; biten bölümler okunabilir"
+    },
+    {
+      "ad": "pdf_duraklatildi_guncelle",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "tavan",
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "guncelle",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Bu kitap için Okur'u güncelle"
+    },
+    {
+      "ad": "pdf_hazir_kontrol",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 5,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "2 sayfa kontrol edilmeli"
+    },
+    {
+      "ad": "pdf_hazir_kontrol_yok",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 0,
+          "denetlenemedi": 5,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": ""
+    },
+    {
+      "ad": "pdf_hazir_taranmis",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 3,
+          "biten": 3,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 0,
+          "denetlenemedi": 3,
+          "taranmis": true
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Taranmış: aslıyla karşılaştırılamadı",
+      "aciklama": "Bu PDF taranmış; metin Claude'la okundu ve aslıyla otomatik karşılaştırılamadı"
+    },
+    {
+      "ad": "pdf_hazir_taranmis_kontrol",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 3,
+          "biten": 3,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 1,
+          "taranmis": true
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Taranmış: aslıyla karşılaştırılamadı",
+      "aciklama": "Bu PDF taranmış; metin Claude'la okundu ve aslıyla otomatik karşılaştırılamadı"
+    },
+    {
+      "ad": "pdf_hazir_kontrol_inmedi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "İndirilecek"
+    },
+    {
+      "ad": "pdf_hazir_kontrol_iniyor",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "indiriliyor",
+      "oran": 0.25,
+      "yerelHata": null,
+      "metin": "İndiriliyor · %25"
+    },
+    {
+      "ad": "pdf_hazir_kontrol_guncelle",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "guncelle",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Bu kitap için Okur'u güncelle"
+    },
+    {
+      "ad": "pdf_hata_metinli",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hata",
+        "hata": "Çeviri yarıda kaldı; sunucu sahibi yeniden deneyecek.",
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 90,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Çeviri yarıda kaldı; sunucu sahibi yeniden deneyecek."
+    },
+    {
+      "ad": "pdf_hata_metinsiz",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hata",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 90,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülemedi"
+    },
+    {
+      "ad": "pdf_bilinmeyen_durum",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "onay_bekliyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 0,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor…"
+    },
+    {
+      "ad": "pdf_donusturuluyor_indirme_hatasi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 140,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": "yer_yok",
+      "metin": "Cihazda yer kalmadı; kitap indirilemedi."
+    },
+    {
+      "ad": "pdf_duraklatildi_indirme_hatasi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "duraklatildi",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 200,
+          "tahminiSn": 600,
+          "neden": "kota",
+          "devamZamani": 1765990000000
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": "not_found",
+      "metin": "Kitap bu cihaza indirilemedi."
+    },
+    {
+      "ad": "pdf_hazir_indirme_hatasi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": "eksik",
+      "metin": "Kitap bu cihaza indirilemedi."
+    },
+    {
+      "ad": "pdf_hazir_indirme_hatasi_yer",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": "yer_yok",
+      "metin": "Cihazda yer kalmadı; kitap indirilemedi."
+    },
+    {
+      "ad": "pdf_hazir_gecici_hata",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "İndirilecek"
+    },
+    {
+      "ad": "pdf_donusturuluyor_gecici_hata",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 140,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor · 140/312 sayfa"
+    },
+    {
+      "ad": "pdf_hata_ve_indirme_hatasi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hata",
+        "hata": "Çeviri yarıda kaldı; sunucu sahibi yeniden deneyecek.",
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 90,
+          "tahminiSn": 600,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": "yer_yok",
+      "metin": "Çeviri yarıda kaldı; sunucu sahibi yeniden deneyecek."
+    },
+    {
+      "ad": "pdf_guncelle_ve_indirme_hatasi",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "guncelle",
+      "oran": 0,
+      "yerelHata": "eksik",
+      "metin": "Bu kitap için Okur'u güncelle"
+    },
+    {
+      "ad": "pdf_hazir_iniyor_eski_hata",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "indiriliyor",
+      "oran": 0.3,
+      "yerelHata": "yer_yok",
+      "metin": "İndiriliyor · %30"
+    },
+    {
+      "ad": "epub_indirme_hatasi_kodlu",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hata",
+      "oran": 0,
+      "yerelHata": "yer_yok",
+      "metin": "İndirilecek"
+    },
+    {
+      "ad": "epub_yeniden_donusturuluyor_okunuyor",
+      "kimlik": "u-b830f1d3c6061c7bceef78e4cd036205",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "epub",
+        "durum": "donusturuluyor",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.epub",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "hazir",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "Dönüştürülüyor…"
+    },
+    {
+      "ad": "txt_hata",
+      "kimlik": "u-435a4425b1fe4c9fa0a42dd99a1a8b20",
+      "kayit": {
+        "title": "Notlar",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "txt",
+        "durum": "hata",
+        "hata": "Metin okunamadı.",
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Notlar.txt",
+        "eklenme": 1765900000000,
+        "pdf": null,
+        "denetimOzeti": null,
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "yok",
+      "oran": 0,
+      "yerelHata": null,
+      "metin": "Dönüştürülemedi"
+    },
+    {
+      "ad": "pdf_hazir_kontrol_denetleniyor",
+      "kimlik": "u-2d011e5ceabbfd3e957e505227f3a535",
+      "kayit": {
+        "title": "Sözler",
+        "author": "Bediüzzaman Said Nursî",
+        "duzenlendi": false,
+        "kaynakBicimi": "pdf",
+        "durum": "hazir",
+        "hata": null,
+        "paketOzeti": "0000000000000000000000000000000000000000000000000000000000000000",
+        "boyut": 123456,
+        "asilAdi": "Sözler.pdf",
+        "eklenme": 1765900000000,
+        "pdf": {
+          "sayfa": 312,
+          "biten": 312,
+          "tahminiSn": 0,
+          "neden": null,
+          "devamZamani": null
+        },
+        "denetimOzeti": {
+          "kontrol": 2,
+          "denetlenemedi": 0,
+          "taranmis": false
+        },
+        "paylasildi": false,
+        "ekleyen": null
+      },
+      "yerelDurum": "denetleniyor",
+      "oran": 1.0,
+      "yerelHata": null,
+      "metin": "2 sayfa kontrol edilmeli"
+    }
+  ]
+}

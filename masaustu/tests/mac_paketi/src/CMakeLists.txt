@@ -1,0 +1,6 @@
+add_executable(kelam-okur main.cpp)
+if(NOT YANLIS_DIZIN)
+    kelam_mac_paketi(kelam-okur)
+endif()
+add_executable(okur-sunum main.cpp)
+kelam_mac_paketi(okur-sunum AD "Okur Sunum" KIMLIK com.huangder.okursunum ICNS "${KELAM_SUNUM_ICNS}" MOTORSUZ)

@@ -1,0 +1,175 @@
+{
+  "aciklama": [
+    "Kelime renginin solması: telefon (Kotlin) ve masaüstü (C++) aynı girdiden aynı puanı ve adımı çıkarır. Kural: docs/superpowers/specs/2026-12-26-okur-sunum-design.md, bölüm 5.",
+    "Her örnekte yazilislar: katlı yazılış → girdisi ve beklenen sonucu; her yazılış yalnız kendi girdisiyle hesaplanır. Sayılar elle hesaplandı; hesabı neden satırında.",
+    "Anlar (bakislar, baslikBakisi, kayit.tarih) epoch ms; gunler = `kelime_solma` belgesindeki gün numaraları. Gün = an / 86400000 (UTC, aşağı yuvarlanır); 20000. günün başı 1728000000000. Sınır örnekleri dışında anlar günün ortasıdır (12.00 UTC).",
+    "bakislar: yazılışa kitapta bakılan anlar. baslikBakisi (isteğe bağlı): yazılış bir sözcüğün başlığıysa o sözcüğe ilk bakış; yalnız bakislar boşken kullanılır. kayit (isteğe bağlı): yazılışın `kelime_rengi` kaydı. Listeler sırasız ve yinelenen değerli olabilir.",
+    "Başlangıç G0 = ilk bakışın günü ile kapali:false kaydının gününden yenisi. G0'dan sonraki günler sırayla: bakış olan gün −2 (o günün okuması sayılmaz), yalnız okunan gün +1; her gün sonunda 0–8'e sıkıştırılır.",
+    "puan 0–8; adim = puan / 2 (tamsayı): 0 tam renk … 4 yalnız kırmızı işaret. null: rengi kaldırılmış, ne renk ne işaret. Boyalı olup olmadığına bu kural bakmaz (renk-ornekleri.json)."
+  ],
+  "ornekler": [
+    {"ad": "ilk_bakis_tam_renk",
+     "neden": "Yalnız ilk bakış: G0 = 20000, puan 0.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [], "puan": 0, "adim": 0}
+     }},
+    {"ad": "g0_gunu_ve_oncesi_sayilmaz",
+     "neden": "G0 = 20005. 20003 ve 20004 önce, 20005 aynı gün: hiçbiri sayılmaz.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728475200000], "gunler": [20003, 20004, 20005], "puan": 0, "adim": 0}
+     }},
+    {"ad": "bir_okuma_adim_degistirmez",
+     "neden": "20001 → 1; adım 1/2 = 0.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [20001], "puan": 1, "adim": 0}
+     }},
+    {"ad": "iki_okuma_bir_adim",
+     "neden": "20001 → 1, 20002 → 2; adım 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [20001, 20002], "puan": 2, "adim": 1}
+     }},
+    {"ad": "yedi_ayri_gun_henuz_bitmez",
+     "neden": "Yedi okuma → 7; adım 7/2 = 3.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007], "puan": 7, "adim": 3}
+     }},
+    {"ad": "sekiz_ayri_gunde_solar",
+     "neden": "Günler aralıklı, ara vermek puan düşürmez: sekiz okuma → 8; adım 4 (yalnız işaret).",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [20001, 20002, 20004, 20007, 20008, 20015, 20030, 20031], "puan": 8, "adim": 4}
+     }},
+    {"ad": "ust_sinir_asilmaz",
+     "neden": "On okuma (iki cihaz ayrı ayrı yazmış olabilir) → 8'de kalır.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008, 20009, 20010], "puan": 8, "adim": 4}
+     }},
+    {"ad": "ust_sinir_her_gunde_uygulanir",
+     "neden": "On okuma → 8, 20011 bakış → 6. Yalnız en sonda sıkıştırılsa 10 − 2 = 8 çıkardı.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728993600000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008, 20009, 20010], "puan": 6, "adim": 3}
+     }},
+    {"ad": "alt_sinirin_altina_inmez",
+     "neden": "Okuma yok, iki yeniden bakış: 0'da kalır.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728129600000, 1728216000000], "gunler": [], "puan": 0, "adim": 0}
+     }},
+    {"ad": "alt_sinir_her_gunde_uygulanir",
+     "neden": "20001 → 1, 20002 bakış → 0 (−1 değil), 20003 → 1. Yalnız en sonda sıkıştırılsa 0 çıkardı.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728216000000], "gunler": [20001, 20003], "puan": 1, "adim": 0}
+     }},
+    {"ad": "bakilan_gunun_okumasi_sayilmaz",
+     "neden": "20001–20003 → 3, 20004 bakış + okuma → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728388800000], "gunler": [20001, 20002, 20003, 20004], "puan": 1, "adim": 0}
+     }},
+    {"ad": "ayni_gun_cok_bakis_bir_sayilir",
+     "neden": "20001–20004 → 4, 20005'te üç bakış → 2; adım 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728435600000, 1728475200000, 1728504000000], "gunler": [20001, 20002, 20003, 20004], "puan": 2, "adim": 1}
+     }},
+    {"ad": "solduktan_sonra_yeniden_bakis",
+     "neden": "20001–20008 → 8, 20009 bakış → 6: renk bir adım geri gelir (adım 3).",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728820800000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008], "puan": 6, "adim": 3}
+     }},
+    {"ad": "yeniden_bakistan_sonra_yine_solar",
+     "neden": "20008'de 8, 20009 bakış → 6, 20010 → 7, 20011 → 8.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728820800000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008, 20010, 20011], "puan": 8, "adim": 4}
+     }},
+    {"ad": "yedi_tur_uzun_gecmis_solmus_kalir",
+     "neden": "20008'de 8; sonra yedi kez [bakış, okuma, okuma]: her turda 8 → 6 → 7 → 8. Yalnız son 16 okuma günü tutulsa 2 çıkardı: eski günler atılamaz.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728820800000, 1729080000000, 1729339200000, 1729598400000, 1729857600000, 1730116800000, 1730376000000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008, 20010, 20011, 20013, 20014, 20016, 20017, 20019, 20020, 20022, 20023, 20025, 20026, 20028, 20029], "puan": 8, "adim": 4}
+     }},
+    {"ad": "yedi_tur_sonra_bakis_ve_bir_okuma",
+     "neden": "Öncekinin sürdürülmüşü: 20029'da 8, 20030 bakış → 6, 20031 → 7; adım 3.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728820800000, 1729080000000, 1729339200000, 1729598400000, 1729857600000, 1730116800000, 1730376000000, 1730635200000], "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008, 20010, 20011, 20013, 20014, 20016, 20017, 20019, 20020, 20022, 20023, 20025, 20026, 20028, 20029, 20031], "puan": 7, "adim": 3}
+     }},
+    {"ad": "solmadan_bes_tur",
+     "neden": "Beş kez [okuma, okuma, okuma, bakış]: tur sonları 1, 2, 3, 4, 5; adım 5/2 = 2.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728388800000, 1728734400000, 1729080000000, 1729425600000, 1729771200000], "gunler": [20001, 20002, 20003, 20005, 20006, 20007, 20009, 20010, 20011, 20013, 20014, 20015, 20017, 20018, 20019], "puan": 5, "adim": 2}
+     }},
+    {"ad": "kaldirilan_ne_renk_ne_isaret",
+     "neden": "\"Rengi kaldır\" kaydı: puan da adım da yok; eski günler durur ama gösterilmez.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "kayit": {"kapali": true, "tarih": 1728820800000}, "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008], "puan": null, "adim": null}
+     }},
+    {"ad": "renklendir_tam_renkten_baslar",
+     "neden": "G0 = kaydın günü 20010 (ilk bakıştan yeni): öncesi ve o gün sayılmaz.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728475200000], "kayit": {"kapali": false, "tarih": 1728907200000}, "gunler": [20001, 20002, 20003, 20004, 20010], "puan": 0, "adim": 0}
+     }},
+    {"ad": "renklendirden_sonra_yeniden_solar",
+     "neden": "G0 = 20010. 20011–20014 → 4, 20015 bakış → 2, 20016 → 3; adım 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728475200000, 1729339200000], "kayit": {"kapali": false, "tarih": 1728907200000}, "gunler": [20001, 20002, 20003, 20004, 20011, 20012, 20013, 20014, 20016], "puan": 3, "adim": 1}
+     }},
+    {"ad": "ilk_bakis_renklendirden_yeniyse_o_gecerli",
+     "neden": "Kayıt 20002, yazılışa ilk bakış 20006 (kayıt birlikte getirilen başlığa yazılmıştı): G0 = 20006; yalnız 20007 → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728561600000], "baslikBakisi": 1728043200000, "kayit": {"kapali": false, "tarih": 1728216000000}, "gunler": [20003, 20004, 20005, 20007], "puan": 1, "adim": 0}
+     }},
+    {"ad": "sirasiz_ve_yinelenen_gunler",
+     "neden": "Sıralı ve tekil hâli: G0 20000; 20001–20005 → 5, 20006 bakış → 3, 20007 → 4; adım 2.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728561600000, 1728043200000, 1728561600000], "gunler": [20007, 20003, 20001, 20003, 20002, 20001, 20007, 20005, 20004], "puan": 4, "adim": 2}
+     }},
+    {"ad": "yazilislar_ayri_solar",
+     "neden": "ilim: 20001–20003 → 3. ilmi: G0 20002, yalnız 20003 → 1. ilme: rengi kaldırılmış. Biri öbürünün puanını değiştirmez.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "gunler": [20001, 20002, 20003], "puan": 3, "adim": 1},
+       "ilmi": {"bakislar": [1728216000000], "gunler": [20001, 20003], "puan": 1, "adim": 0},
+       "ilme": {"bakislar": [1728043200000], "kayit": {"kapali": true, "tarih": 1728129600000}, "gunler": [20001, 20002, 20003], "puan": null, "adim": null}
+     }},
+    {"ad": "bakilmamis_baslik_sozcugun_ilk_bakisindan_baslar",
+     "neden": "\"ilmi\"ye bakılınca İLİM bulundu, \"ilim\" de boyandı ama ona hiç basılmadı: G0 = baslikBakisi 20000. ilim 20001–20003 → 3. ilmi'ye 20004'te yeniden bakmak ilim'i etkilemez: ilmi 3 − 2 = 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [], "baslikBakisi": 1728043200000, "gunler": [20001, 20002, 20003], "puan": 3, "adim": 1},
+       "ilmi": {"bakislar": [1728043200000, 1728388800000], "gunler": [20001, 20002, 20003], "puan": 1, "adim": 0}
+     }},
+    {"ad": "basliga_bakilinca_kendi_bakisi_gecerli",
+     "neden": "Yazılışın kendi ilk bakışı 20006 varken baslikBakisi kullanılmaz: G0 = 20006, yalnız 20007 → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728561600000], "baslikBakisi": 1728043200000, "gunler": [20001, 20002, 20003, 20004, 20005, 20006, 20007], "puan": 1, "adim": 0}
+     }},
+    {"ad": "bakilmamis_baslik_renklendirilirse",
+     "neden": "G0 = kaydın günü 20004 (baslikBakisi 20000'den yeni): yalnız 20005 → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [], "baslikBakisi": 1728043200000, "kayit": {"kapali": false, "tarih": 1728388800000}, "gunler": [20003, 20005], "puan": 1, "adim": 0}
+     }},
+    {"ad": "baslangici_bilinmeyen_tam_renk",
+     "neden": "Ne bakış ne kayıt var (günler bakışlardan önce eşitlendi): G0 yok, puan 0.",
+     "yazilislar": {
+       "ilim": {"bakislar": [], "gunler": [20001, 20002], "puan": 0, "adim": 0}
+     }},
+    {"ad": "utc_gunun_son_ani",
+     "neden": "İlk bakış 20000. günün son milisaniyesi: 20001 sonraki gündür → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728086399999], "gunler": [20001], "puan": 1, "adim": 0}
+     }},
+    {"ad": "utc_gunun_ilk_ani",
+     "neden": "İlk bakış 20001. günün ilk milisaniyesi: 20001 aynı gün, yalnız 20002 → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728086400000], "gunler": [20001, 20002], "puan": 1, "adim": 0}
+     }},
+    {"ad": "utc_yeniden_bakis_gunun_son_ani",
+     "neden": "20001 → 1; bakış 20003. günün son milisaniyesi: 20003 → 0, 20004 → 1. Doğudaki yerel güne göre 20004'e düşse 0 çıkardı.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728345599999], "gunler": [20001, 20003, 20004], "puan": 1, "adim": 0}
+     }},
+    {"ad": "utc_yeniden_bakis_gunun_ilk_ani",
+     "neden": "20001, 20002 → 2; bakış 20003. günün ilk milisaniyesi: 20003 → 0, 20004 → 1. Batıdaki yerel güne göre 20002'ye düşse 2 çıkardı.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000, 1728259200000], "gunler": [20001, 20002, 20003, 20004], "puan": 1, "adim": 0}
+     }},
+    {"ad": "utc_renklendir_gunun_son_ani",
+     "neden": "Kayıt 20003. günün son milisaniyesi: G0 = 20003, yalnız 20004 → 1.",
+     "yazilislar": {
+       "ilim": {"bakislar": [1728043200000], "kayit": {"kapali": false, "tarih": 1728345599999}, "gunler": [20001, 20002, 20003, 20004], "puan": 1, "adim": 0}
+     }}
+  ]
+}

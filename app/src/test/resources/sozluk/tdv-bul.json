@@ -1,0 +1,382 @@
+[
+  {
+    "metin": "Kadı geldi, KADI oturdu, kadi yazdı.",
+    "aranan": "kadı",
+    "yerler": [
+      [
+        0,
+        4
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        25,
+        29
+      ]
+    ]
+  },
+  {
+    "metin": "Kadı geldi, KADI oturdu, kadi yazdı.",
+    "aranan": "KADI",
+    "yerler": [
+      [
+        0,
+        4
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        25,
+        29
+      ]
+    ]
+  },
+  {
+    "metin": "Kadı geldi, KADI oturdu, kadi yazdı.",
+    "aranan": "kadi",
+    "yerler": [
+      [
+        0,
+        4
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        25,
+        29
+      ]
+    ]
+  },
+  {
+    "metin": "Kur'an, Kurʾân, Kur’an’ın ve kuran.",
+    "aranan": "Kur'an",
+    "yerler": [
+      [
+        0,
+        6
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        16,
+        22
+      ],
+      [
+        29,
+        34
+      ]
+    ]
+  },
+  {
+    "metin": "Kur'an, Kurʾân, Kur’an’ın ve kuran.",
+    "aranan": "Kurʾân",
+    "yerler": [
+      [
+        0,
+        6
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        16,
+        22
+      ],
+      [
+        29,
+        34
+      ]
+    ]
+  },
+  {
+    "metin": "Kur'an, Kurʾân, Kur’an’ın ve kuran.",
+    "aranan": "kuran",
+    "yerler": [
+      [
+        0,
+        6
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        16,
+        22
+      ],
+      [
+        29,
+        34
+      ]
+    ]
+  },
+  {
+    "metin": "ḥadîs\u0331 ve hadis",
+    "aranan": "hadis",
+    "yerler": [
+      [
+        0,
+        6
+      ],
+      [
+        10,
+        15
+      ]
+    ]
+  },
+  {
+    "metin": "ḥadîs\u0331 ve hadis",
+    "aranan": "ḥadîs\u0331",
+    "yerler": [
+      [
+        0,
+        6
+      ],
+      [
+        10,
+        15
+      ]
+    ]
+  },
+  {
+    "metin": "İmam, imam, IMAM",
+    "aranan": "imam",
+    "yerler": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        12,
+        16
+      ]
+    ]
+  },
+  {
+    "metin": "İmam, imam, IMAM",
+    "aranan": "İMAM",
+    "yerler": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        12,
+        16
+      ]
+    ]
+  },
+  {
+    "metin": "ILICA ılıca İlica",
+    "aranan": "ılıca",
+    "yerler": [
+      [
+        0,
+        5
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        12,
+        17
+      ]
+    ]
+  },
+  {
+    "metin": "ILICA ılıca İlica",
+    "aranan": "ilica",
+    "yerler": [
+      [
+        0,
+        5
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        12,
+        17
+      ]
+    ]
+  },
+  {
+    "metin": "ḳāḍî ile ka\u0302tip",
+    "aranan": "kadı",
+    "yerler": [
+      [
+        0,
+        4
+      ]
+    ]
+  },
+  {
+    "metin": "ḳāḍî ile ka\u0302tip",
+    "aranan": "katip",
+    "yerler": [
+      [
+        9,
+        15
+      ]
+    ]
+  },
+  {
+    "metin": "ʿilim, ‘ilim, ilim",
+    "aranan": "ilim",
+    "yerler": [
+      [
+        1,
+        5
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        14,
+        18
+      ]
+    ]
+  },
+  {
+    "metin": "Çin, cin; şal, sal; ön, on; dağ, dag",
+    "aranan": "cin",
+    "yerler": [
+      [
+        5,
+        8
+      ]
+    ]
+  },
+  {
+    "metin": "Çin, cin; şal, sal; ön, on; dağ, dag",
+    "aranan": "sal",
+    "yerler": [
+      [
+        15,
+        18
+      ]
+    ]
+  },
+  {
+    "metin": "Çin, cin; şal, sal; ön, on; dağ, dag",
+    "aranan": "on",
+    "yerler": [
+      [
+        24,
+        26
+      ]
+    ]
+  },
+  {
+    "metin": "Çin, cin; şal, sal; ön, on; dağ, dag",
+    "aranan": "dag",
+    "yerler": [
+      [
+        33,
+        36
+      ]
+    ]
+  },
+  {
+    "metin": "Taş ustası, taş ustaları",
+    "aranan": "taş usta",
+    "yerler": [
+      [
+        0,
+        8
+      ],
+      [
+        12,
+        20
+      ]
+    ]
+  },
+  {
+    "metin": "bababa",
+    "aranan": "baba",
+    "yerler": [
+      [
+        0,
+        4
+      ]
+    ]
+  },
+  {
+    "metin": "babababa",
+    "aranan": "baba",
+    "yerler": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        8
+      ]
+    ]
+  },
+  {
+    "metin": "İİİ kadı",
+    "aranan": "kadı",
+    "yerler": [
+      [
+        4,
+        8
+      ]
+    ]
+  },
+  {
+    "metin": "𝄞 kadı 𝄞𝄞 kadı",
+    "aranan": "kadı",
+    "yerler": [
+      [
+        3,
+        7
+      ],
+      [
+        13,
+        17
+      ]
+    ]
+  },
+  {
+    "metin": "Kadı geldi, KADI oturdu, kadi yazdı.",
+    "aranan": "k",
+    "yerler": []
+  },
+  {
+    "metin": "Kadı geldi, KADI oturdu, kadi yazdı.",
+    "aranan": "",
+    "yerler": []
+  },
+  {
+    "metin": "Kadı geldi, KADI oturdu, kadi yazdı.",
+    "aranan": "saz",
+    "yerler": []
+  },
+  {
+    "metin": "",
+    "aranan": "kadı",
+    "yerler": []
+  }
+]

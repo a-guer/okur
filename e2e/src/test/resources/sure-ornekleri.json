@@ -1,0 +1,166 @@
+{
+  "aciklama": [
+    "Okuma süresi sayacının ortak örnekleri: telefon (Kotlin) ve masaüstü (C++) sayacı aynı sonucu verir, Takip beklenenleri okur.",
+    "Olay: [an, ad, ...]. an: baştan geçen ms (tekdüze saat). duvar + an = duvar saati; 'saat' olayı duvar saatini verilen ms kadar kaydırır.",
+    "sayfa: ekrandaki basılı sayfalar [kitap, bölüm sırası (0'dan), basılı sayfa]; birak: sayfa ekrandan kalktı;",
+    "madde: maddenin TDV metni ekranda (küçük pencere, büyük pencere ya da Kelime sayfası) [kimlik, başlık, aynı bakış mı]; maddeBirak: metin kalktı. Aynı bakış: küçük pencereden aynı maddenin büyüğüne geçiş; süreler toplanır, sayı bir artar. etkinlik: dokunuş, kaydırma ya da tuş; ses: sesli okuma açık mı.",
+    "Sayfa ve madde açılışı, madde kapanışı ve sesin susması da etkinliktir. Açık madde sayfayı durdurur; sayfa aynı görünüm olarak sürer.",
+    "TDV maddesi olmayan kelime için madde olayı yoktur, sayfa sürer. En az süre sayfada 3 sn, maddede 1 sn; görünümün bütününe bakılır (gün ve sayfa bölünmesinden önce). Önce gün 19.00'da bölünür, sonra her parça iki sayfaya;",
+    "tek kalan ms ilk (sol) sayfanındır. Duvar saati süre yazılırken okunur, başlangıç geriye sayılarak bulunur.",
+    "beklenen: gün dosyasının (spec §4) sayfalar, tdv ve diger alanları; satırlar ilk yazılma sırasıyla."
+  ],
+  "ornekler": [
+    {
+      "ad": "uc saniyeden kisa gorunum yazilmaz", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [2999, "sayfa", [["herkul:a", 3, 42]]], [5999, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 42, 3000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "donusler toplanir, ayni sayfa cagrisi yeni gorunum degildir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "sayfa", [["herkul:a", 3, 41]]], [4000, "sayfa", [["herkul:a", 3, 41]]], [10000, "sayfa", [["herkul:b", 0, 7]]],
+        [15000, "sayfa", [["herkul:a", 3, 41]]], [35000, "sayfa", [["herkul:a", 4, 41]]], [39000, "birak"]
+      ],
+      "beklenen": {"2026-12-24": {
+        "sayfalar": [{"k": "herkul:a", "p": [[3, 41, 30000, 2], [4, 41, 4000, 1]]}, {"k": "herkul:b", "p": [[0, 7, 5000, 1]]}],
+        "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "kirk dakika dokunussuz bes dakikadir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [2400000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 300000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "dort dakikada bir dokunusla kirk dakika kirk dakikadir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "sayfa", [["herkul:a", 3, 41]]], [240000, "etkinlik"], [480000, "etkinlik"], [720000, "etkinlik"], [960000, "etkinlik"],
+        [1200000, "etkinlik"], [1440000, "etkinlik"], [1680000, "etkinlik"], [1920000, "etkinlik"], [2160000, "etkinlik"], [2400000, "birak"]
+      ],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 2400000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "alti dakika ara ve dokunus: bes dakika ve sonrasi", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [360000, "etkinlik"], [420000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 360000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "sesli okumada bosta kalma kurali islemez", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [1000, "ses", true], [2400000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 2400000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "ses susunca bes dakika daha sayilir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [[0, "ses", true], [0, "sayfa", [["herkul:a", 3, 41]]], [1200000, "ses", false], [2400000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 1500000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "madde sayfayi durdurur, toplam gercek suredir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "sayfa", [["herkul:a", 3, 41]]], [10000, "madde", "ihlas", "İHLÂS"], [52000, "maddeBirak"], [60000, "madde", "ihlas", "İHLÂS"],
+        [64000, "madde", "tevekkul", "TEVEKKÜL"], [66000, "maddeBirak"], [70000, "birak"]
+      ],
+      "beklenen": {"2026-12-24": {
+        "sayfalar": [{"k": "herkul:a", "p": [[3, 41, 22000, 1]]}], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 46000, "n": 2}, {"m": "tevekkul", "b": "TEVEKKÜL", "ms": 2000, "n": 1}],
+        "diger": 0}}
+    },
+    {
+      "ad": "madde en az bir saniyedir, sayfa yine uc saniye", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "madde", "sabir", "SABIR"], [999, "maddeBirak"], [2000, "madde", "ihlas", "İHLÂS"], [3000, "maddeBirak"],
+        [4000, "sayfa", [["herkul:a", 3, 41]]], [6999, "birak"]
+      ],
+      "beklenen": {"2026-12-24": {"sayfalar": [], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 1000, "n": 1}], "diger": 0}}
+    },
+    {
+      "ad": "kucuk pencere, yuklenen buyuk pencere ve yeniden acilis ayni maddede toplanir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "sayfa", [["herkul:a", 3, 41]]], [10000, "madde", "ihlas", "İHLÂS"], [12500, "maddeBirak"], [12500, "birak"],
+        [13000, "madde", "ihlas", "İHLÂS", true], [33000, "maddeBirak"], [33000, "sayfa", [["herkul:a", 3, 41]]],
+        [40000, "madde", "ihlas", "İHLÂS"], [41500, "maddeBirak"], [45000, "birak"]
+      ],
+      "beklenen": {"2026-12-24": {
+        "sayfalar": [{"k": "herkul:a", "p": [[3, 41, 20500, 2]]}], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 24000, "n": 2}], "diger": 0}}
+    },
+    {
+      "ad": "kucukten buyuge geciste alt sinira toplamla bakilir, baska maddeye gecis ayri bakistir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "madde", "ihlas", "İHLÂS"], [600, "maddeBirak"], [1000, "madde", "ihlas", "İHLÂS", true], [1600, "maddeBirak"],
+        [2000, "madde", "sabir", "SABIR"], [2600, "maddeBirak"], [3000, "madde", "kader", "KADER", true], [5000, "maddeBirak"],
+        [6000, "madde", "sabir", "SABIR"], [6600, "maddeBirak"],
+        [7000, "madde", "tovbe", "TÖVBE"], [9000, "maddeBirak"], [9500, "madde", "tovbe", "TÖVBE", true], [9900, "maddeBirak"]
+      ],
+      "beklenen": {"2026-12-24": {"sayfalar": [], "tdv": [
+        {"m": "ihlas", "b": "İHLÂS", "ms": 1200, "n": 1}, {"m": "kader", "b": "KADER", "ms": 2000, "n": 1}, {"m": "tovbe", "b": "TÖVBE", "ms": 2400, "n": 1}
+      ], "diger": 0}}
+    },
+    {
+      "ad": "ayni bakis on dokuzu asarsa her gunde bir kez sayilir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T18:59:50+03:00",
+      "olaylar": [[0, "madde", "ihlas", "İHLÂS"], [5000, "maddeBirak"], [6000, "madde", "ihlas", "İHLÂS", true], [20000, "maddeBirak"]],
+      "beklenen": {
+        "2026-12-24": {"sayfalar": [], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 9000, "n": 1}], "diger": 0},
+        "2026-12-25": {"sayfalar": [], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 10000, "n": 1}], "diger": 0}
+      }
+    },
+    {
+      "ad": "maddeyle bolunen kisa sayfa parcalari tek gorunumdur", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [2000, "madde", "ihlas", "İHLÂS"], [6000, "maddeBirak"], [7000, "birak"]],
+      "beklenen": {"2026-12-24": {
+        "sayfalar": [{"k": "herkul:a", "p": [[3, 41, 3000, 1]]}], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 4000, "n": 1}], "diger": 0}}
+    },
+    {
+      "ad": "ses calarken acik madde yine bes dakikada durur, sayfasiz madde de olculur", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "ses", true], [0, "sayfa", [["herkul:a", 3, 41]]], [10000, "madde", "ihlas", "İHLÂS"], [610000, "maddeBirak"], [620000, "birak"],
+        [700000, "madde", "sabir", "SABIR"], [705000, "maddeBirak"]
+      ],
+      "beklenen": {"2026-12-24": {
+        "sayfalar": [{"k": "herkul:a", "p": [[3, 41, 20000, 1]]}],
+        "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 300000, "n": 1}, {"m": "sabir", "b": "SABIR", "ms": 5000, "n": 1}], "diger": 0}}
+    },
+    {
+      "ad": "iki sayfa yari yariya, tek kalan ms sola, sag bossa hepsi sola", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T10:00:00+03:00",
+      "olaylar": [
+        [0, "sayfa", [["herkul:a", 3, 41], ["herkul:a", 3, 42]]], [5001, "sayfa", [["herkul:a", 3, 43]]],
+        [9001, "sayfa", [["herkul:a", 4, 44], ["herkul:a", 4, 44]]], [13001, "birak"]
+      ],
+      "beklenen": {"2026-12-24": {
+        "sayfalar": [{"k": "herkul:a", "p": [[3, 41, 2501, 1], [3, 42, 2500, 1], [3, 43, 4000, 1], [4, 44, 4000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "on dokuzu asan gorunum ikiye bolunur", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T18:59:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [120000, "madde", "ihlas", "İHLÂS"], [125000, "maddeBirak"], [125000, "birak"]],
+      "beklenen": {
+        "2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 60000, 1]]}], "tdv": [], "diger": 0},
+        "2026-12-25": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 60000, 1]]}], "tdv": [{"m": "ihlas", "b": "İHLÂS", "ms": 5000, "n": 1}], "diger": 0}
+      }
+    },
+    {
+      "ad": "on dokuzdan sonra birakilan bosta sayfa onceki gunde kalir", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T18:50:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [1800000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 300000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "duvar saati uc saat geri: sure ayni", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T19:30:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [60000, "saat", -10800000], [120000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 120000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "duvar saati uc saat ileri: sure ayni", "bolge": "Europe/Istanbul", "duvar": "2026-12-24T12:00:00+03:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [60000, "saat", 10800000], [120000, "birak"]],
+      "beklenen": {"2026-12-24": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 120000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "yaz saatinden cikis sureyi degistirmez", "bolge": "Europe/Amsterdam", "duvar": "2026-10-25T02:59:00+02:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [120000, "birak"]],
+      "beklenen": {"2026-10-25": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 120000, 1]]}], "tdv": [], "diger": 0}}
+    },
+    {
+      "ad": "saat degisen gunde de gun yerel on dokuzda doner", "bolge": "Europe/Amsterdam", "duvar": "2026-10-25T18:59:00+01:00",
+      "olaylar": [[0, "sayfa", [["herkul:a", 3, 41]]], [120000, "birak"]],
+      "beklenen": {
+        "2026-10-25": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 60000, 1]]}], "tdv": [], "diger": 0},
+        "2026-10-26": {"sayfalar": [{"k": "herkul:a", "p": [[3, 41, 60000, 1]]}], "tdv": [], "diger": 0}
+      }
+    }
+  ]
+}

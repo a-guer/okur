@@ -1,0 +1,30 @@
+{
+  "_aciklama": "Sözlük ad alanlarının eşitleme belgesi sözleşmesi (Android SozlukAdAlanlariTest.belge_alanlari_sozlesmeyle_ayni örnekleri). alanlar: belgenin anahtar kümesi; belge: örnek değerler (null alanlar yazılır).",
+  "sozcuk": {
+    "anahtar": "x|k",
+    "alanlar": ["gorunen", "katliAnahtar", "tdvBaslik", "tdvTanim", "tdvTur", "favori", "favoriTarih", "ilkBakis", "sonBakis"],
+    "belge": {"gorunen": "X", "katliAnahtar": "x", "tdvBaslik": "X başlık", "tdvTanim": "x tanımı", "tdvTur": "ilgili",
+              "favori": false, "favoriTarih": null, "ilkBakis": 100, "sonBakis": 500}
+  },
+  "sozcuk_bakis": {
+    "anahtar": "b1",
+    "alanlar": ["sozcuk", "kitapId", "bolum", "konum", "locatorJson", "cevreMetin", "tarih", "katliYazilis"],
+    "belge": {"sozcuk": "x|k", "kitapId": "k", "bolum": 1, "konum": 2, "locatorJson": null, "cevreMetin": "ç",
+              "tarih": 300, "katliYazilis": "x"}
+  },
+  "sozcuk_notu": {
+    "anahtar": "n1",
+    "alanlar": ["sozcuk", "metin", "olusturma", "guncelleme"],
+    "belge": {"sozcuk": "x|k", "metin": "m", "olusturma": 10, "guncelleme": 20}
+  },
+  "madde_acilis": {
+    "anahtar": "tdv:x:0123456789abcdef0123456789abcdef",
+    "alanlar": ["sayi", "son"],
+    "belge": {"sayi": 1, "son": 400}
+  },
+  "tdv_gizli": {
+    "anahtar": "x",
+    "alanlar": ["tarih"],
+    "belge": {"tarih": 500}
+  }
+}

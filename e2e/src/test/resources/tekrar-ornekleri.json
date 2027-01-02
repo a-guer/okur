@@ -1,0 +1,1049 @@
+{
+ "aralik": [
+  1,
+  3,
+  7,
+  16,
+  35,
+  90
+ ],
+ "basislar": [
+  {
+   "ad": "yeni kart biliyorum",
+   "dilim": "Europe/Istanbul",
+   "once": null,
+   "dugme": "biliyorum",
+   "simdi": 1798284600000,
+   "sonra": {
+    "basamak": 1,
+    "vade": 1798318800000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 1,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "yeni kart tekrar sor",
+   "dilim": "Europe/Istanbul",
+   "once": null,
+   "dugme": "tekrar",
+   "simdi": 1798284600000,
+   "sonra": {
+    "basamak": 0,
+    "vade": 1798232400000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 1,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "yeni kart sorma",
+   "dilim": "Europe/Istanbul",
+   "once": null,
+   "dugme": "sorma",
+   "simdi": 1798284600000,
+   "sonra": {
+    "basamak": 0,
+    "vade": 0,
+    "ilk": 0,
+    "son": 0,
+    "sayi": 0,
+    "kapali": true
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 1",
+   "dilim": "Europe/Istanbul",
+   "once": null,
+   "dugme": "biliyorum",
+   "simdi": 1798284600000,
+   "sonra": {
+    "basamak": 1,
+    "vade": 1798318800000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 1,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 2",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 1,
+    "vade": 1798318800000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 1,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1798351200000,
+   "sonra": {
+    "basamak": 2,
+    "vade": 1798578000000,
+    "ilk": 1798284600000,
+    "son": 1798351200000,
+    "sayi": 2,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 3",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 2,
+    "vade": 1798578000000,
+    "ilk": 1798284600000,
+    "son": 1798351200000,
+    "sayi": 2,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1798610400000,
+   "sonra": {
+    "basamak": 3,
+    "vade": 1799182800000,
+    "ilk": 1798284600000,
+    "son": 1798610400000,
+    "sayi": 3,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 4",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 3,
+    "vade": 1799182800000,
+    "ilk": 1798284600000,
+    "son": 1798610400000,
+    "sayi": 3,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1799215200000,
+   "sonra": {
+    "basamak": 4,
+    "vade": 1800565200000,
+    "ilk": 1798284600000,
+    "son": 1799215200000,
+    "sayi": 4,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 5",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 4,
+    "vade": 1800565200000,
+    "ilk": 1798284600000,
+    "son": 1799215200000,
+    "sayi": 4,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1800597600000,
+   "sonra": {
+    "basamak": 5,
+    "vade": 1803589200000,
+    "ilk": 1798284600000,
+    "son": 1800597600000,
+    "sayi": 5,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 6",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 5,
+    "vade": 1803589200000,
+    "ilk": 1798284600000,
+    "son": 1800597600000,
+    "sayi": 5,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1803621600000,
+   "sonra": {
+    "basamak": 6,
+    "vade": 1811365200000,
+    "ilk": 1798284600000,
+    "son": 1803621600000,
+    "sayi": 6,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "ardışık biliyorum 7",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 6,
+    "vade": 1811365200000,
+    "ilk": 1798284600000,
+    "son": 1803621600000,
+    "sayi": 6,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1811397600000,
+   "sonra": {
+    "basamak": 6,
+    "vade": 1819141200000,
+    "ilk": 1798284600000,
+    "son": 1811397600000,
+    "sayi": 7,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "üst basamaktan tekrar sor",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 6,
+    "vade": 1819141200000,
+    "ilk": 1798284600000,
+    "son": 1811397600000,
+    "sayi": 7,
+    "kapali": false
+   },
+   "dugme": "tekrar",
+   "simdi": 1819173600000,
+   "sonra": {
+    "basamak": 0,
+    "vade": 1819141200000,
+    "ilk": 1798284600000,
+    "son": 1819173600000,
+    "sayi": 8,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "üst basamakta sorma alanları korur",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 6,
+    "vade": 1819141200000,
+    "ilk": 1798284600000,
+    "son": 1811397600000,
+    "sayi": 7,
+    "kapali": false
+   },
+   "dugme": "sorma",
+   "simdi": 1819173600000,
+   "sonra": {
+    "basamak": 6,
+    "vade": 1819141200000,
+    "ilk": 1798284600000,
+    "son": 1811397600000,
+    "sayi": 7,
+    "kapali": true
+   }
+  },
+  {
+   "ad": "gece yarısından hemen önce",
+   "dilim": "Europe/Istanbul",
+   "once": null,
+   "dugme": "biliyorum",
+   "simdi": 1798318799000,
+   "sonra": {
+    "basamak": 1,
+    "vade": 1798318800000,
+    "ilk": 1798318799000,
+    "son": 1798318799000,
+    "sayi": 1,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "tam gece yarısı",
+   "dilim": "Europe/Istanbul",
+   "once": null,
+   "dugme": "biliyorum",
+   "simdi": 1798318800000,
+   "sonra": {
+    "basamak": 1,
+    "vade": 1798405200000,
+    "ilk": 1798318800000,
+    "son": 1798318800000,
+    "sayi": 1,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "yaz saatine geçiş",
+   "dilim": "Europe/Berlin",
+   "once": null,
+   "dugme": "biliyorum",
+   "simdi": 1806145200000,
+   "sonra": {
+    "basamak": 1,
+    "vade": 1806188400000,
+    "ilk": 1806145200000,
+    "son": 1806145200000,
+    "sayi": 1,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "kış saatine geçiş",
+   "dilim": "Europe/Berlin",
+   "once": {
+    "basamak": 1,
+    "vade": 1824760800000,
+    "ilk": 1824706800000,
+    "son": 1824706800000,
+    "sayi": 1,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1824840000000,
+   "sonra": {
+    "basamak": 2,
+    "vade": 1825023600000,
+    "ilk": 1824706800000,
+    "son": 1824840000000,
+    "sayi": 2,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "bozuk büyük basamak",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": 99,
+    "vade": 1798284600000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 5,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1798284600000,
+   "sonra": {
+    "basamak": 6,
+    "vade": 1806008400000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 6,
+    "kapali": false
+   }
+  },
+  {
+   "ad": "bozuk eksi basamak",
+   "dilim": "Europe/Istanbul",
+   "once": {
+    "basamak": -3,
+    "vade": 1798284600000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 5,
+    "kapali": false
+   },
+   "dugme": "biliyorum",
+   "simdi": 1798284600000,
+   "sonra": {
+    "basamak": 1,
+    "vade": 1798318800000,
+    "ilk": 1798284600000,
+    "son": 1798284600000,
+    "sayi": 6,
+    "kapali": false
+   }
+  }
+ ],
+ "siralar": [
+  {
+   "ad": "boş",
+   "dilim": "Europe/Istanbul",
+   "simdi": 1798284600000,
+   "sozcukler": [],
+   "sira": []
+  },
+  {
+   "ad": "vadesi gelen önce, sonra yeni",
+   "dilim": "Europe/Istanbul",
+   "simdi": 1798284600000,
+   "sozcukler": [
+    {
+     "anahtar": "a|1",
+     "sonBakis": 1798284599995,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "b|2",
+     "sonBakis": 1798284599999,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|3",
+     "sonBakis": 1798284599991,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798232400000,
+      "ilk": 1798149600000,
+      "son": 1798149600000,
+      "sayi": 1,
+      "kapali": false
+     }
+    },
+    {
+     "anahtar": "|4",
+     "sonBakis": 1798284599991,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798232399000,
+      "ilk": 1798149600000,
+      "son": 1798149600000,
+      "sayi": 1,
+      "kapali": false
+     }
+    },
+    {
+     "anahtar": "|5",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798318800000,
+      "ilk": 1798149600000,
+      "son": 1798149600000,
+      "sayi": 1,
+      "kapali": false
+     }
+    }
+   ],
+   "sira": [
+    "|4",
+    "|3",
+    "b|2",
+    "a|1"
+   ]
+  },
+  {
+   "ad": "eşitlikte anahtar",
+   "dilim": "Europe/Istanbul",
+   "simdi": 1798284600000,
+   "sozcukler": [
+    {
+     "anahtar": "|9",
+     "sonBakis": 5,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|10",
+     "sonBakis": 5,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|2",
+     "sonBakis": 5,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798232400000,
+      "ilk": 1798149600000,
+      "son": 1798149600000,
+      "sayi": 1,
+      "kapali": false
+     }
+    },
+    {
+     "anahtar": "|1",
+     "sonBakis": 5,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798232400000,
+      "ilk": 1798149600000,
+      "son": 1798149600000,
+      "sayi": 1,
+      "kapali": false
+     }
+    }
+   ],
+   "sira": [
+    "|1",
+    "|2",
+    "|10",
+    "|9"
+   ]
+  },
+  {
+   "ad": "girmeyenler",
+   "dilim": "Europe/Istanbul",
+   "simdi": 1798284600000,
+   "sozcukler": [
+    {
+     "anahtar": "x|",
+     "sonBakis": 1798284600000,
+     "kubbealti": false,
+     "tdvTur": "ilgili",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "y|",
+     "sonBakis": 1798284600000,
+     "kubbealti": false,
+     "tdvTur": "dogrudan",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "z|",
+     "sonBakis": 1798284600000,
+     "kubbealti": false,
+     "tdvTur": "dogrudan",
+     "tdvGizli": true,
+     "kayit": null
+    },
+    {
+     "anahtar": "w|7",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "dogrudan",
+     "tdvGizli": true,
+     "kayit": null
+    },
+    {
+     "anahtar": "|8",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798232400000,
+      "ilk": 1798149600000,
+      "son": 1798149600000,
+      "sayi": 1,
+      "kapali": true
+     }
+    },
+    {
+     "anahtar": "v|",
+     "sonBakis": 1798284600000,
+     "kubbealti": false,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    }
+   ],
+   "sira": [
+    "w|7",
+    "y|"
+   ]
+  },
+  {
+   "ad": "günde yirmi yeni",
+   "dilim": "Europe/Istanbul",
+   "simdi": 1798284600000,
+   "sozcukler": [
+    {
+     "anahtar": "|100",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|101",
+     "sonBakis": 1798284599999,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|102",
+     "sonBakis": 1798284599998,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|103",
+     "sonBakis": 1798284599997,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|104",
+     "sonBakis": 1798284599996,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|105",
+     "sonBakis": 1798284599995,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|106",
+     "sonBakis": 1798284599994,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|107",
+     "sonBakis": 1798284599993,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|108",
+     "sonBakis": 1798284599992,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|109",
+     "sonBakis": 1798284599991,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|110",
+     "sonBakis": 1798284599990,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|111",
+     "sonBakis": 1798284599989,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|112",
+     "sonBakis": 1798284599988,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|113",
+     "sonBakis": 1798284599987,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|114",
+     "sonBakis": 1798284599986,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|115",
+     "sonBakis": 1798284599985,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|116",
+     "sonBakis": 1798284599984,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|117",
+     "sonBakis": 1798284599983,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|118",
+     "sonBakis": 1798284599982,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|119",
+     "sonBakis": 1798284599981,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|120",
+     "sonBakis": 1798284599980,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|121",
+     "sonBakis": 1798284599979,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|122",
+     "sonBakis": 1798284599978,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|123",
+     "sonBakis": 1798284599977,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|124",
+     "sonBakis": 1798284599976,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|200",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798318800000,
+      "ilk": 1798232400000,
+      "son": 1798232400000,
+      "sayi": 1,
+      "kapali": false
+     }
+    },
+    {
+     "anahtar": "|201",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798318800000,
+      "ilk": 1798232400001,
+      "son": 1798232400001,
+      "sayi": 1,
+      "kapali": false
+     }
+    },
+    {
+     "anahtar": "|202",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798318800000,
+      "ilk": 1798232400002,
+      "son": 1798232400002,
+      "sayi": 1,
+      "kapali": false
+     }
+    }
+   ],
+   "sira": [
+    "|100",
+    "|101",
+    "|102",
+    "|103",
+    "|104",
+    "|105",
+    "|106",
+    "|107",
+    "|108",
+    "|109",
+    "|110",
+    "|111",
+    "|112",
+    "|113",
+    "|114",
+    "|115",
+    "|116"
+   ]
+  },
+  {
+   "ad": "bugün kapatılan yeni de paydan düşer",
+   "dilim": "Europe/Istanbul",
+   "simdi": 1798284600000,
+   "sozcukler": [
+    {
+     "anahtar": "|100",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|101",
+     "sonBakis": 1798284599999,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|102",
+     "sonBakis": 1798284599998,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|103",
+     "sonBakis": 1798284599997,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|104",
+     "sonBakis": 1798284599996,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|105",
+     "sonBakis": 1798284599995,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|106",
+     "sonBakis": 1798284599994,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|107",
+     "sonBakis": 1798284599993,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|108",
+     "sonBakis": 1798284599992,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|109",
+     "sonBakis": 1798284599991,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|110",
+     "sonBakis": 1798284599990,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|111",
+     "sonBakis": 1798284599989,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|112",
+     "sonBakis": 1798284599988,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|113",
+     "sonBakis": 1798284599987,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|114",
+     "sonBakis": 1798284599986,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|115",
+     "sonBakis": 1798284599985,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|116",
+     "sonBakis": 1798284599984,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|117",
+     "sonBakis": 1798284599983,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|118",
+     "sonBakis": 1798284599982,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|119",
+     "sonBakis": 1798284599981,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|120",
+     "sonBakis": 1798284599980,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": null
+    },
+    {
+     "anahtar": "|300",
+     "sonBakis": 1798284600000,
+     "kubbealti": true,
+     "tdvTur": "",
+     "tdvGizli": false,
+     "kayit": {
+      "basamak": 1,
+      "vade": 1798232400000,
+      "ilk": 1798232400005,
+      "son": 1798232400005,
+      "sayi": 1,
+      "kapali": true
+     }
+    }
+   ],
+   "sira": [
+    "|100",
+    "|101",
+    "|102",
+    "|103",
+    "|104",
+    "|105",
+    "|106",
+    "|107",
+    "|108",
+    "|109",
+    "|110",
+    "|111",
+    "|112",
+    "|113",
+    "|114",
+    "|115",
+    "|116",
+    "|117",
+    "|118"
+   ]
+  }
+ ]
+}

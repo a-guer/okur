@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Okur Sunum
+GenericName=Kitap Sunumu
+Comment=Birlikte okurken herkesin notlarını ve baktığı kelimeleri tek ekranda göster
+Exec=okur-sunum
+Icon=okur-sunum
+Terminal=false
+Categories=Education;Literature;
+Keywords=kitap;sunum;not;kelime;okur;
+StartupWMClass=okur-sunum

@@ -1,0 +1,137 @@
+[
+  {
+    "ad": "JPEG (JFIF)",
+    "bas_hex": "ffd8ffe000104a46494600010100000100010000",
+    "tur": "jpg"
+  },
+  {
+    "ad": "JPEG (Exif)",
+    "bas_hex": "ffd8ffe1001845786966000049492a00",
+    "tur": "jpg"
+  },
+  {
+    "ad": "PNG",
+    "bas_hex": "89504e470d0a1a0a0000000d494844520000000100000001080600000000",
+    "tur": "png"
+  },
+  {
+    "ad": "GIF87a",
+    "bas_hex": "47494638376101000100800000",
+    "tur": "gif"
+  },
+  {
+    "ad": "GIF89a",
+    "bas_hex": "47494638396101000100800000",
+    "tur": "gif"
+  },
+  {
+    "ad": "WebP",
+    "bas_hex": "524946461a00000057454250565038200e000000300100009d012a0100010000",
+    "tur": "webp"
+  },
+  {
+    "ad": "RIFF WAVE (WebP değil)",
+    "bas_hex": "524946462400000057415645666d742010000000",
+    "tur": null
+  },
+  {
+    "ad": "SVG <svg",
+    "bas_hex": "3c73766720786d6c6e733d22687474703a2f2f7777772e77332e6f72672f323030302f737667223e",
+    "tur": null
+  },
+  {
+    "ad": "SVG <?xml",
+    "bas_hex": "3c3f786d6c2076657273696f6e3d22312e30223f3e3c7376673e",
+    "tur": null
+  },
+  {
+    "ad": "AVIF ftypavif",
+    "bas_hex": "00000020667479706176696600000000617669666d696631",
+    "tur": null
+  },
+  {
+    "ad": "HEIC ftypheic",
+    "bas_hex": "000000186674797068656963000000006d69663168656963",
+    "tur": null
+  },
+  {
+    "ad": "HTML",
+    "bas_hex": "3c21444f43545950452068746d6c3e3c68746d6c3e3c626f64793e",
+    "tur": null
+  },
+  {
+    "ad": "boş",
+    "bas_hex": "",
+    "tur": null
+  },
+  {
+    "ad": "3 baytlık kesik PNG",
+    "bas_hex": "89504e",
+    "tur": null
+  },
+  {
+    "ad": "GIF88a (GIF değil)",
+    "bas_hex": "47494638386101000100800000",
+    "tur": null
+  },
+  {
+    "ad": "GIF8 (4 bayt, kesik)",
+    "bas_hex": "47494638",
+    "tur": null
+  },
+  {
+    "ad": "GIF89 (5 bayt, kesik)",
+    "bas_hex": "4749463839",
+    "tur": null
+  },
+  {
+    "ad": "RIFF + boy (8 bayt, WEBP yok)",
+    "bas_hex": "5249464600000000",
+    "tur": null
+  },
+  {
+    "ad": "RIFF????WEB (11 bayt, kesik)",
+    "bas_hex": "5249464600000000574542",
+    "tur": null
+  },
+  {
+    "ad": "WebP tam 12 bayt (alt sınır)",
+    "bas_hex": "524946460000000057454250",
+    "tur": "webp"
+  },
+  {
+    "ad": "PNG ilk 7 bayt (kesik)",
+    "bas_hex": "89504e470d0a1a",
+    "tur": null
+  },
+  {
+    "ad": "PNG 8. baytı yanlış",
+    "bas_hex": "89504e470d0a1a00",
+    "tur": null
+  },
+  {
+    "ad": "JPEG 2 bayt (ffd8, kesik)",
+    "bas_hex": "ffd8",
+    "tur": null
+  },
+  {
+    "ad": "JPEG 3 bayt (ffd8ff, alt sınır)",
+    "bas_hex": "ffd8ff",
+    "tur": "jpg"
+  },
+  {
+    "ad": "BMP",
+    "bas_hex": "424d3a000000000000003600000028000000",
+    "tur": null
+  },
+  {
+    "ad": "gzip (svgz)",
+    "bas_hex": "1f8b0800000000000003",
+    "tur": null
+  },
+  {
+    "ad": "TIFF",
+    "bas_hex": "49492a0008000000",
+    "tur": null
+  }
+]

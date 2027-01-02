@@ -1,0 +1,54 @@
+# Özel varlık paketi (Ruling AÇIK-1: Herkul külliyatı, kapaklar ve yazı tipleri açık depoda yoktur). Belge:
+# masaustu/paket/VARLIK-PAKETI.md; işin kendisi al.sh. Sırlar bileşik eyleme yalnız girdiyle verilir; hiçbiri yoksa
+# (çatal, istek koşusu) iş paketsiz sürer.
+name: Özel varlık paketi
+description: Özel varlıkları gizli depodan (dağıtım anahtarı ya da belirteçle) alır, SHA-256'sını denetler, okur-varliklar/ olarak açar
+
+inputs:
+  anahtar:
+    description: Gizli varlık deposunun salt okunur dağıtım anahtarı (SSH özel anahtarı); belirtece yeğlenir
+    default: ""
+  belirtec:
+    description: Gizli varlık deposunu okuyan belirteç (yalnız o depo, yalnız Contents okuma); anahtar yoksa kullanılır
+    default: ""
+  depo:
+    description: Gizli varlık deposu (sahip/ad); günlükte gizlensin diye sırdan verilir
+    default: ""
+  surum:
+    description: Varlık deposundaki etiket (belirteçle, o etiketin sürümü)
+    default: varlik-1
+  dosya:
+    description: Paketin adı (etiketin kökündeki dosya ya da .000, .001… parçaları; belirteçle, sürüm eki)
+    default: okur-varliklar.tar.gz
+  sha256:
+    description: Bütün paketin beklenen SHA-256'sı (paket her değiştiğinde buraya commit'lenir); boşken paket alınmaz, iş düşer
+    default: "b869290f71efd05837e07569337caa2890d2198002d8b565391b834b411b3964"
+
+outputs:
+  kip:
+    description: "depo-ici (varlıklar depoda) | paketli | paketsiz"
+    value: ${{ steps.al.outputs.kip }}
+  yayimlanabilir:
+    description: "true: çıktı tamdır, sürüm olarak dağıtılabilir; paketsizde false"
+    value: ${{ steps.al.outputs.yayimlanabilir }}
+  ek:
+    description: Yükleme adının eki (paketsizde "-PAKETSIZ-yayimlanmaz")
+    value: ${{ steps.al.outputs.ek }}
+  yukle:
+    description: "false: çıktı özel varlık içerir ve depo herkese açık; iş çıktısı olarak yüklenmez"
+    value: ${{ steps.al.outputs.yukle }}
+
+runs:
+  using: composite
+  steps:
+    - id: al
+      shell: bash
+      env:
+        VARLIK_ANAHTARI: ${{ inputs.anahtar }}
+        VARLIK_BELIRTECI: ${{ inputs.belirtec }}
+        VARLIK_DEPOSU: ${{ inputs.depo }}
+        VARLIK_SURUMU: ${{ inputs.surum }}
+        VARLIK_DOSYASI: ${{ inputs.dosya }}
+        VARLIK_SHA256: ${{ inputs.sha256 }}
+        DEPO_GIZLI: ${{ github.event.repository.private }}
+      run: bash .github/actions/varlik-paketi/al.sh

@@ -1,0 +1,18 @@
+{
+  "bookId": "u-435a4425b1fe4c9fa0a42dd99a1a8b20",
+  "donusturucuSurumu": "1",
+  "bicimSurumu": 1,
+  "paketOzeti": "9a5435744d82a98405e3161d79d62b9e73d747cfd910dfa63d101fa59063e915",
+  "dosyalar": [
+    {
+      "yol": "book.json",
+      "sha256": "4ebfb3ada45168e5f30334c3ebef3da514d3e41fdb99b8598fead725d2175dec",
+      "boyut": 585
+    },
+    {
+      "yol": "chunks/1-1.json",
+      "sha256": "da56443b5096ccee4f833550d49a4f4c5bbb4fa3e2f1f375dd559532566892ae",
+      "boyut": 460
+    }
+  ]
+}

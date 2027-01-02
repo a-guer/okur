@@ -1,0 +1,19 @@
+{
+  "id": "301",
+  "kokler": [
+    {
+      "id": "302",
+      "baslik": "KUL",
+      "arapca": "قول",
+      "gramer": "i.",
+      "giris": null,
+      "anlamlar": [
+        {
+          "sira": 1,
+          "metin": "Ekranda görünmemesi gereken uydurma anlam: bağ kapalıdır, yalnız ad gösterilir."
+        }
+      ],
+      "acik": false
+    }
+  ]
+}

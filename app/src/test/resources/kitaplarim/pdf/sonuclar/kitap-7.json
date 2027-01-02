@@ -1,0 +1,95 @@
+{
+  "denetim": "denetlenemedi",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "böylece hazırlık tamamlanmış oldu.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "baslik",
+        "duzey": 1,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Eski Yazı",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "اَلسَّلَامُ عَلَيْكُمْ",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Levhada ",
+            "b": "n"
+          },
+          {
+            "t": "كوكلمزده ڭور وار",
+            "b": "n"
+          },
+          {
+            "t": " yazıyordu.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Dalga gelir taşa değer,\nTaş susar da deniz söyler;",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [],
+    "sayfa_disi": [
+      {
+        "tur": "sayfano",
+        "metin": "5"
+      }
+    ],
+    "basili_no": "5",
+    "devam": true,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "denetim": "tamam",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "resim",
+        "x0": 180,
+        "y0": 170,
+        "x1": 1230,
+        "y1": 870,
+        "aciklama": "Kıyıdaki fener"
+      },
+      {
+        "tur": "altyazi",
+        "duzey": 0,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Şekil 2. Kıyıdaki fener",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "merdivenleri ağır ağır indi.",
+            "b": "n"
+          },
+          {
+            "t": "1",
+            "b": "d"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Kapıyı açtığında kimse yoktu; yalnız eşikte ıslak bir zarf duruyordu.",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [
+      {
+        "isaret": "",
+        "devam": true,
+        "parcalar": [
+          {
+            "t": "tırılmıştır.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "isaret": "1",
+        "devam": false,
+        "parcalar": [
+          {
+            "t": "Kulenin ",
+            "b": "n"
+          },
+          {
+            "t": "seksen dört",
+            "b": "k"
+          },
+          {
+            "t": " basamağı vardır.",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": true,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

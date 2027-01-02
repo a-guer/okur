@@ -1,0 +1,35 @@
+{
+  "durum": "baska",
+  "emin": true,
+  "yontem": "yz",
+  "neden": null,
+  "yerler": [
+    {
+      "slug": "degirmen",
+      "baslik": "DEĞİRMEN",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": "Seçimi",
+      "paragraf": 1,
+      "alinti": "Değirmenci, köyün yaşlıları önünde üç çuval buğday öğü\u00adterek seçilir.2 Tartısı eksik çıkan aday o yıl bir daha denenmez."
+    },
+    {
+      "slug": "ornek-irmak",
+      "baslik": "IRMAK",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": null,
+      "paragraf": 2,
+      "alinti": "Irmak kıyısında oturanlar değirmencilerini kendileri seçer."
+    },
+    {
+      "slug": "ornek-tasci",
+      "baslik": "TAŞÇI",
+      "sira": 2,
+      "bolum_basligi": "Görevleri",
+      "ara_baslik": "Bileme",
+      "paragraf": 0,
+      "alinti": "Taşçı, seçim gününde değirmencinin yanında durur."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "html": "",
+    "paragraflar": []
+  },
+  {
+    "html": "<p>bir</p>\n<p class=\"x\">iki</p><P>üç</P>",
+    "paragraflar": [
+      "bir",
+      "iki",
+      "üç"
+    ]
+  },
+  {
+    "html": "<p>Eski <b>değirmen</b> yıkıldı.</p>",
+    "paragraflar": [
+      "Eski değirmen yıkıldı."
+    ]
+  },
+  {
+    "html": "<p>Buna <i>küçük taş</i> denir.</p>",
+    "paragraflar": [
+      "Buna küçük taş denir."
+    ]
+  },
+  {
+    "html": "<p>Taş döndü.<sup>12</sup> Su aktı.</p>",
+    "paragraflar": [
+      "Taş döndü.12 Su aktı."
+    ]
+  },
+  {
+    "html": "<p>Birinci satır<br>ikinci satır<br/>\nüçüncü satır</p>",
+    "paragraflar": [
+      "Birinci satır ikinci satır üçüncü satır"
+    ]
+  },
+  {
+    "html": "<p>on&nbsp;çuval, iki\u00a0tas, üç&#160;avuç</p>",
+    "paragraflar": [
+      "on çuval, iki tas, üç avuç"
+    ]
+  },
+  {
+    "html": "<p>Anahtar &amp; önlük, 3 &lt; 5</p>",
+    "paragraflar": [
+      "Anahtar & önlük, 3 < 5"
+    ]
+  },
+  {
+    "html": "<p>değir\u00admenci</p>",
+    "paragraflar": [
+      "değir\u00admenci"
+    ]
+  },
+  {
+    "html": "<p>Çift  boşluk   teke iner.</p>",
+    "paragraflar": [
+      "Çift boşluk teke iner."
+    ]
+  },
+  {
+    "html": "<p>Satır\nsonu boşluk\n sayılır.</p>",
+    "paragraflar": [
+      "Satır sonu boşluk sayılır."
+    ]
+  },
+  {
+    "html": "<p> </p><p>dolu</p><p>&nbsp;</p><p><br></p><p></p><p>\u00a0</p><p><b> </b></p><p>yine dolu</p>",
+    "paragraflar": [
+      "dolu",
+      "yine dolu"
+    ]
+  },
+  {
+    "html": "<p>Ölçüler:</p><table><tbody><tr><td>Büyük taş</td><td>Üç çuval</td></tr></tbody></table><p>Son.</p>",
+    "paragraflar": [
+      "Ölçüler:",
+      "Büyük taş",
+      "Üç çuval",
+      "Son."
+    ]
+  },
+  {
+    "html": "<p><img src=\"https://ornek.invalid/a.png\" alt=\"\"></p><p>Kapı <img src=\"https://ornek.invalid/b.png\" alt=\"\">ırmağa bakar.</p>",
+    "paragraflar": [
+      "Kapı ırmağa bakar."
+    ]
+  },
+  {
+    "html": "<p>Arapçası <span class=\"arapca\">طحان</span> sözcüğüdür.</p>",
+    "paragraflar": [
+      "Arapçası طحان sözcüğüdür."
+    ]
+  },
+  {
+    "html": "<p><a href=\"/ornek-tasci\">Taşçı</a> geldi.</p>",
+    "paragraflar": [
+      "Taşçı geldi."
+    ]
+  },
+  {
+    "html": "baştaki çıplak yazı<h3>başlık</h3><ul><li>birinci</li><li> </li><li>ikinci</li></ul><blockquote>alıntı</blockquote>",
+    "paragraflar": [
+      "baştaki çıplak yazı",
+      "başlık",
+      "birinci",
+      "ikinci",
+      "alıntı"
+    ]
+  }
+]

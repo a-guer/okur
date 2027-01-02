@@ -1,0 +1,463 @@
+[
+  {
+    "ad": "tek paragraf",
+    "parcalar": [
+      {
+        "md": "Merhaba **dünya**.",
+        "liste_bas": false,
+        "liste_son": false
+      }
+    ],
+    "beklenen": "Merhaba **dünya**."
+  },
+  {
+    "ad": "başlık ve paragraf",
+    "parcalar": [
+      {
+        "md": "## Giriş",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "İlk paragraf.",
+        "liste_bas": false,
+        "liste_son": false
+      }
+    ],
+    "beklenen": "## Giriş\n\nİlk paragraf."
+  },
+  {
+    "ad": "liste ve liste",
+    "parcalar": [
+      {
+        "md": "1. bir\n\n2. iki",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "1. üç\n\n2. dört",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. bir\n\n2. iki\n\n<!-- -->\n\n1. üç\n\n2. dört"
+  },
+  {
+    "ad": "liste, paragraf, liste",
+    "parcalar": [
+      {
+        "md": "- elma",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "Ara söz.",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "- armut",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "- elma\n\nAra söz.\n\n- armut"
+  },
+  {
+    "ad": "tablo ve liste",
+    "parcalar": [
+      {
+        "md": "| Yıl | Sayı |\n| --- | --- |\n| 2025 | 63 |",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "3. üçüncü\n\n4. dördüncü",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "| Yıl | Sayı |\n| --- | --- |\n| 2025 | 63 |\n\n3. üçüncü\n\n4. dördüncü"
+  },
+  {
+    "ad": "resim ve liste",
+    "parcalar": [
+      {
+        "md": "![Grafik 1](assets/r1)",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "- madde",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "![Grafik 1](assets/r1)\n\n- madde"
+  },
+  {
+    "ad": "listeyle biten paragraf parçası ve liste",
+    "parcalar": [
+      {
+        "md": "Giriş:\n\n1. a\n\n2. b",
+        "liste_bas": false,
+        "liste_son": true
+      },
+      {
+        "md": "1. x\n\n2. y",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "Giriş:\n\n1. a\n\n2. b\n\n<!-- -->\n\n1. x\n\n2. y"
+  },
+  {
+    "ad": "boş son madde ve liste",
+    "parcalar": [
+      {
+        "md": "Para\n\n1.",
+        "liste_bas": false,
+        "liste_son": true
+      },
+      {
+        "md": "1. x",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "Para\n\n1.\n\n<!-- -->\n\n1. x"
+  },
+  {
+    "ad": "yorumlu boş son madde ve liste",
+    "parcalar": [
+      {
+        "md": "Para\n\n1. <!-- c -->",
+        "liste_bas": false,
+        "liste_son": true
+      },
+      {
+        "md": "1. x",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "Para\n\n1. <!-- c -->\n\n<!-- -->\n\n1. x"
+  },
+  {
+    "ad": "iki liste arasında boş parça",
+    "parcalar": [
+      {
+        "md": "- a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "- a\n\n<!-- -->\n\n1. b"
+  },
+  {
+    "ad": "alıntılı liste ve liste",
+    "parcalar": [
+      {
+        "md": "> 1. a",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "> 1. a\n\n1. b"
+  },
+  {
+    "ad": "sırasız ve sırasız",
+    "parcalar": [
+      {
+        "md": "- a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "- b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "- a\n\n<!-- -->\n\n- b"
+  },
+  {
+    "ad": "listeyle başlayıp paragrafla biten parça ve liste",
+    "parcalar": [
+      {
+        "md": "Önce.",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "1. a\n\nSonra.",
+        "liste_bas": true,
+        "liste_son": false
+      },
+      {
+        "md": "1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "Önce.\n\n1. a\n\nSonra.\n\n1. b"
+  },
+  {
+    "ad": "baştaki ve sondaki boş parçalar",
+    "parcalar": [
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "Tek.",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      }
+    ],
+    "beklenen": "Tek."
+  },
+  {
+    "ad": "girintili görünmez parça ve liste",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "   <!-- c -->",
+        "liste_bas": true,
+        "liste_son": false
+      },
+      {
+        "md": "1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n<!-- -->\n\n   <!-- c -->\n\n1. b"
+  },
+  {
+    "ad": "girintili görünmez başlangıçlı parça",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "   <!-- c -->\n\n1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n<!-- -->\n\n   <!-- c -->\n\n1. b"
+  },
+  {
+    "ad": "bloksuz ama dolu parça",
+    "parcalar": [
+      {
+        "md": "- a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "<!-- c -->",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "- a\n\n<!-- c -->\n\n1. b"
+  },
+  {
+    "ad": "liste, boş, paragraf",
+    "parcalar": [
+      {
+        "md": "- a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "Para",
+        "liste_bas": false,
+        "liste_son": false
+      }
+    ],
+    "beklenen": "- a\n\nPara"
+  },
+  {
+    "ad": "liste, iki boş, liste",
+    "parcalar": [
+      {
+        "md": "- a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "- a\n\n<!-- -->\n\n1. b"
+  },
+  {
+    "ad": "baştaki boş parça ve liste",
+    "parcalar": [
+      {
+        "md": "",
+        "liste_bas": false,
+        "liste_son": false
+      },
+      {
+        "md": "- a",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "- a"
+  },
+  {
+    "ad": "ortadaki parçanın iki yanı",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "Para\n\n1. b",
+        "liste_bas": false,
+        "liste_son": true
+      },
+      {
+        "md": "1. c",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\nPara\n\n1. b\n\n<!-- -->\n\n1. c"
+  },
+  {
+    "ad": "Unicode boşluklu (NBSP) satırla başlayan parça ve liste",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "   \u00a0\n\n1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n<!-- -->\n\n   \u00a0\n\n1. b"
+  },
+  {
+    "ad": "Unicode boşluklu (sekme ve U+3000) satırla başlayan parça ve liste",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "\t\u3000\n\n1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n<!-- -->\n\n\t\u3000\n\n1. b"
+  },
+  {
+    "ad": "Unicode boşluklu (U+2003) satırla başlayan parça ve liste",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "  \u2003\n\n1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n<!-- -->\n\n  \u2003\n\n1. b"
+  },
+  {
+    "ad": "Unicode boşluklu (sekme ve U+200A) satırla başlayan parça ve liste",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": " \t\u200a\n\n1. b",
+        "liste_bas": true,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n<!-- -->\n\n \t\u200a\n\n1. b"
+  },
+  {
+    "ad": "Unicode boşluklu (U+2000, girintisiz) satırla başlayan parça ve liste",
+    "parcalar": [
+      {
+        "md": "1. a",
+        "liste_bas": true,
+        "liste_son": true
+      },
+      {
+        "md": "\u2000\n\n1. b",
+        "liste_bas": false,
+        "liste_son": true
+      }
+    ],
+    "beklenen": "1. a\n\n\u2000\n\n1. b"
+  }
+]

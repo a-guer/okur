@@ -1,0 +1,25 @@
+{
+  "_aciklama": "not ve yer_imi eşitleme belgesi sözleşmesi. not: Android OkumaAdAlanlariTest.not_belgesi_gidip_gelir satırının belgesi; not_motor: EsitlemeMotoruTest.notBelgesi(\"sunucu\"); yer_imi: OkumaAdAlanlariTest.yer_imi_lww. alanlar: belgenin anahtar kümesi (null alanlar yazılır).",
+  "not": {
+    "anahtar": "s1",
+    "alanlar": ["bookId", "chapterIndex", "startPosition", "endPosition", "startLocatorJson", "endLocatorJson",
+                "selectedText", "note", "color", "type", "createdAt"],
+    "belge": {"bookId": "herkul:x", "chapterIndex": 1, "startPosition": 0, "endPosition": 5,
+              "startLocatorJson": "{\"a\":1}", "endLocatorJson": null, "selectedText": "seçim", "note": "not",
+              "color": "sari", "type": "highlight", "createdAt": 100}
+  },
+  "not_motor": {
+    "anahtar": "n",
+    "alanlar": ["bookId", "chapterIndex", "startPosition", "endPosition", "startLocatorJson", "endLocatorJson",
+                "selectedText", "note", "color", "type", "createdAt"],
+    "belge": {"bookId": "herkul:pirlanta:a", "chapterIndex": 0, "startPosition": 0, "endPosition": 1,
+              "startLocatorJson": null, "endLocatorJson": null, "selectedText": "s", "note": "sunucu",
+              "color": "sari", "type": "highlight", "createdAt": 1000}
+  },
+  "yer_imi": {
+    "anahtar": "y1",
+    "alanlar": ["bookId", "chapterIndex", "position", "locatorJson", "title", "createdAt"],
+    "belge": {"bookId": "herkul:x", "chapterIndex": 2, "position": 0.5, "locatorJson": null, "title": "Başlık",
+              "createdAt": 10}
+  }
+}

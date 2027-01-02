@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Okur
+GenericName=Kitap Okuyucu
+Comment=Herkul külliyatını oku; kaldığın yer telefonla eşitlenir
+Exec=kelam-okur
+Icon=kelam-okur
+Terminal=false
+Categories=Education;Literature;
+Keywords=kitap;okuma;risale;herkul;
+StartupWMClass=kelam-okur

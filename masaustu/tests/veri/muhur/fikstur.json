@@ -1,0 +1,26 @@
+{
+  "aciklama": "masaustu/araclar/muhur-fikstur.py ile üretildi (server/forest_server.py seal_box); yalnız sınama anahtarları",
+  "okuyucuOzelDer": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx+hRANCAARr+F1f6EWYsQymGZ7AnM19NdzXGV/dHcdzegxnAG7yUblS8l7sHe7R/KGRg4mQRmNX0xSt+36XYLjZr8jzmpWt",
+  "okuyucuNoktasi": "BGv4XV/oRZixDKYZnsCczX013NcZX90dx3N6DGcAbvJRuVLyXuwd7tH8oZGDiZBGY1fTFK37fpdguNmvyPOala0=",
+  "yoneticiNoktasi": "BLFqCyudZBGeUd5+sMIc4lLyWs9iuyRQqIqt05Codkn/xec8UFzMDP0NOlTuh+5q9PkiiARvDHIgw1CMmGua414=",
+  "kullanici": "KK-0001",
+  "liste": {
+    "baglam": "planlist:KK-0001",
+    "kutu": "AQRmEBajjEQ1S5CA7eHR6pO8RJ3lCTrXyiaUNXvAQ4XihOlBC7bZI4to7Rjtcz2w5u05sFXzPnb6HhD4bCBkGAS4qAS0UPwC7oLuq4Ymyq7Y7RDhisQ1G1bWXnTnCoz6V3aMn2EvvBIaOB/wp1V+20M81QZ1rOLbutE1n/btT8+DtpaHL160ZTeQYSVzGi+R04PHuyXj69YeRTD9FCOIMlnKBiPxwJYUNUzIxGLFo+WdshszobrYZoLBYMcKH6ZxGumOQvZ8M2g4j4YqvmGTff5mu7yMN1E2RMU3QLReQzXgAnmrEpR/KDy26CoTA/Z4mNB7Xajp046irnmKl3M+gYO0JXhhKT3wtHT9hwnH0vwWkoFFPp2iw3O3AC0wnKthLFuinbhncA==",
+    "content": "{\"issuedAt\":1765300000000,\"plans\":[{\"planId\":\"plan-0001\",\"revision\":3}]}"
+  },
+  "plan": {
+    "baglam": "plan:KK-0001:plan-0001:3",
+    "kutu": "AQQHL5hsgjr5Gy1f/J7NMpzbG2c4kssQEDHAncQDVjUaCUzGXIxm8atCrIRwFn/YbQAaNWtcrJsHKmpLVof1zpxWGaLcx/nNUiX1N/FYvMxD0R97QeKG+C9VwxY6241DFDgif9bHA+Q+TmtqUAgfJWAL6SdIzLNFcE9OxFlVQiX8dPj9BnzV+wNG+Uxbr4LmXtFFIrkcszCyTIgWFJ/zwXyvpKdaAtexENZtymz8Kqp12d6Uix6kRA5q7LHp9Uk9xtTroVjLyLFaEWs//y/A65Zs2ho+8twsJOyujsQWeUSK8EhnJ4ua9RYeG14K+j4TrHCbeTVcbuONRjOYcWm5KoVvf2NGBdXjo57PeA4BS6a7o27ElM7f+ETwtLOjeIUPUzCQK+MSg+p2pMSUiGtrH+7OFc3kQywt7yRKei3kc2abiKkTbNZ6yjGr8KemeiazfNhHqZ2hm5g44ytziTGOB/EI+VCuw3/9m0sLzjN9Y4uiRw2QEK/aXPapyq7efQCJcPuMOZ9C6rN118gEKnE1P/asvShDO0QaqrBch84qNgBSUShhaP18UIWqMQ3EQuZ6W3r8BYLLVZuQNejOr/JTcAbwFE6T+yxslvlYqti7B2hix8c2isYlOI3IuMlHdNinPA4EinKIJE8bbQg+L0TQRXMxGsGW9wiZhp0mf95s48IuYWWA3pEd77XFci8U9NS5scB12a09ZQPKfCL9jqlIaCq3YUxB2acHDyukmHdXn9mzEyZ/56p39c939pCqq9U50x3bMaBKg4zLlTjUs0e08P+cV4/2e78UZMewuOM4oNphHP8ZrPGefUZlL2DHKktDqJQF22swQMehquOXH6WGiiVsPi1vTp6C7w/dhE3MHle6mvgQuph1i1FJM87SMCiN680yazg=",
+    "content": "{\"kitap_id\":\"sozler\",\"kitap\":\"Sözler — Işık ğüşİ\",\"gunluk_kelime_hedefi\":1200,\"baslangic_tarihi\":\"2026-12-01\",\"gunler\":[{\"gun\":1,\"tarih\":\"2026-12-01\",\"kelime_hedefi_kumulatif\":1200,\"hedef\":{\"chapterIndex\":0,\"href\":\"OEBPS\\/Text\\/bolum-001.xhtml\",\"locator\":{\"version\":2,\"href\":\"OEBPS\\/Text\\/bolum-001.xhtml\",\"textPosition\":2400,\"textLength\":9000,\"exact\":\"“Bismillah” her hayrın başıdır.\"}}}]}"
+  },
+  "baskaYonetici": {
+    "baglam": "planlist:KK-0001",
+    "kutu": "AQSYhQGiwitZXJDc+XDXYIyPDje1gQtl2orm3WsFki/hsNDUSTjaVLyfREPiqeirnXNvedl8GaKo1VLkRyyP2CUURLJAS2BqsadtCWmwZUHW7HtXRT/5pklP62uQ51IcRE6LxqvmEd3MXW7CdwNY16QB/UXe76Sl5MrgzVoh5AHftp+QB6LtxZp283HvtmdhbeIbr35SokL0qfrYL/EArY6/odbZP7kJCnpQnfFA8xXdAVw2Sn2LkwwRTVxbEx6cmmu+yYgWON0IQBYhLmnD0v9e6XGDPaR6bsY0apsM88/v0rIauo4ed2EVP3hsmJ5i0Kuh6HwBq6UWWd/HT8WNgzm+RJBqMv/VNUU0wyXnpV74rvPvAit3sihG0JGcwgrgGuvB4K5P19mfDSmH",
+    "content": "{\"issuedAt\":1765300000000,\"plans\":[{\"planId\":\"plan-0001\",\"revision\":3}]}"
+  },
+  "bozukEtiket": {
+    "baglam": "planlist:KK-0001",
+    "kutu": "AQRmEBajjEQ1S5CA7eHR6pO8RJ3lCTrXyiaUNXvAQ4XihOlBC7bZI4to7Rjtcz2w5u05sFXzPnb6HhD4bCBkGAS4qAS0UPwC7oLuq4Ymyq7Y7RDhisQ1G1bWXnTnCoz6V3aMn2EvvBIaOB/wp1V+20M81QZ1rOLbutE1n/btT8+DtpaHL160ZTeQYSVzGi+R04PHuyXj69YeRTD9FCOIMlnKBiPxwJYUNUzIxGLFo+WdshszobrYZoLBYMcKH6ZxGumOQvZ8M2g4j4YqvmGTff5mu7yMN1E2RMU3QLReQzXgAnmrEpR/KDy26CoTA/Z4mNB7Xajp046irnmKl3M+gYO0JXhhKT3wtHT9hwnH0vwWkoFFPp2iw3O3AC0wnKthLFuinbhncQ=="
+  }
+}

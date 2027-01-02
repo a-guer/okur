@@ -1,0 +1,113 @@
+{
+  "denetim": "denetlenemedi",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "sol",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Yanına alacakları şunlardı:",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "liste",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "bir kutu kibrit",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "liste",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "yedek fitil",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "liste",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": true,
+        "numara": 3,
+        "parcalar": [
+          {
+            "t": "önce camlar silinir",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "liste",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": true,
+        "numara": 4,
+        "parcalar": [
+          {
+            "t": "sonra yağ doldurulur",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "alinti",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "“Işık, bekleyene yol gösterir.”",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "alinti",
+        "duzey": 0,
+        "hiza": "sag",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Bekçinin sözü",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [],
+    "sayfa_disi": [
+      {
+        "tur": "sayfano",
+        "metin": "4"
+      }
+    ],
+    "basili_no": "4",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

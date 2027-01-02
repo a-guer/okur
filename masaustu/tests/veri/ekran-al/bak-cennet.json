@@ -1,0 +1,40 @@
+{
+ "kelime": "Cennete",
+ "ifade": null,
+ "yontem": "kural",
+ "tdv": {
+  "id": "cennet",
+  "baslik": "CENNET",
+  "tanim": "Ahirette iman edip salih amel işleyenlerin ebedî olarak kalacakları, nimetlerle dolu saadet yurdu.",
+  "ozet": "Ahirette iman edip salih amel işleyenlerin ebedî olarak kalacakları, nimetlerle dolu saadet yurdu.",
+  "url": "https://islamansiklopedisi.org.tr/cennet",
+  "emin": true,
+  "tur": "dogrudan"
+ },
+ "kubbealti": {
+  "id": "611802",
+  "baslik": "CENNET",
+  "arapca": "جنّت",
+  "gramer": "i.",
+  "giris": null,
+  "anlamlar": [
+   {
+    "sira": 1,
+    "metin": "din. Ahirette iman edip iyi işler yapanlara vaat edilen, ebedî nimetlerle dolu saadet yurdu, uçmak."
+   },
+   {
+    "sira": 2,
+    "metin": "Çok güzel, ferah ve bereketli yer: “Bahar gelince bu vadi cennete döner.”"
+   },
+   {
+    "sira": 3,
+    "metin": "mec. İnsana huzur ve mutluluk veren hâl ya da ortam."
+   }
+  ],
+  "emin": true
+ },
+ "digerleri": {
+  "tdv": [],
+  "kubbealti": []
+ }
+}

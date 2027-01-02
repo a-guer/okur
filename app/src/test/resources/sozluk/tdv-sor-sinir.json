@@ -1,0 +1,26 @@
+{
+  "durum": "aranamadi",
+  "emin": false,
+  "yontem": "kelime",
+  "neden": "sinir",
+  "yerler": [
+    {
+      "slug": "degirmen",
+      "baslik": "DEĞİRMEN",
+      "sira": 3,
+      "bolum_basligi": "Değirmenin İşleyişi",
+      "ara_baslik": "Su hakkı",
+      "paragraf": 1,
+      "alinti": "Kurak yılda sıra kura ile belirlenir."
+    },
+    {
+      "slug": "ornek-irmak",
+      "baslik": "IRMAK",
+      "sira": 1,
+      "bolum_basligi": null,
+      "ara_baslik": "Kıyısı",
+      "paragraf": 0,
+      "alinti": "Irmağın kıyısında üç değirmen vardır."
+    }
+  ]
+}

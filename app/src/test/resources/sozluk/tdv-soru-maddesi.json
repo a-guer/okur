@@ -1,0 +1,45 @@
+{
+  "slug": "degirmenci",
+  "baslik": "DEĞİRMENCİ",
+  "arapca": "الطحان",
+  "tanim": "Sınama için uydurulmuş tanım: değirmeni işleten kişi.",
+  "url": "https://islamansiklopedisi.org.tr/degirmen",
+  "bolumler": [
+    {
+      "sira": 0,
+      "baslik": "Ayrıntısı “DEĞİRMEN” maddesinde",
+      "muellifler": [],
+      "govde_html": "",
+      "bibliyografya_html": null,
+      "kunye": null,
+      "pdf_url": null
+    },
+    {
+      "sira": 1,
+      "baslik": null,
+      "muellifler": [
+        "ÖRNEK MÜELLİF"
+      ],
+      "govde_html": "<p><b>Değirmenci</b>, bu uydurma metinde ırmak kıyısındaki değirmeni işleten kişiye denir (Ar. طحان). Sözcüğün eski biçimi <i>değirmânî</i> diye yazılır.<sup>1</sup> Hiçbir ansiklopediden alınmamıştır.</p>\n<p> </p><p>&nbsp;</p>\n<p><b>Seçimi.</b> Değirmenci, köyün&nbsp;yaşlıları önünde  üç çuval buğday öğü\u00adterek <i>seçilir</i>.<sup>2</sup> Tartısı\neksik çıkan aday o yıl bir daha denenmez. Sonuç akşam duyurulur.</p>\n<table><tbody><tr><td>Büyük taş</td><td>Üç çuval</td></tr></tbody></table>\n<p><img src=\"https://ornek.invalid/degirmen.png\" alt=\"\">Resimdeki kapı ırmağa bakar. Seçilen kişiye anahtar &amp; önlük verilir,<br>adı kapıya yazılır. Kapı her bahar boyanır.</p>\n<p><b>Ücreti.</b> Değirmenci on çuvalda bir tas un alır (bk. Ek 1, s. 12). Seçim günü taş yeniden bilenir. Ücretini parayla isteyene rastlanmaz.</p>",
+      "bibliyografya_html": "<br><p><i>Uydurma Değirmen Kitabı</i>, s. 10-14.</p><p><i>Uydurma Irmak Defteri</i>, s. 20.</p>",
+      "kunye": "Bu madde sınama için yazılmış uydurma bir metindir.",
+      "pdf_url": "https://ornek.invalid/degirmen.pdf"
+    },
+    {
+      "sira": 3,
+      "baslik": "Değirmenin İşleyişi",
+      "muellifler": [
+        "ÖRNEK MÜELLİF",
+        "İKİNCİ ÖRNEK"
+      ],
+      "govde_html": "<p><br></p><p>Seçim günü taş yeniden bilenir. Bileme işi <a href=\"/ornek-tasci\">taşçı</a> ile birlikte yapılır.</p><p><b>Su hakkı.</b> Irmağın suyu sabah değirmene, öğleden sonra bahçelere verilir. Kurak yılda sıra kura ile belirlenir.</p>",
+      "bibliyografya_html": null,
+      "kunye": null,
+      "pdf_url": null
+    }
+  ],
+  "yonlendirdigi": {
+    "id": "degirmen",
+    "baslik": "DEĞİRMEN"
+  }
+}

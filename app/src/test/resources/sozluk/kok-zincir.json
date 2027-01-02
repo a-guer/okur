@@ -1,0 +1,45 @@
+{
+  "id": "201",
+  "kokler": [
+    {
+      "id": "202",
+      "baslik": "GÖZLÜK",
+      "arapca": null,
+      "gramer": "i.",
+      "giris": "Uydurma giriş yazısı.",
+      "anlamlar": [
+        {
+          "sira": 1,
+          "metin": "İki cam ile bir telden yapılan alet (uydurma örnek anlam)."
+        },
+        {
+          "sira": 2,
+          "metin": "Değirmen taşının üstündeki iki delik (uydurma örnek anlam)."
+        }
+      ],
+      "acik": true
+    },
+    {
+      "id": "203",
+      "baslik": "GÖZ",
+      "arapca": null,
+      "gramer": "i.",
+      "giris": null,
+      "anlamlar": [
+        {
+          "sira": 1,
+          "metin": "Görmeye yarayan yer (uydurma örnek anlam)."
+        },
+        {
+          "sira": 2,
+          "metin": "Çekmecenin bölmesi (uydurma örnek anlam)."
+        },
+        {
+          "sira": 3,
+          "metin": "Suyun yerden çıktığı nokta (uydurma örnek anlam)."
+        }
+      ],
+      "acik": true
+    }
+  ]
+}

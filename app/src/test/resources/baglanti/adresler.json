@@ -1,0 +1,1068 @@
+{
+  "ipler": [
+    {
+      "adres": "0.0.0.0",
+      "izinli": false
+    },
+    {
+      "adres": "0.255.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "10.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "10.255.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "100.64.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "100\u002e64.0.0",
+      "izinli": false
+    },
+    {
+      "adres": "100\u002e127.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "100\u002e100\u002e100\u002e100",
+      "izinli": false
+    },
+    {
+      "adres": "127.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "127.255.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "169.254.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "169.254.169.254",
+      "izinli": false
+    },
+    {
+      "adres": "169.254.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "172.16.0.0",
+      "izinli": false
+    },
+    {
+      "adres": "172.31.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "192.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "192.0.0.255",
+      "izinli": false
+    },
+    {
+      "adres": "192.0.2.1",
+      "izinli": false
+    },
+    {
+      "adres": "192.88.99.1",
+      "izinli": false
+    },
+    {
+      "adres": "192.168.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "192.168.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "198.18.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "198.19.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "198.51.100.1",
+      "izinli": false
+    },
+    {
+      "adres": "203.0.113.1",
+      "izinli": false
+    },
+    {
+      "adres": "224.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "239.255.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "240.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "255.255.255.255",
+      "izinli": false
+    },
+    {
+      "adres": "::",
+      "izinli": false
+    },
+    {
+      "adres": "::1",
+      "izinli": false
+    },
+    {
+      "adres": "100::1",
+      "izinli": false
+    },
+    {
+      "adres": "100::ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "2001::1",
+      "izinli": false
+    },
+    {
+      "adres": "2001:1ff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "2001:db8::1",
+      "izinli": false
+    },
+    {
+      "adres": "2001:db8:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "2002::1",
+      "izinli": false
+    },
+    {
+      "adres": "2002:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "fc00::1",
+      "izinli": false
+    },
+    {
+      "adres": "fd7a:115c:a1e0::1",
+      "izinli": false
+    },
+    {
+      "adres": "fdff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "fe80::1",
+      "izinli": false
+    },
+    {
+      "adres": "febf:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "fec0::1",
+      "izinli": false
+    },
+    {
+      "adres": "feff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "ff00::",
+      "izinli": false
+    },
+    {
+      "adres": "ff02::1",
+      "izinli": false
+    },
+    {
+      "adres": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:10.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:127.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:7f00:1",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:100.64.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:0.0.0.0",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b::7f00:1",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b::10.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b::a9fe:a9fe",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b::0.0.0.0",
+      "izinli": false
+    },
+    {
+      "adres": "1.0.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "9.255.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "11.0.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "100.63.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "100.128.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "126.255.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "128.0.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "169.253.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "169.255.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "172.15.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "172.32.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "191.255.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "192.0.1.0",
+      "izinli": true
+    },
+    {
+      "adres": "192.0.3.0",
+      "izinli": true
+    },
+    {
+      "adres": "192.88.98.255",
+      "izinli": true
+    },
+    {
+      "adres": "192.88.100.0",
+      "izinli": true
+    },
+    {
+      "adres": "192.167.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "192.169.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "198.17.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "198.20.0.0",
+      "izinli": true
+    },
+    {
+      "adres": "198.51.99.255",
+      "izinli": true
+    },
+    {
+      "adres": "198.51.101.0",
+      "izinli": true
+    },
+    {
+      "adres": "203.0.112.255",
+      "izinli": true
+    },
+    {
+      "adres": "203.0.114.0",
+      "izinli": true
+    },
+    {
+      "adres": "223.255.255.255",
+      "izinli": true
+    },
+    {
+      "adres": "8.8.8.8",
+      "izinli": true
+    },
+    {
+      "adres": "1.1.1.1",
+      "izinli": true
+    },
+    {
+      "adres": "::ffff:8.8.8.8",
+      "izinli": true
+    },
+    {
+      "adres": "::ffff:808:808",
+      "izinli": true
+    },
+    {
+      "adres": "64:ff9b::808:808",
+      "izinli": true
+    },
+    {
+      "adres": "64:ff9b::1.1.1.1",
+      "izinli": true
+    },
+    {
+      "adres": "100:0:0:1::",
+      "izinli": true
+    },
+    {
+      "adres": "2001:200::",
+      "izinli": true
+    },
+    {
+      "adres": "2001:db7:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "2001:db9::",
+      "izinli": true
+    },
+    {
+      "adres": "2001:4860:4860::8888",
+      "izinli": true
+    },
+    {
+      "adres": "2003::",
+      "izinli": true
+    },
+    {
+      "adres": "2606:4700::1111",
+      "izinli": true
+    },
+    {
+      "adres": "fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "fe7f:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "::7f00:1",
+      "izinli": false
+    },
+    {
+      "adres": "::127.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "::808:808",
+      "izinli": false
+    },
+    {
+      "adres": "::a00:1",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:0:7f00:1",
+      "izinli": false
+    },
+    {
+      "adres": "::ffff:0:808:808",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b:1::7f00:1",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b:1::808:808",
+      "izinli": false
+    },
+    {
+      "adres": "FE80::1",
+      "izinli": false
+    },
+    {
+      "adres": "::FFFF:10.0.0.1",
+      "izinli": false
+    },
+    {
+      "adres": "0:0:0:0:0:0:0:1",
+      "izinli": false
+    },
+    {
+      "adres": "fe80:0:0:0:0:0:0:1",
+      "izinli": false
+    },
+    {
+      "adres": "fe80::0001",
+      "izinli": false
+    },
+    {
+      "adres": "FD7A:115C:A1E0::1",
+      "izinli": false
+    },
+    {
+      "adres": "3fff::1",
+      "izinli": false
+    },
+    {
+      "adres": "3fff:fff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "3fff:1000::",
+      "izinli": true
+    },
+    {
+      "adres": "3ffe:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "5f00::1",
+      "izinli": false
+    },
+    {
+      "adres": "5f00:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "5f01::",
+      "izinli": true
+    },
+    {
+      "adres": "5eff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "::1:0:0",
+      "izinli": true
+    },
+    {
+      "adres": "::ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "::fffe:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "::ffff:1:0:0",
+      "izinli": true
+    },
+    {
+      "adres": "::ffff:0:ffff:ffff",
+      "izinli": false
+    },
+    {
+      "adres": "64:ff9b:2::",
+      "izinli": true
+    },
+    {
+      "adres": "64:ff9b:0:ffff:ffff:ffff:ffff:ffff",
+      "izinli": true
+    },
+    {
+      "adres": "64:ff9b:1:ffff:ffff:ffff:ffff:ffff",
+      "izinli": false
+    }
+  ],
+  "adresler": [
+    {
+      "girdi": "ornek.org/yazi",
+      "normal": "https://ornek.org/yazi",
+      "hata": null
+    },
+    {
+      "girdi": "http://ornek.org",
+      "normal": "https://ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://ORNEK.org",
+      "normal": "https://ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://ornek.org:443/a",
+      "normal": "https://ornek.org/a",
+      "hata": null
+    },
+    {
+      "girdi": "https://ornek.org/yazi",
+      "normal": "https://ornek.org/yazi",
+      "hata": null
+    },
+    {
+      "girdi": "https://u:p@ornek.org",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://ornek.org:8443/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "ftp://x.org",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://ornek.org/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "normal": "https://ornek.org/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "hata": null
+    },
+    {
+      "girdi": "https://ornek.org/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://çiçek.example/",
+      "normal": "https://xn--iek-1lab.example/",
+      "hata": null
+    },
+    {
+      "girdi": "https://localhost/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://LOCALHOST/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://localhost./",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://a.localhost/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://yazici.local/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://x.internal/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://y.home.arpa/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://z.lan/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://sunucu.tail1234.ts\u002enet/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://sunucu.tail1234.ts\u002enet./",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://intranet/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://127.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://127.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://2130706433/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0x7f000001/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0x7f.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0177.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://10.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://100.64.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::ffff:7f00:1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::ffff:127.0.0.1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[fd7a:115c:a1e0::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[fe80::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://8.8.8.8/",
+      "normal": "https://8.8.8.8/",
+      "hata": null
+    },
+    {
+      "girdi": "https://[2606:4700::1111]/",
+      "normal": "https://[2606:4700::1111]/",
+      "hata": null
+    },
+    {
+      "girdi": "https://134744072/",
+      "normal": "https://8.8.8.8/",
+      "hata": null
+    },
+    {
+      "girdi": "https://0x08080808/",
+      "normal": "https://8.8.8.8/",
+      "hata": null
+    },
+    {
+      "girdi": "https://010.8.8.8/",
+      "normal": "https://8.8.8.8/",
+      "hata": null
+    },
+    {
+      "girdi": "https://010.0.0.1/",
+      "normal": "https://8.0.0.1/",
+      "hata": null
+    },
+    {
+      "girdi": "https://127.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://192.11010305/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0X7F000001/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://017700000001/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0x7f.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0177.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0300.0250.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://0xc0a80001/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://3232235777/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://127.0.0.1./",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://08.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://256.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://4294967296/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://1.2.3.4.5/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://0x/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://ornek.123/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://%31%32%37.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://１２７.０.０.１/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://127。0。0。1/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://ｌｏｃａｌｈｏｓｔ/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://%6c%6f%63%61%6c%68%6f%73%74/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[0:0:0:0:0:0:0:1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::FFFF:127.0.0.1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[64:ff9b::127.0.0.1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[2002:7f00:1::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[2001:0:4136:e378:8000:63bf:3fff:fdd2]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[fc00::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[ff02::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::127.0.0.1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[::ffff:0:7f00:1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[64:ff9b:1::808:808]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[2001:db8::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[2606:4700:0:0:0:0:0:1111]/",
+      "normal": "https://[2606:4700::1111]/",
+      "hata": null
+    },
+    {
+      "girdi": "https://[2606:4700::1111]:443/yazi",
+      "normal": "https://[2606:4700::1111]/yazi",
+      "hata": null
+    },
+    {
+      "girdi": "https://[fe80::1%25eth0]/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://ornek.org@127.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://u@ornek.org/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://@ornek.org/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://ornek.org\\@127.0.0.1/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://X.INTERNAL/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://YAZICI.LOCAL/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://SUNUCU.TAIL1234.TS\u002eNET/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://LOCALHOST.LOCALDOMAIN.LAN/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://WIKI.ORNEKI.ORG/",
+      "normal": "https://wiki.orneki.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://WIKI.ORNEKI.ORG/Yol/I",
+      "normal": "https://wiki.orneki.org/Yol/I",
+      "hata": null
+    },
+    {
+      "girdi": "https://straße.example/",
+      "normal": "https://strasse.example/",
+      "hata": null
+    },
+    {
+      "girdi": "https://evilts\u002enet/",
+      "normal": "https://evilts\u002enet/",
+      "hata": null
+    },
+    {
+      "girdi": "https://localhost.ornek.org/",
+      "normal": "https://localhost.ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://ornek.local.com/",
+      "normal": "https://ornek.local.com/",
+      "hata": null
+    },
+    {
+      "girdi": "https://lan.ornek.org/",
+      "normal": "https://lan.ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://ts\u002enet/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://home.arpa/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://intranet./",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "HTTPS://ornek.org",
+      "normal": "https://ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "  https://ornek.org/yazi  ",
+      "normal": "https://ornek.org/yazi",
+      "hata": null
+    },
+    {
+      "girdi": "file:///etc/passwd",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "javascript:alert(1)",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://ornek.org:/",
+      "normal": "https://ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://ornek.org:0443/",
+      "normal": "https://ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://ornek.org:80/",
+      "normal": null,
+      "hata": "ADRES_GECERSIZ"
+    },
+    {
+      "girdi": "https://[3fff::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://[5f00::1]/",
+      "normal": null,
+      "hata": "ADRES_YEREL"
+    },
+    {
+      "girdi": "https://x.ınternal/",
+      "normal": "https://x.xn--nternal-qfb/",
+      "hata": null
+    },
+    {
+      "girdi": "https://x.İNTERNAL/",
+      "normal": "https://x.xn--internal-o0e/",
+      "hata": null
+    },
+    {
+      "girdi": "https://WİKİ.ORNEK.ORG/",
+      "normal": "https://xn--wiki-rwcc.ornek.org/",
+      "hata": null
+    },
+    {
+      "girdi": "https://wıkı.ornek.org/",
+      "normal": "https://xn--wk-hpab.ornek.org/",
+      "hata": null
+    }
+  ]
+}

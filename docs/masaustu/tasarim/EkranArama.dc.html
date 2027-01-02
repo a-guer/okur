@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Arama</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=EB+Garamond:wght@400;500;600&amp;family=Spectral:wght@400;600&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Literata:opsz,wght@7..72,400;7..72,600&amp;family=Archivo:wght@400;700;900&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Playfair+Display:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Nunito:wght@400;600;800&amp;family=Lora:wght@400;600&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="{{s.kok}}">
+  <header style="{{s.ust}}; padding: 24px 32px 18px; display: flex; flex-direction: column; gap: 14px">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
+      <label style="{{s.aramaKutusu}}; flex: 1 1 480px; max-width: 760px; display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 16px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Arama</span>
+        <input type="search" value="hikmet" style="flex: 1; border: 0; outline: 0; background: transparent; font: inherit; font-size: 18px; color: inherit">
+      </label>
+      <span style="font-size: 14px; {{s.soluk}}">6 kitapta 87 sonuç</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+      <button style="{{s.dugme}}; height: 34px; padding: 0 12px; font: inherit; font-size: 13px">Tüm kitaplar</button>
+      <button style="{{s.dugme2}}; height: 34px; padding: 0 12px; font: inherit; font-size: 13px">Yalnız Risale-i Nur</button>
+      <button style="{{s.dugme2}}; height: 34px; padding: 0 12px; font: inherit; font-size: 13px">Notlarımda</button>
+      <button style="{{s.dugme2}}; height: 34px; padding: 0 12px; font: inherit; font-size: 13px">Şapkasız da bul</button>
+    </div>
+  </header>
+  <div style="flex: 1; display: flex; flex-wrap: wrap; gap: 24px; padding: 24px 32px">
+    <aside aria-label="Kitaplara göre" style="{{s.panel}}; flex: 1 1 240px; max-width: 280px; align-self: flex-start; padding: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 2px">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 8px; {{s.soluk}}">Kitaplara göre</div>
+      <sc-for list="{{kitaplar}}" as="k" hint-placeholder-count="6">
+        <a href="#" style="{{k.stil}}"><span>{{k.ad}}</span><span>{{k.sayi}}</span></a>
+      </sc-for>
+    </aside>
+    <main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+      <sc-for list="{{sonuclar}}" as="r" hint-placeholder-count="4">
+        <a href="#" style="{{s.kagit}}; display: block; padding: 18px 22px; text-decoration: none">
+          <div style="display: flex; gap: 8px; font-size: 13px"><span style="font-weight: 700; {{s.kVurgu}}">{{r.kitap}}</span><span style="{{s.kSoluk}}">{{r.yer}}</span></div>
+          <p style="{{s.metin}}; margin: 6px 0 0">{{r.once}}<mark style="{{s.isaret}}">hikmet</mark>{{r.sonra}}</p>
+        </a>
+      </sc-for>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tema":{"editor":"enum","default":"t01","options":["t01","t02","t03","t04","t05","t06","t07","t08","t09","t10","t11"]},"$preview":{"width":1440,"height":900}}'>
+const TEMALAR = {
+  t01: { zemin: '#FFFFFF', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#EFEFEF', bulanik: 'none', murekkep: '#111111', soluk: '#555555', vurgu: '#D7261E', vurguYazi: '#FFFFFF', cizgi: '#111111', kalin: '2px', yaricap: '0px', golge: 'none', baslikFont: "'Inter Tight', Helvetica, sans-serif", baslikAgirlik: 800, buyukHarf: false, govdeFont: "'Inter Tight', Helvetica, sans-serif", arayuzFont: "'Inter Tight', Helvetica, sans-serif", metin: 19, satir: 1.7, boya: 'rgba(215,38,30,.10)', isaret: '#FFE14D', ust: '#FFFFFF', ustYazi: '#111111', kagit: '#FFFFFF', kagitYazi: '#111111', kagitSoluk: '#555555', sutun: 1, kapaklar: ['#111111', '#D7261E', '#555555', '#2B2B2B', '#8C1A14', '#3A3A3A', '#111111'], kapakYazi: '#FFFFFF' },
+  t02: { zemin: '#0E1B33', desen: 'repeating-linear-gradient(45deg, rgba(212,175,55,.07) 0 2px, transparent 2px 16px), repeating-linear-gradient(-45deg, rgba(212,175,55,.07) 0 2px, transparent 2px 16px)', yuzey: '#14244A', yuzey2: '#1E3363', bulanik: 'none', murekkep: '#F3E9D2', soluk: '#D2C5A3', vurgu: '#D4AF37', vurguYazi: '#0E1B33', cizgi: '#B8952E', kalin: '1px', yaricap: '2px', golge: '0 0 0 4px #14244A, 0 0 0 5px rgba(212,175,55,.5)', baslikFont: "'Cormorant Garamond', Georgia, serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'EB Garamond', Georgia, serif", arayuzFont: "'EB Garamond', Georgia, serif", metin: 21, satir: 1.8, boya: 'rgba(184,149,46,.20)', isaret: 'rgba(212,175,55,.42)', ust: '#0A1428', ustYazi: '#F3E9D2', kagit: '#F6EEDC', kagitYazi: '#2A1F10', kagitSoluk: '#5E4E33', kagitVurgu: '#7A5A12', sutun: 1, kapaklar: ['#7A1F2B', '#1F4E5F', '#5B3A1A', '#2E3F7A', '#6B2E5A', '#123524', '#7A1F2B'], kapakYazi: '#F3E9D2' },
+  t03: { zemin: '#F3EFE6', desen: 'none', yuzey: '#FBF8F1', yuzey2: '#E9E2D3', bulanik: 'none', murekkep: '#2A2723', soluk: '#5E574C', vurgu: '#9E3B2C', vurguYazi: '#FFFFFF', cizgi: '#D3CAB8', kalin: '1px', yaricap: '2px', golge: 'none', baslikFont: "'Spectral', Georgia, serif", baslikAgirlik: 400, buyukHarf: false, govdeFont: "'Spectral', Georgia, serif", arayuzFont: "'Inter', system-ui, sans-serif", metin: 20, satir: 1.9, boya: 'rgba(158,59,44,.10)', isaret: '#EADFC4', ust: '#F3EFE6', ustYazi: '#2A2723', kagit: '#FBF8F1', kagitYazi: '#2A2723', kagitSoluk: '#5E574C', sutun: 1, kapaklar: ['#D9CFBC', '#C9BCA3', '#E3D9C6', '#CFC3AA', '#D6CBB5', '#E8DFCD', '#D9CFBC'], kapakYazi: '#2A2723' },
+  t04: { zemin: '#D9E1EA', desen: 'radial-gradient(circle at 12% 18%, rgba(255,186,150,.6) 0, transparent 38%), radial-gradient(circle at 88% 26%, rgba(140,170,255,.6) 0, transparent 42%), radial-gradient(circle at 50% 100%, rgba(150,215,195,.55) 0, transparent 45%)', yuzey: 'rgba(255,255,255,.55)', yuzey2: 'rgba(255,255,255,.42)', bulanik: 'blur(22px) saturate(150%)', murekkep: '#14202B', soluk: '#38444F', vurgu: '#2D5BD7', vurguYazi: '#FFFFFF', cizgi: 'rgba(255,255,255,.8)', kalin: '1px', yaricap: '18px', golge: '0 12px 32px rgba(20,32,43,.12)', baslikFont: "'Plus Jakarta Sans', system-ui, sans-serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'Literata', Georgia, serif", arayuzFont: "'Plus Jakarta Sans', system-ui, sans-serif", metin: 20, satir: 1.8, boya: 'rgba(45,91,215,.13)', isaret: 'rgba(255,214,102,.65)', ust: 'rgba(255,255,255,.45)', ustYazi: '#14202B', kagit: 'rgba(255,255,255,.66)', kagitYazi: '#14202B', kagitSoluk: '#38444F', sutun: 1, kapaklar: ['#2D5BD7', '#C4553A', '#2E7F72', '#5B4BD1', '#9A6A08', '#14202B', '#2D5BD7'], kapakYazi: '#FFFFFF' },
+  t05: { zemin: '#FFF4D6', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#FFE066', bulanik: 'none', murekkep: '#000000', soluk: '#2B2B2B', vurgu: '#FF5A36', vurguYazi: '#000000', cizgi: '#000000', kalin: '3px', yaricap: '0px', golge: '6px 6px 0 #000000', baslikFont: "'Archivo', Arial, sans-serif", baslikAgirlik: 900, buyukHarf: true, govdeFont: "'Source Serif 4', Georgia, serif", arayuzFont: "'Archivo', Arial, sans-serif", metin: 20, satir: 1.7, boya: 'rgba(255,90,54,.25)', isaret: '#FFE066', ust: '#FF5A36', ustYazi: '#000000', kagit: '#FFFFFF', kagitYazi: '#000000', kagitSoluk: '#2B2B2B', kagitVurgu: '#000000', sutun: 1, kapaklar: ['#3A86FF', '#FF5A36', '#FFE066', '#8AC926', '#C77DFF', '#FFFFFF', '#3A86FF'], kapakYazi: '#000000', dugmeCizgi: '#000000' },
+  t06: { zemin: '#FAF7F2', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#EDE7DD', bulanik: 'none', murekkep: '#1A1A1A', soluk: '#524D47', vurgu: '#A4161A', vurguYazi: '#FFFFFF', cizgi: '#1A1A1A', kalin: '1px', yaricap: '0px', golge: 'none', baslikFont: "'Playfair Display', Georgia, serif", baslikAgirlik: 800, buyukHarf: false, govdeFont: "'Source Serif 4', Georgia, serif", arayuzFont: "'Inter', system-ui, sans-serif", metin: 19, satir: 1.65, boya: 'rgba(164,22,26,.09)', isaret: '#F5E6A8', ust: '#FAF7F2', ustYazi: '#1A1A1A', kagit: '#FAF7F2', kagitYazi: '#1A1A1A', kagitSoluk: '#524D47', sutun: 2, kapaklar: ['#1A1A1A', '#A4161A', '#3B4A5A', '#6B5C47', '#2F4F3A', '#5A2A3A', '#1A1A1A'], kapakYazi: '#FAF7F2' },
+  t07: { zemin: '#E9E9E7', desen: 'none', yuzey: '#F6F6F4', yuzey2: '#D9D9D7', bulanik: 'none', murekkep: '#000000', soluk: '#363636', vurgu: '#000000', vurguYazi: '#FFFFFF', cizgi: '#000000', kalin: '1.5px', yaricap: '4px', golge: 'none', baslikFont: "'Literata', Georgia, serif", baslikAgirlik: 600, buyukHarf: false, govdeFont: "'Literata', Georgia, serif", arayuzFont: "'IBM Plex Sans', system-ui, sans-serif", metin: 20, satir: 1.75, boya: 'rgba(0,0,0,.09)', isaret: '#CBCBC9', ust: '#F6F6F4', ustYazi: '#000000', kagit: '#F6F6F4', kagitYazi: '#000000', kagitSoluk: '#363636', sutun: 1, kapaklar: ['#000000', '#3A3A3A', '#5A5A5A', '#1E1E1E', '#474747', '#2B2B2B', '#000000'], kapakYazi: '#FFFFFF' },
+  t08: { zemin: '#0F1A15', desen: 'none', yuzey: '#16241D', yuzey2: '#203529', bulanik: 'none', murekkep: '#ECE3CC', soluk: '#BCB195', vurgu: '#C89B5A', vurguYazi: '#0F1A15', cizgi: '#3A5144', kalin: '1px', yaricap: '6px', golge: '0 10px 28px rgba(0,0,0,.4)', baslikFont: "'Cormorant Garamond', Georgia, serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'EB Garamond', Georgia, serif", arayuzFont: "'Inter', system-ui, sans-serif", metin: 21, satir: 1.85, boya: 'rgba(200,155,90,.20)', isaret: 'rgba(200,155,90,.36)', ust: '#0B140F', ustYazi: '#ECE3CC', kagit: '#131F19', kagitYazi: '#E7DEC6', kagitSoluk: '#BCB195', sutun: 1, kapaklar: ['#5A1E1E', '#1E3A2E', '#4A3416', '#1E2A4A', '#4A3A1E', '#2E1E3E', '#5A1E1E'], kapakYazi: '#ECD9B0' },
+  t09: { zemin: '#F4F1FB', desen: 'none', yuzey: '#FFFFFF', yuzey2: '#EAE3F7', bulanik: 'none', murekkep: '#1E1B2E', soluk: '#4F4966', vurgu: '#6750A4', vurguYazi: '#FFFFFF', cizgi: '#E0D9F0', kalin: '1px', yaricap: '24px', golge: '0 2px 10px rgba(30,27,46,.06)', baslikFont: "'Nunito', system-ui, sans-serif", baslikAgirlik: 800, buyukHarf: false, govdeFont: "'Lora', Georgia, serif", arayuzFont: "'Nunito', system-ui, sans-serif", metin: 20, satir: 1.8, boya: 'rgba(103,80,164,.13)', isaret: '#FFE3A3', ust: '#F4F1FB', ustYazi: '#1E1B2E', kagit: '#FFFFFF', kagitYazi: '#1E1B2E', kagitSoluk: '#4F4966', sutun: 1, kapaklar: ['#6750A4', '#7D5260', '#386A20', '#006A6A', '#8B5000', '#4F378B', '#6750A4'], kapakYazi: '#FFFFFF' },
+  t10: { zemin: '#0A0E09', desen: 'repeating-linear-gradient(0deg, rgba(184,245,160,.035) 0 1px, transparent 1px 3px)', yuzey: '#0E150D', yuzey2: '#162613', bulanik: 'none', murekkep: '#B8F5A0', soluk: '#86C873', vurgu: '#39FF14', vurguYazi: '#0A0E09', cizgi: '#2E5A22', kalin: '1px', yaricap: '0px', golge: 'none', baslikFont: "'JetBrains Mono', monospace", baslikAgirlik: 700, buyukHarf: true, govdeFont: "'JetBrains Mono', monospace", arayuzFont: "'JetBrains Mono', monospace", metin: 17, satir: 1.75, boya: 'rgba(57,255,20,.15)', isaret: 'rgba(57,255,20,.32)', ust: '#0E150D', ustYazi: '#B8F5A0', kagit: '#0E150D', kagitYazi: '#B8F5A0', kagitSoluk: '#86C873', sutun: 1, kapaklar: ['#132011', '#1A2E16', '#0F1A0D', '#203A1A', '#162613', '#1A2E16', '#132011'], kapakYazi: '#B8F5A0' },
+  t11: { zemin: '#0B1020', desen: 'radial-gradient(circle at 12% 18%, rgba(255,120,90,.30) 0, transparent 40%), radial-gradient(circle at 88% 26%, rgba(90,120,255,.38) 0, transparent 44%), radial-gradient(circle at 50% 100%, rgba(60,190,160,.26) 0, transparent 46%)', yuzey: 'rgba(22,28,48,.55)', yuzey2: 'rgba(255,255,255,.08)', bulanik: 'blur(22px) saturate(150%)', murekkep: '#E8ECF5', soluk: '#A9B3C7', vurgu: '#8AAEFF', vurguYazi: '#0B1020', cizgi: 'rgba(255,255,255,.14)', kalin: '1px', yaricap: '18px', golge: '0 12px 32px rgba(0,0,0,.45)', baslikFont: "'Plus Jakarta Sans', system-ui, sans-serif", baslikAgirlik: 700, buyukHarf: false, govdeFont: "'Literata', Georgia, serif", arayuzFont: "'Plus Jakarta Sans', system-ui, sans-serif", metin: 20, satir: 1.8, boya: 'rgba(138,174,255,.20)', isaret: 'rgba(255,214,102,.32)', ust: 'rgba(11,16,32,.50)', ustYazi: '#E8ECF5', kagit: 'rgba(22,28,48,.62)', kagitYazi: '#E3E8F2', kagitSoluk: '#A9B3C7', sutun: 1, kapaklar: ['#3A5BD9', '#B5523C', '#2E7F72', '#5B4BD1', '#8A5E08', '#1E2740', '#3A5BD9'], kapakYazi: '#FFFFFF' }
+};
+function stiller(t) {
+  const kenar = t.kalin + ' solid ' + t.cizgi;
+  return {
+    kenar: kenar,
+    kok: 'min-height: 900px; background-color: ' + t.zemin + '; background-image: ' + t.desen + '; color: ' + t.murekkep + '; font-family: ' + t.arayuzFont + '; display: flex; flex-direction: column',
+    ust: 'background: ' + t.ust + '; color: ' + t.ustYazi + '; border-bottom: ' + kenar + '; backdrop-filter: ' + t.bulanik,
+    panel: 'background: ' + t.yuzey + '; color: ' + t.murekkep + '; border: ' + kenar + '; border-radius: ' + t.yaricap + '; box-shadow: ' + t.golge + '; backdrop-filter: ' + t.bulanik,
+    kagit: 'background: ' + t.kagit + '; color: ' + t.kagitYazi + '; border: ' + kenar + '; border-radius: ' + t.yaricap + '; box-shadow: ' + t.golge + '; backdrop-filter: ' + t.bulanik,
+    metin: 'font-family: ' + t.govdeFont + '; font-size: ' + Math.min(t.metin, 18) + 'px; line-height: 1.6',
+    soluk: 'color: ' + t.soluk,
+    kSoluk: 'color: ' + t.kagitSoluk,
+    kVurgu: 'color: ' + (t.kagitVurgu || t.vurgu),
+    isaret: 'background: ' + t.isaret + '; color: inherit',
+    aramaKutusu: 'background: ' + t.yuzey + '; color: ' + t.murekkep + '; border: ' + (parseFloat(t.kalin) + 1) + 'px solid ' + t.vurgu + '; border-radius: ' + t.yaricap,
+    dugme: 'background: ' + t.vurgu + '; color: ' + t.vurguYazi + '; border: ' + t.kalin + ' solid ' + (t.dugmeCizgi || t.vurgu) + '; border-radius: ' + t.yaricap + '; box-shadow: ' + t.golge,
+    dugme2: 'background: ' + t.yuzey + '; color: ' + t.murekkep + '; border: ' + kenar + '; border-radius: ' + t.yaricap,
+    satir: 'display: flex; justify-content: space-between; padding: 8px 10px; border-radius: ' + t.yaricap + '; color: inherit; text-decoration: none; font-size: 14px',
+    seciliSatir: 'display: flex; justify-content: space-between; padding: 8px 10px; border-radius: ' + t.yaricap + '; background: ' + t.boya + '; color: inherit; text-decoration: none; font-size: 14px; font-weight: 700'
+  };
+}
+class Component extends DCLogic {
+  renderVals() {
+    const t = TEMALAR[this.props.tema] || TEMALAR.t01;
+    const s = stiller(t);
+    const kitaplar = [['Sözler', '31'], ['Mektubat', '22'], ["Lem'alar", '14'], ['Şualar', '11'], ['Kutadgu Bilig', '6'], ['Mesnevî', '3']];
+    return {
+      t: t,
+      s: s,
+      kitaplar: kitaplar.map((k, i) => ({ ad: k[0], sayi: k[1], stil: i === 0 ? s.seciliSatir : s.satir })),
+      sonuclar: [
+        { kitap: 'Sözler', yer: 'Yirmi Üçüncü Söz · s. 312', once: '…ikincisi az kitapla çok yol alır; çünkü onun azığı ', sonra: 'tir.' },
+        { kitap: 'Mektubat', yer: 'Yirminci Mektup · s. 248', once: 'İlim de böyledir: kalbe düşerse ', sonra: ', dile düşerse yalnız söz olur.' },
+        { kitap: "Lem'alar", yer: "Üçüncü Lem'a · s. 24", once: 'Her mevsimin bir ', sonra: 'i, her hâlin bir dersi vardır.' },
+        { kitap: 'Notlarım', yer: 'Sözler · s. 309', once: 'Ders halkasında sor: ', sonra: ' ile ilim farkı.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

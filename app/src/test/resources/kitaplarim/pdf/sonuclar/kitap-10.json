@@ -1,0 +1,102 @@
+{
+  "denetim": "denetlenemedi",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "baslik",
+        "duzey": 3,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Son Söz",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Zarfın içindeki harita 1453",
+            "b": "n"
+          },
+          {
+            "t": "7",
+            "b": "d"
+          },
+          {
+            "t": " yılını, kenarındaki not",
+            "b": "n"
+          },
+          {
+            "t": "a",
+            "b": "d"
+          },
+          {
+            "t": " ise kıyıyı anlatıyordu.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "resim",
+        "x0": 200,
+        "y0": 700,
+        "x1": 900,
+        "y1": 1200,
+        "aciklama": "Kıyının haritası"
+      },
+      {
+        "tur": "tablo",
+        "satirlar": [
+          {
+            "hucreler": [
+              {
+                "baslik": false,
+                "sutunAyir": 1,
+                "satirAyir": 1,
+                "parcalar": [
+                  {
+                    "t": "Çerçeve içindeki not: ",
+                    "b": "n"
+                  },
+                  {
+                    "t": "fener sönmeyecek",
+                    "b": "ke"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [
+      {
+        "isaret": "2",
+        "devam": false,
+        "parcalar": [
+          {
+            "t": "Bu notun metinde yeri yoktur.",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

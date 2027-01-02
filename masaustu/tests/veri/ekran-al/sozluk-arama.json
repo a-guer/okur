@@ -1,0 +1,452 @@
+{
+ "bak": {
+  "intisaptır": {
+   "kelime": "intisaptır",
+   "ifade": null,
+   "yontem": "kural",
+   "tdv": null,
+   "kubbealti": {
+    "id": "910001",
+    "baslik": "İNTİSAP",
+    "arapca": "انتساب",
+    "gramer": "i.",
+    "giris": null,
+    "anlamlar": [
+     {
+      "sira": 1,
+      "metin": "Bir yere bağlanıp oradan sayılma: “Lonca defterine intisabı o yaz yazıldı.”"
+     },
+     {
+      "sira": 2,
+      "metin": "Bir kimseye yakınlık duyup onun yolunda yürüme."
+     }
+    ],
+    "emin": true
+   },
+   "digerleri": {
+    "tdv": [],
+    "kubbealti": []
+   }
+  },
+  "tezahür": {
+   "kelime": "tezahür",
+   "ifade": null,
+   "yontem": "kural",
+   "tdv": null,
+   "kubbealti": {
+    "id": "910011",
+    "baslik": "TEZAHÜR",
+    "arapca": "تظاهر",
+    "gramer": "i.",
+    "giris": null,
+    "anlamlar": [
+     {
+      "sira": 1,
+      "metin": "Kendini gösterme, belli olma: “Baharın ilk tezahürü bademdir.”"
+     },
+     {
+      "sira": 2,
+      "metin": "Bir hâlin dışarıdan görülen belirtisi."
+     }
+    ],
+    "emin": true
+   },
+   "digerleri": {
+    "tdv": [],
+    "kubbealti": []
+   }
+  },
+  "ehil": {
+   "kelime": "ehil",
+   "ifade": null,
+   "yontem": "kural",
+   "tdv": null,
+   "kubbealti": {
+    "id": "910021",
+    "baslik": "EHİL",
+    "arapca": "اهل",
+    "gramer": "i.",
+    "giris": null,
+    "anlamlar": [
+     {
+      "sira": 1,
+      "metin": "Bir işi hakkıyla yapabilecek kimse: “Kilidi ehline açtır.”"
+     },
+     {
+      "sira": 2,
+      "metin": "Bir yerin ya da topluluğun mensubu."
+     }
+    ],
+    "emin": true
+   },
+   "digerleri": {
+    "tdv": [],
+    "kubbealti": []
+   }
+  }
+ },
+ "kok1": {
+  "910001": {
+   "id": "910001",
+   "kokler": [
+    {
+     "id": "910002",
+     "baslik": "NİSBET",
+     "arapca": "نسبت",
+     "gramer": "i.",
+     "giris": null,
+     "anlamlar": [
+      {
+       "sira": 1,
+       "metin": "Örnek metin: birbirine bağlı olma hâli: “Kapıyla anahtarın nisbeti gibi.”"
+      },
+      {
+       "sira": 2,
+       "metin": "Bir şeyi birine ya da bir yere bağlama."
+      },
+      {
+       "sira": 3,
+       "metin": "Ölçüsünü başka bir şeye göre alma, oran: “Una suyu nisbetiyle kattı.”"
+      },
+      {
+       "sira": 4,
+       "metin": "İnat için yapılan iş, çalım."
+      }
+     ],
+     "acik": true
+    },
+    {
+     "id": "910003",
+     "baslik": "NESEP",
+     "arapca": "نسب",
+     "gramer": "i.",
+     "giris": null,
+     "anlamlar": [
+      {
+       "sira": 1,
+       "metin": "Soy, ata tarafından gelen bağ: “Nesebini dört göbek sayardı.”"
+      }
+     ],
+     "acik": true
+    }
+   ]
+  },
+  "910011": {
+   "id": "910011",
+   "kokler": [
+    {
+     "id": "910012",
+     "baslik": "ZUHUR",
+     "arapca": "ظهور",
+     "gramer": "i.",
+     "giris": null,
+     "anlamlar": [
+      {
+       "sira": 1,
+       "metin": "Ortaya çıkma, görünme: “Tepenin ardından bir atlının zuhuru.”"
+      },
+      {
+       "sira": 2,
+       "metin": "Beklenmedik bir anda meydana gelme."
+      },
+      {
+       "sira": 3,
+       "metin": "Yüze çıkıp bilinir olma."
+      }
+     ],
+     "acik": true
+    }
+   ]
+  },
+  "910021": {
+   "id": "910021",
+   "kokler": [
+    {
+     "id": "910022",
+     "baslik": "EHL",
+     "arapca": "اهل",
+     "gramer": "i.",
+     "giris": null,
+     "anlamlar": [
+      {
+       "sira": 1,
+       "metin": "Yalnız adı gösterilir."
+      }
+     ],
+     "acik": false
+    }
+   ]
+  }
+ },
+ "kub": {
+  "910001": {
+   "id": "910001",
+   "baslik": "İNTİSAP",
+   "arapca": "انتساب",
+   "gramer": "i.",
+   "giris": null,
+   "anlamlar": [
+    {
+     "sira": 1,
+     "metin": "Bir yere bağlanıp oradan sayılma: “Lonca defterine intisabı o yaz yazıldı.”"
+    },
+    {
+     "sira": 2,
+     "metin": "Bir kimseye yakınlık duyup onun yolunda yürüme."
+    }
+   ],
+   "koken": "Ar. nisbet “bağ”dan intisâb"
+  }
+ },
+ "tdv": {
+  "ornek-degirmen": {
+   "slug": "ornek-degirmen",
+   "baslik": "DEĞİRMEN",
+   "arapca": "الطاحونة",
+   "tanim": "Su, rüzgâr ya da hayvan gücüyle taş döndürüp tahıl öğüten yapı.",
+   "url": "https://islamansiklopedisi.org.tr/ornek-degirmen",
+   "bolumler": [
+    {
+     "sira": 1,
+     "baslik": null,
+     "muellifler": [
+      "ÖRNEK MÜELLİF"
+     ],
+     "govde_html": "<p>Değirmen, iki taşın arasında tahılın ezilip un hâline getirildiği yapıdır. Alttaki taş yerinde durur, üstteki taş bir mile bağlı olarak döner. Taşı döndüren güce göre su değirmeni, yel değirmeni ve at değirmeni diye ayrılır.</p><p><b>Kuruluşu.</b> Su değirmeni akarsuyun eğimli bir yerine yapılır. Suyu taşıyan ark yukarıdan gelir, dar bir oluktan hızla inerek çarkı çevirir. Ark kuruyunca taş durur; bu yüzden yazın değirmen çoğu gün yalnız sabahları çalışırdı.</p><p><b>Değirmencinin seçilmesi.</b> Değirmenciyi köyün yaşlıları seçer, adı kapıya yazılırdı. Aday önce üç çuval buğday öğütür, unun inceliği ve tartının doğruluğu herkesin önünde denenirdi. Tartısı eksik çıkan kimse o yıl bir daha denenmezdi.</p><p><b>Ücreti.</b> Değirmenci para almaz, öğüttüğü her on ölçekten birini kendine ayırırdı. Bu paya “hak” denirdi. Kıtlık yıllarında hakkın yarıya indirildiği, yoksuldan hiç alınmadığı da olurdu.</p>",
+     "bibliyografya_html": "<p><i>Örnek Değirmen Defteri</i>, s. 10-14.</p><p><i>Örnek Irmak Kitabı</i>, s. 20.</p>",
+     "kunye": "Bu madde ekran görüntüleri için yazılmış örnek bir metindir.",
+     "pdf_url": null
+    },
+    {
+     "sira": 2,
+     "baslik": "Taşların Bakımı",
+     "muellifler": [
+      "ÖRNEK MÜELLİF"
+     ],
+     "govde_html": "<p>Taşın yüzündeki oluklar zamanla düzleşir. Değirmenci taşı ayda bir kaldırır, olukları çekiçle yeniden açardı; buna taşı dişemek denirdi. Yeni seçilen değirmencinin ilk işi de eski taşı dişemekti.</p><p>Taş ocağı uzaksa yeni taş almak pahalıydı. Köyler bazan bir taşı ortaklaşa alır, sırayla kullanırdı.</p>",
+     "bibliyografya_html": null,
+     "kunye": null,
+     "pdf_url": null
+    }
+   ]
+  },
+  "ornek-irmak": {
+   "slug": "ornek-irmak",
+   "baslik": "IRMAK",
+   "arapca": "النهر",
+   "tanim": "Denize, göle ya da başka bir akarsuya dökülen büyük akarsu.",
+   "url": "https://islamansiklopedisi.org.tr/ornek-irmak",
+   "bolumler": [
+    {
+     "sira": 1,
+     "baslik": null,
+     "muellifler": [
+      "ÖRNEK MÜELLİF"
+     ],
+     "govde_html": "<p>Irmak kıyısında kurulan köyler suyu hem tarlada hem değirmende kullanırdı. Kıyıdaki ağaçların kesilmesi yasaktı; kökler toprağı tutar, yatağın genişlemesini önlerdi.</p><p><b>Suyun bölüşülmesi.</b> Yazın suyu kimin önce alacağı nöbetle belirlenirdi. Su sabah değirmene, öğleden sonra bahçelere verilirdi. Nöbet sırasını bozanın arkı üç gün kapalı tutulurdu.</p><p>Köprüden geçen kervandan alınan para, köprünün onarımına harcanırdı.</p>",
+     "bibliyografya_html": "<p><i>Örnek Irmak Kitabı</i>, s. 31-40.</p>",
+     "kunye": null,
+     "pdf_url": null
+    }
+   ]
+  }
+ },
+ "oneri": {
+  "değirm": [
+   {
+    "kaynak": "tdv",
+    "id": "ornek-degirmen",
+    "baslik": "DEĞİRMEN"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "920001",
+    "baslik": "DEĞİRMEN"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "920002",
+    "baslik": "DEĞİRMENCİ"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "920003",
+    "baslik": "DEĞİRMENCİLİK"
+   },
+   {
+    "kaynak": "tdv",
+    "id": "ornek-degirmendere",
+    "baslik": "DEĞİRMENDERE"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "920004",
+    "baslik": "DEĞİRMENLİK"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "920005",
+    "baslik": "DEĞİRMİ"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "920006",
+    "baslik": "DEĞİRMİLİK"
+   }
+  ],
+  "te": [
+   {
+    "kaynak": "kubbealti",
+    "id": "700001",
+    "baslik": "TEFEKKÜR"
+   },
+   {
+    "kaynak": "tdv",
+    "id": "tefekkur",
+    "baslik": "TEFEKKÜR"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "930001",
+    "baslik": "TENEFFÜS"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "930002",
+    "baslik": "TESELLİ"
+   },
+   {
+    "kaynak": "tdv",
+    "id": "tevazu",
+    "baslik": "TEVAZU"
+   },
+   {
+    "kaynak": "kubbealti",
+    "id": "910011",
+    "baslik": "TEZAHÜR"
+   }
+  ]
+ },
+ "sor": {
+  "soru-kutusu": {
+   "durum": "baska",
+   "emin": true,
+   "yontem": "yz",
+   "neden": null,
+   "yerler": [
+    {
+     "slug": "ornek-degirmen",
+     "baslik": "DEĞİRMEN",
+     "sira": 1,
+     "bolum_basligi": null,
+     "ara_baslik": "Değirmencinin seçilmesi",
+     "paragraf": 2,
+     "alinti": "Değirmenciyi köyün yaşlıları seçer, adı kapıya yazılırdı. Aday önce üç çuval buğday öğütür, unun inceliği ve tartının doğruluğu herkesin önünde denenirdi. Tartısı eksik çıkan kimse o yıl bir daha denenmezdi."
+    },
+    {
+     "slug": "ornek-degirmen",
+     "baslik": "DEĞİRMEN",
+     "sira": 2,
+     "bolum_basligi": "Taşların Bakımı",
+     "ara_baslik": null,
+     "paragraf": 0,
+     "alinti": "Yeni seçilen değirmencinin ilk işi de eski taşı dişemekti."
+    },
+    {
+     "slug": "ornek-irmak",
+     "baslik": "IRMAK",
+     "sira": 1,
+     "bolum_basligi": null,
+     "ara_baslik": "Suyun bölüşülmesi",
+     "paragraf": 1,
+     "alinti": "Yazın suyu kimin önce alacağı nöbetle belirlenirdi. Su sabah değirmene, öğleden sonra bahçelere verilirdi. Nöbet sırasını bozanın arkı üç gün kapalı tutulurdu."
+    }
+   ]
+  },
+  "tdv-cevap": {
+   "durum": "madde",
+   "emin": true,
+   "yontem": "yz",
+   "neden": null,
+   "yerler": [
+    {
+     "slug": "ornek-degirmen",
+     "baslik": "DEĞİRMEN",
+     "sira": 1,
+     "bolum_basligi": null,
+     "ara_baslik": "Değirmencinin seçilmesi",
+     "paragraf": 2,
+     "alinti": "Değirmenciyi köyün yaşlıları seçer, adı kapıya yazılırdı."
+    },
+    {
+     "slug": "ornek-degirmen",
+     "baslik": "DEĞİRMEN",
+     "sira": 2,
+     "bolum_basligi": "Taşların Bakımı",
+     "ara_baslik": null,
+     "paragraf": 0,
+     "alinti": "Yeni seçilen değirmencinin ilk işi de eski taşı dişemekti."
+    }
+   ]
+  },
+  "tdv-cevap-baska": {
+   "durum": "baska",
+   "emin": true,
+   "yontem": "yz",
+   "neden": null,
+   "yerler": [
+    {
+     "slug": "ornek-irmak",
+     "baslik": "IRMAK",
+     "sira": 1,
+     "bolum_basligi": null,
+     "ara_baslik": "Suyun bölüşülmesi",
+     "paragraf": 1,
+     "alinti": "Su sabah değirmene, öğleden sonra bahçelere verilirdi."
+    }
+   ]
+  },
+  "tdv-cevap-kelimeyle": {
+   "durum": "aranamadi",
+   "emin": false,
+   "yontem": "kelime",
+   "neden": "ulasilamadi",
+   "yerler": [
+    {
+     "slug": "ornek-degirmen",
+     "baslik": "DEĞİRMEN",
+     "sira": 1,
+     "bolum_basligi": null,
+     "ara_baslik": "Değirmencinin seçilmesi",
+     "paragraf": 2,
+     "alinti": "Değirmenciyi köyün yaşlıları seçer, adı kapıya yazılırdı."
+    },
+    {
+     "slug": "ornek-degirmen",
+     "baslik": "DEĞİRMEN",
+     "sira": 2,
+     "bolum_basligi": "Taşların Bakımı",
+     "ara_baslik": null,
+     "paragraf": 0,
+     "alinti": "Yeni seçilen değirmencinin ilk işi de eski taşı dişemekti."
+    },
+    {
+     "slug": "ornek-irmak",
+     "baslik": "IRMAK",
+     "sira": 1,
+     "bolum_basligi": null,
+     "ara_baslik": "Suyun bölüşülmesi",
+     "paragraf": 1,
+     "alinti": "Su sabah değirmene, öğleden sonra bahçelere verilirdi."
+    }
+   ]
+  },
+  "tdv-cevap-yok": {
+   "durum": "yok",
+   "emin": false,
+   "yontem": "yz",
+   "neden": null,
+   "yerler": []
+  }
+ }
+}

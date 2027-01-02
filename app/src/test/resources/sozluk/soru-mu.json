@@ -1,0 +1,47 @@
+[
+  {
+    "metin": "tayin",
+    "eslesme": 4,
+    "soru": false
+  },
+  {
+    "metin": "tayin",
+    "eslesme": 0,
+    "soru": true
+  },
+  {
+    "metin": "Kadı nasıl tayin edilir",
+    "eslesme": 0,
+    "soru": true
+  },
+  {
+    "metin": "kim",
+    "eslesme": 3,
+    "soru": true
+  },
+  {
+    "metin": "maaş?",
+    "eslesme": 2,
+    "soru": true
+  },
+  {
+    "metin": "kimya",
+    "eslesme": 2,
+    "soru": false
+  },
+  {
+    "metin": "namaz farz mıdır",
+    "eslesme": 1,
+    "soru": true
+  },
+  {
+    "metin": "",
+    "eslesme": 0,
+    "soru": false
+  },
+  {
+    "metin": "a",
+    "eslesme": 0,
+    "soru": false
+  }
+]

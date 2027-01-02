@@ -1,0 +1,28 @@
+{
+  "bookId": "u-e3a00a1b3009423802bf8cd3c5057077",
+  "donusturucuSurumu": "2",
+  "bicimSurumu": 2,
+  "paketOzeti": "586316bf9cd0456c8e88a551984beaa64c5bfe80347c54e63ced6a515cb3d7ec",
+  "dosyalar": [
+    {
+      "yol": "assets/028d4880e841bca2998c2b7f8ba3aa463e4811bb9648910ea5be402813945a83.png",
+      "sha256": "028d4880e841bca2998c2b7f8ba3aa463e4811bb9648910ea5be402813945a83",
+      "boyut": 3698
+    },
+    {
+      "yol": "assets/cbc9c8da64972b3d129478e7182ad98ffef34d405c5a7438ceef7868c6d0c5b5.jpg",
+      "sha256": "cbc9c8da64972b3d129478e7182ad98ffef34d405c5a7438ceef7868c6d0c5b5",
+      "boyut": 385
+    },
+    {
+      "yol": "book.json",
+      "sha256": "4f72c1018497d510ff642a8964f3e8aff7cd288ae8ce7532dcef4087f4c62ca8",
+      "boyut": 979
+    },
+    {
+      "yol": "chunks/1-3.json",
+      "sha256": "a44f15fa5e9c6b9e31815048fcb12a6b47292ce38917cba6d6814c87641093e7",
+      "boyut": 8186
+    }
+  ]
+}

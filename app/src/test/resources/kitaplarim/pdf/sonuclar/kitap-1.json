@@ -1,0 +1,93 @@
+{
+  "denetim": "tamam",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "baslik",
+        "duzey": 1,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Yola Çıkış",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Fenerin ",
+            "b": "n"
+          },
+          {
+            "t": "eski bekçisi",
+            "b": "k"
+          },
+          {
+            "t": " her akşam aynı ",
+            "b": "n"
+          },
+          {
+            "t": "defteri",
+            "b": "e"
+          },
+          {
+            "t": " açardı; kapağında kendi el yazısıyla bir söz dururdu.",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "O yıl Şişli'den gelen genç, ığdır çocuğu Öner, bu kita-",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "resim",
+        "x0": 380,
+        "y0": 1200,
+        "x1": 1030,
+        "y1": 1700,
+        "aciklama": "Defterin kapağı"
+      },
+      {
+        "tur": "altyazi",
+        "duzey": 0,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Şekil 1. Defterin kapağı",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}

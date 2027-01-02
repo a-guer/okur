@@ -1,0 +1,43 @@
+{
+  "denetim": "denetlenemedi",
+  "kaynak": "claude",
+  "sonuc": {
+    "bloklar": [
+      {
+        "tur": "baslik",
+        "duzey": 1,
+        "hiza": "orta",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Taranmış Defter",
+            "b": "n"
+          }
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "duzey": 0,
+        "hiza": "ikiyana",
+        "sirali": false,
+        "numara": 0,
+        "parcalar": [
+          {
+            "t": "Bu defterin sayfaları fotoğraftan okundu ve hiçbir satırı kar-",
+            "b": "n"
+          }
+        ]
+      }
+    ],
+    "dipnotlar": [],
+    "sayfa_disi": [],
+    "basili_no": "",
+    "devam": false,
+    "okunamayan": false,
+    "kunye": [
+      "",
+      ""
+    ]
+  }
+}
